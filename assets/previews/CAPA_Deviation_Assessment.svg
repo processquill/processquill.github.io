@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="595" height="842" viewBox="0 0 595 842" role="img"><title>First-page preview of Revision 02 technical sample</title><rect width="595" height="842" fill="#ffffff"/><rect x="0" y="0" width="595" height="115" fill="#242624"/>
+<rect x="0" y="115" width="595" height="3" fill="#b0874d"/>
+<text x="48.00" y="28" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#dec291" xml:space="preserve">PROCESSQUILL  /  GMP - VALIDATION - QUALITY</text>
+<text x="48.00" y="49" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="normal" fill="#ffffff" xml:space="preserve">PQ-DEMO-CAPA-011  |  REV 02  |  05 DEC 2026</text>
+<text x="48.00" y="74" font-family="Times New Roman, serif" font-size="23" font-weight="normal" fill="#ffffff" xml:space="preserve">CAPA &amp; Technical Deviation Assessment</text>
+<text x="48.00" y="107" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#dec291" xml:space="preserve">Quality event | differential pressure excursion</text>
+<text x="48.00" y="137" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="bold" fill="#996e33" xml:space="preserve">FICTIONAL PORTFOLIO SAMPLE  |  NO GMP APPROVAL</text>
+<text x="48.00" y="160" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#242624" xml:space="preserve">1. Event description and status</text>
+<line x1="48" y1="171" x2="547" y2="171" stroke="#996e33" stroke-width="0.55"/>
+<text x="48.00" y="188" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">A cleanroom pressure-monitoring alert is assumed during a filling-area operational period. The</text>
+<text x="48.00" y="202" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">illustrative trend falls below the site alert threshold. Duration, minimum pressure, action threshold,</text>
+<text x="48.00" y="216" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">adjacent room pressure, door state, batch exposure and calibration are not available. Investigation</text>
+<text x="48.00" y="230" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">status: open. An alert excursion does not by itself establish an action-limit failure or contamination.</text>
+<text x="48.00" y="256" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#242624" xml:space="preserve">2. Containment and initial impact</text>
+<line x1="48" y1="267" x2="547" y2="267" stroke="#996e33" stroke-width="0.55"/>
+<text x="48.00" y="284" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">Notify QA and production; preserve original alarm, trend, access, HVAC and maintenance records.</text>
+<text x="48.00" y="298" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">Apply the approved excursion procedure and hold affected operations/material if required by the risk</text>
+<text x="48.00" y="312" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">assessment. Determine actual airflow direction, duration, room classification, personnel and</text>
+<text x="48.00" y="326" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">interventions, environmental results and product exposure. No batch disposition is made without</text>
+<text x="48.00" y="340" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">verified evidence.</text>
+<text x="48.00" y="366" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#242624" xml:space="preserve">3. Investigation matrix</text>
+<line x1="48" y1="377" x2="547" y2="377" stroke="#996e33" stroke-width="0.55"/>
+<rect x="48" y="389" width="499" height="24" fill="#242624"/>
+<text x="55.00" y="402" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#ffffff" xml:space="preserve">Hypothesis</text>
+<text x="199.71" y="402" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#ffffff" xml:space="preserve">Evidence needed</text>
+<text x="424.26" y="402" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#ffffff" xml:space="preserve">Status</text>
+<line x1="48" y1="413" x2="547" y2="413" stroke="#d1c9ba" stroke-width="0.55"/>
+<rect x="48" y="413" width="499" height="36" fill="#f5f0e6"/>
+<text x="55.00" y="426" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Door opening / interlock</text>
+<text x="199.71" y="426" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Access and door-event records, operator</text>
+<text x="199.71" y="438" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">account, pressure recovery.</text>
+<text x="424.26" y="426" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Open</text>
+<line x1="48" y1="449" x2="547" y2="449" stroke="#d1c9ba" stroke-width="0.55"/>
+<rect x="48" y="449" width="499" height="36" fill="#fcfcfa"/>
+<text x="55.00" y="462" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">HVAC instability</text>
+<text x="199.71" y="462" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">BMS trend, damper position, airflow,</text>
+<text x="199.71" y="474" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">maintenance history.</text>
+<text x="424.26" y="462" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Open</text>
+<line x1="48" y1="485" x2="547" y2="485" stroke="#d1c9ba" stroke-width="0.55"/>
+<rect x="48" y="485" width="499" height="36" fill="#f5f0e6"/>
+<text x="55.00" y="498" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Measurement error</text>
+<text x="199.71" y="498" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Calibration, comparison with independent</text>
+<text x="199.71" y="510" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">instrument, sensor condition.</text>
+<text x="424.26" y="498" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Open</text>
+<line x1="48" y1="521" x2="547" y2="521" stroke="#d1c9ba" stroke-width="0.55"/>
+<rect x="48" y="521" width="499" height="36" fill="#fcfcfa"/>
+<text x="55.00" y="534" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Process disturbance</text>
+<text x="199.71" y="534" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Operational timeline, adjacent pressures and</text>
+<text x="199.71" y="546" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">interventions.</text>
+<text x="424.26" y="534" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Open</text>
+<line x1="48" y1="557" x2="547" y2="557" stroke="#d1c9ba" stroke-width="0.55"/>
+<text x="48.00" y="579" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#242624" xml:space="preserve">4. Cause and impact assessment</text>
+<line x1="48" y1="590" x2="547" y2="590" stroke="#996e33" stroke-width="0.55"/>
+<text x="48.00" y="607" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">Root cause is not established. Reconstruct the event chronology and compare independent records.</text>
+<text x="48.00" y="621" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">Distinguish direct cause, contributing factors and systemic weaknesses. Record rejected hypotheses</text>
+<text x="48.00" y="635" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">and rationale. QA evaluates batch impact and the qualified state based on actual exposure and</text>
+<text x="48.00" y="649" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">evidence, not the alarm alone.</text>
+<line x1="48" y1="791" x2="547" y2="791" stroke="#d1c9ba" stroke-width="0.55"/>
+<text x="48.00" y="802" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="normal" fill="#5c574d" xml:space="preserve">ProcessQuill | Illustrative technical sample. Not approved for operational use.</text>
+<text x="503" y="802" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#5c574d" xml:space="preserve">1 / 2</text></svg>

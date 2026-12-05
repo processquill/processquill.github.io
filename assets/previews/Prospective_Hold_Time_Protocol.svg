@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="595" height="842" viewBox="0 0 595 842" role="img"><title>First-page preview of Revision 02 technical sample</title><rect width="595" height="842" fill="#ffffff"/><rect x="0" y="0" width="595" height="115" fill="#242624"/>
+<rect x="0" y="115" width="595" height="3" fill="#b0874d"/>
+<text x="48.00" y="28" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#dec291" xml:space="preserve">PROCESSQUILL  /  GMP - VALIDATION - QUALITY</text>
+<text x="48.00" y="49" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="normal" fill="#ffffff" xml:space="preserve">PQ-DEMO-HT-012  |  REV 02  |  05 DEC 2026</text>
+<text x="48.00" y="74" font-family="Times New Roman, serif" font-size="23" font-weight="normal" fill="#ffffff" xml:space="preserve">Prospective Hold-Time Validation Protocol</text>
+<text x="48.00" y="107" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#dec291" xml:space="preserve">Study concept | bulk prior to sterile filtration</text>
+<text x="48.00" y="137" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="bold" fill="#996e33" xml:space="preserve">FICTIONAL PORTFOLIO SAMPLE  |  NO GMP APPROVAL</text>
+<text x="48.00" y="160" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#242624" xml:space="preserve">1. Objective and time boundaries</text>
+<line x1="48" y1="171" x2="547" y2="171" stroke="#996e33" stroke-width="0.55"/>
+<text x="48.00" y="188" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">Assess the effect of proposed pre-filtration storage on a fictional aqueous bulk solution. Record Tprep</text>
+<text x="48.00" y="202" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">(start of preparation), T0 (completion of preparation), Tf-start and Tf-end (start/end of sterile filtration),</text>
+<text x="48.00" y="216" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">and Tfill-end (end of aseptic filling). The storage study covers T0 to Tf-start only. EU GMP Annex 1</text>
+<text x="48.00" y="230" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">section 8.18 also requires justified limits for the overall period from Tprep through filtration to Tfill-end,</text>
+<text x="48.00" y="244" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">including post-filtration hold and filling. These separate intervals are not validated by this study alone.</text>
+<text x="48.00" y="270" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#242624" xml:space="preserve">2. Study prerequisites and design</text>
+<line x1="48" y1="281" x2="547" y2="281" stroke="#996e33" stroke-width="0.55"/>
+<text x="48.00" y="298" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">Before execution, approve product specifications, pre-filtration bioburden limit, sampling methods,</text>
+<text x="48.00" y="312" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">qualified vessel and storage conditions, calibrated monitoring and study run count. Justify worst-case</text>
+<text x="48.00" y="326" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">product, batch size, vessel, temperature, mixing and maximum storage duration using product and</text>
+<text x="48.00" y="340" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">process knowledge. Use representative independent runs as justified by risk; define acceptance</text>
+<text x="48.00" y="354" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">criteria, sample volumes and locations before approval.</text>
+<text x="48.00" y="380" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#242624" xml:space="preserve">3. Proposed sampling schedule</text>
+<line x1="48" y1="391" x2="547" y2="391" stroke="#996e33" stroke-width="0.55"/>
+<rect x="48" y="403" width="499" height="24" fill="#242624"/>
+<text x="55.00" y="416" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#ffffff" xml:space="preserve">Time from T0</text>
+<text x="199.71" y="416" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#ffffff" xml:space="preserve">Sample / tests</text>
+<text x="424.26" y="416" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#ffffff" xml:space="preserve">Purpose</text>
+<line x1="48" y1="427" x2="547" y2="427" stroke="#d1c9ba" stroke-width="0.55"/>
+<rect x="48" y="427" width="499" height="36" fill="#f5f0e6"/>
+<text x="55.00" y="440" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">0 h</text>
+<text x="199.71" y="440" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Representative bulk; bioburden, assay, pH,</text>
+<text x="199.71" y="452" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">appearance</text>
+<text x="424.26" y="440" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Baseline</text>
+<line x1="48" y1="463" x2="547" y2="463" stroke="#d1c9ba" stroke-width="0.55"/>
+<rect x="48" y="463" width="499" height="24" fill="#fcfcfa"/>
+<text x="55.00" y="476" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">24 h</text>
+<text x="199.71" y="476" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Same applicable tests; record storage conditions</text>
+<text x="424.26" y="476" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Intermediate trend</text>
+<line x1="48" y1="487" x2="547" y2="487" stroke="#d1c9ba" stroke-width="0.55"/>
+<rect x="48" y="487" width="499" height="36" fill="#f5f0e6"/>
+<text x="55.00" y="500" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">48 h</text>
+<text x="199.71" y="500" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Same applicable tests; sample immediately</text>
+<text x="199.71" y="512" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">before filtration if this is the maximum hold</text>
+<text x="424.26" y="500" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Proposed maximum</text>
+<line x1="48" y1="523" x2="547" y2="523" stroke="#d1c9ba" stroke-width="0.55"/>
+<rect x="48" y="523" width="499" height="36" fill="#fcfcfa"/>
+<text x="55.00" y="536" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">60 h</text>
+<text x="199.71" y="536" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Optional separate justified challenge; not a</text>
+<text x="199.71" y="548" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">routine limit</text>
+<text x="424.26" y="536" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Margin assessment</text>
+<line x1="48" y1="559" x2="547" y2="559" stroke="#d1c9ba" stroke-width="0.55"/>
+<text x="48.00" y="581" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#242624" xml:space="preserve">4. Proposed acceptance framework</text>
+<line x1="48" y1="592" x2="547" y2="592" stroke="#996e33" stroke-width="0.55"/>
+<rect x="48" y="604" width="499" height="24" fill="#242624"/>
+<text x="55.00" y="617" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#ffffff" xml:space="preserve">Attribute</text>
+<text x="199.71" y="617" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#ffffff" xml:space="preserve">Acceptance basis / record</text>
+<line x1="48" y1="628" x2="547" y2="628" stroke="#d1c9ba" stroke-width="0.55"/>
+<rect x="48" y="628" width="499" height="36" fill="#f5f0e6"/>
+<text x="55.00" y="641" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Bioburden</text>
+<text x="199.71" y="641" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Product/process-specific approved limit; validated method and representative</text>
+<text x="199.71" y="653" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">sample before final filter.</text>
+<line x1="48" y1="664" x2="547" y2="664" stroke="#d1c9ba" stroke-width="0.55"/>
+<rect x="48" y="664" width="499" height="24" fill="#fcfcfa"/>
+<text x="55.00" y="677" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Assay and pH</text>
+<text x="199.71" y="677" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Approved specifications or scientifically justified study limits; QC source data.</text>
+<line x1="48" y1="688" x2="547" y2="688" stroke="#d1c9ba" stroke-width="0.55"/>
+<rect x="48" y="688" width="499" height="24" fill="#f5f0e6"/>
+<text x="55.00" y="701" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Appearance</text>
+<text x="199.71" y="701" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Approved acceptance description; documented observation.</text>
+<line x1="48" y1="712" x2="547" y2="712" stroke="#d1c9ba" stroke-width="0.55"/>
+<rect x="48" y="712" width="499" height="36" fill="#fcfcfa"/>
+<text x="55.00" y="725" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Storage</text>
+<text x="199.71" y="725" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Approved temperature, vessel, mixing and time boundaries; continuous or</text>
+<text x="199.71" y="737" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">justified monitoring.</text>
+<line x1="48" y1="748" x2="547" y2="748" stroke="#d1c9ba" stroke-width="0.55"/>
+<rect x="48" y="748" width="499" height="24" fill="#f5f0e6"/>
+<text x="55.00" y="761" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Study integrity</text>
+<text x="199.71" y="761" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">No unassessed critical deviations; complete sample and time traceability.</text>
+<line x1="48" y1="772" x2="547" y2="772" stroke="#d1c9ba" stroke-width="0.55"/>
+<line x1="48" y1="791" x2="547" y2="791" stroke="#d1c9ba" stroke-width="0.55"/>
+<text x="48.00" y="802" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="normal" fill="#5c574d" xml:space="preserve">ProcessQuill | Illustrative technical sample. Not approved for operational use.</text>
+<text x="503" y="802" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#5c574d" xml:space="preserve">1 / 2</text></svg>
