@@ -25,3 +25,7 @@ jobs:
         run: |
           node --check script.js
           node --check assets/certificates.js
+      - name: Install browser test dependency
+        run: npm install --no-save --no-package-lock --ignore-scripts --no-audit --no-fund playwright-core@1.51.1
+      - name: Test desktop and mobile layouts and interactions
+        run: node tools/browser_check.cjs
