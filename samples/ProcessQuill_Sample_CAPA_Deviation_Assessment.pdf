@@ -6,150 +6,175 @@ endobj
 << /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
 endobj
 3 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
 endobj
 4 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>
 endobj
 6 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
 endobj
 7 0 obj
-<< /Length 4648 >>
+<< /Length 5385 >>
 stream
-0.980 0.976 0.965 rg 0 0 595 842 re f
-0.141 0.153 0.137 rg 0 715 595 127 re f
-0.659 0.518 0.259 rg 0 713 595 3 re f
-BT /F2 10 Tf 0.843 0.733 0.514 rg 1 0 0 1 54 810 Tm (PROCESSQUILL  /  PHARMACEUTICAL CONSULTING) Tj ET
-BT /F1 9 Tf 1 1 1 rg 1 0 0 1 54 787 Tm (PQ-DEMO-CAPA-011  |  REV 01  |  DEMONSTRATION) Tj ET
-BT /F3 23 Tf 1 1 1 rg 1 0 0 1 54 755 Tm (CAPA & Technical Deviation Assessment) Tj ET
-BT /F1 10 Tf 0.843 0.733 0.514 rg 1 0 0 1 54 725 Tm (Illustrative pressure differential excursion investigation) Tj ET
-BT /F2 9 Tf 0.345 0.337 0.298 rg 1 0 0 1 54 691 Tm (FICTIONAL SAMPLE - NOT FOR GMP EXECUTION OR APPROVAL) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 669 Tm (01  Event description \(fictional\)) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 661 m 539 661 l S
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 645 Tm (An example cleanroom differential-pressure monitoring alert occurred during a filling-area) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 631 Tm (operational period. For demonstration, the trend indicates a short excursion below the) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 617 Tm (site-defined alert limit. Actual duration, alarm settings, room state, door movements, batch) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 603 Tm (exposure and calibration must be verified from source records.) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 574 Tm (02  Containment and impact assessment) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 566 m 539 566 l S
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 550 Tm (Notify responsible QA and production. Preserve alarm, trend, access, HVAC and maintenance) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 536 Tm (records. Apply site-approved containment and evaluate whether affected operations or material) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 522 Tm (require hold. Assess contamination risk, room classification, direction of airflow, interventions,) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 508 Tm (monitoring and product exposure. No product disposition is made here.) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 479 Tm (03  Hypothesis / evidence matrix) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 471 m 539 471 l S
-0.141 0.153 0.137 rg 54 442 485 22 re f
-BT /F2 9 Tf 1 1 1 rg 1 0 0 1 61 450 Tm (Hypothesis) Tj ET
-BT /F2 9 Tf 1 1 1 rg 1 0 0 1 216 450 Tm (Evidence required) Tj ET
-BT /F2 9 Tf 1 1 1 rg 1 0 0 1 471 450 Tm (Status) Tj ET
-1 1 1 rg 54 406 485 36 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 429 Tm (Door opening / interlock) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 216 429 Tm (Access records, door event timestamps, operator) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 216 417 Tm (account) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 471 429 Tm (Open) Tj ET
-0.933 0.906 0.843 rg 54 382 485 24 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 393 Tm (HVAC control instability) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 216 393 Tm (BMS trend, damper position, maintenance history) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 471 393 Tm (Open) Tj ET
-1 1 1 rg 54 346 485 36 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 369 Tm (Measurement error) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 216 369 Tm (Calibration history, independent comparison, sensor) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 216 357 Tm (inspection) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 471 369 Tm (Open) Tj ET
-0.933 0.906 0.843 rg 54 310 485 36 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 333 Tm (Process disturbance) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 216 333 Tm (Operational timeline, adjacent room trends,) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 216 321 Tm (interventions) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 471 333 Tm (Open) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 286 Tm (04  Root cause decision) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 278 m 539 278 l S
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 262 Tm (Do not select a root cause until the evidence supports it. Distinguish the direct cause,) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 248 Tm (contributing factors and systemic weaknesses. Record rejected hypotheses and rationale;) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 234 Tm (escalate unresolved quality impact to QA.) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 46 m 539 46 l S
-BT /F1 8 Tf 0.345 0.337 0.298 rg 1 0 0 1 54 30 Tm (ProcessQuill | Original fictional portfolio example | processquill.github.io) Tj ET
-BT /F2 9 Tf 0.345 0.337 0.298 rg 1 0 0 1 502 30 Tm (1 / 2) Tj ET
+0.14 0.15 0.14 rg 0 727 595 115 re f
+0.69 0.53 0.30 rg 0 724 595 3 re f
+BT /F2 10 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 814.00 Tm (PROCESSQUILL  /  GMP - VALIDATION - QUALITY) Tj ET
+BT /F1 9 Tf 1 1 1 rg 1 0 0 1 48.00 793.00 Tm (PQ-DEMO-CAPA-011  |  REV 02  |  05 DEC 2026) Tj ET
+BT /F3 23 Tf 1 1 1 rg 1 0 0 1 48.00 768.00 Tm (CAPA & Technical Deviation Assessment) Tj ET
+BT /F1 9.5 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 735.00 Tm (Quality event | differential pressure excursion) Tj ET
+BT /F2 8.6 Tf 0.60 0.43 0.20 rg 1 0 0 1 48.00 705.00 Tm (FICTIONAL PORTFOLIO SAMPLE  |  NO GMP APPROVAL) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 682.00 Tm (1. Event description and status) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 671 m 547 671 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 654.00 Tm (A cleanroom pressure-monitoring alert is assumed during a filling-area operational period. The) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 640.00 Tm (illustrative trend falls below the site alert threshold. Duration, minimum pressure, action threshold,) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 626.00 Tm (adjacent room pressure, door state, batch exposure and calibration are not available. Investigation) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 612.00 Tm (status: open. An alert excursion does not by itself establish an action-limit failure or contamination.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 586.00 Tm (2. Containment and initial impact) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 575 m 547 575 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 558.00 Tm (Notify QA and production; preserve original alarm, trend, access, HVAC and maintenance records.) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 544.00 Tm (Apply the approved excursion procedure and hold affected operations/material if required by the risk) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 530.00 Tm (assessment. Determine actual airflow direction, duration, room classification, personnel and) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 516.00 Tm (interventions, environmental results and product exposure. No batch disposition is made without) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 502.00 Tm (verified evidence.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 476.00 Tm (3. Investigation matrix) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 465 m 547 465 l S
+0.14 0.15 0.14 rg 48 429 499 24 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 440.00 Tm (Hypothesis) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 199.71 440.00 Tm (Evidence needed) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 424.26 440.00 Tm (Status) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 429 m 547 429 l S
+0.96 0.94 0.90 rg 48 393 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 416.00 Tm (Door opening / interlock) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 416.00 Tm (Access and door-event records, operator) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 404.00 Tm (account, pressure recovery.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 416.00 Tm (Open) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 393 m 547 393 l S
+0.99 0.99 0.98 rg 48 357 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 380.00 Tm (HVAC instability) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 380.00 Tm (BMS trend, damper position, airflow,) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 368.00 Tm (maintenance history.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 380.00 Tm (Open) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 357 m 547 357 l S
+0.96 0.94 0.90 rg 48 321 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 344.00 Tm (Measurement error) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 344.00 Tm (Calibration, comparison with independent) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 332.00 Tm (instrument, sensor condition.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 344.00 Tm (Open) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 321 m 547 321 l S
+0.99 0.99 0.98 rg 48 285 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 308.00 Tm (Process disturbance) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 308.00 Tm (Operational timeline, adjacent pressures and) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 296.00 Tm (interventions.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 308.00 Tm (Open) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 285 m 547 285 l S
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 263.00 Tm (4. Cause and impact assessment) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 252 m 547 252 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 235.00 Tm (Root cause is not established. Reconstruct the event chronology and compare independent records.) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 221.00 Tm (Distinguish direct cause, contributing factors and systemic weaknesses. Record rejected hypotheses) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 207.00 Tm (and rationale. QA evaluates batch impact and the qualified state based on actual exposure and) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 193.00 Tm (evidence, not the alarm alone.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 51 m 547 51 l S
+BT /F1 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 48.00 40.00 Tm (ProcessQuill | Illustrative technical sample. Not approved for operational use.) Tj ET
+BT /F2 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 503 40 Tm (1 / 2) Tj ET
 endstream
 endobj
 8 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
 endobj
 9 0 obj
-<< /Length 4620 >>
+<< /Length 5301 >>
 stream
-0.980 0.976 0.965 rg 0 0 595 842 re f
-0.141 0.153 0.137 rg 0 715 595 127 re f
-0.659 0.518 0.259 rg 0 713 595 3 re f
-BT /F2 10 Tf 0.843 0.733 0.514 rg 1 0 0 1 54 810 Tm (PROCESSQUILL  /  PHARMACEUTICAL CONSULTING) Tj ET
-BT /F1 9 Tf 1 1 1 rg 1 0 0 1 54 787 Tm (PQ-DEMO-CAPA-011  |  REV 01  |  DEMONSTRATION) Tj ET
-BT /F3 23 Tf 1 1 1 rg 1 0 0 1 54 755 Tm (CAPA & Technical Deviation Assessment) Tj ET
-BT /F1 10 Tf 0.843 0.733 0.514 rg 1 0 0 1 54 725 Tm (Illustrative pressure differential excursion investigation) Tj ET
-BT /F2 9 Tf 0.345 0.337 0.298 rg 1 0 0 1 54 691 Tm (FICTIONAL SAMPLE - NOT FOR GMP EXECUTION OR APPROVAL) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 669 Tm (05  Conditional CAPA action register) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 661 m 539 661 l S
-0.141 0.153 0.137 rg 54 632 485 22 re f
-BT /F2 9 Tf 1 1 1 rg 1 0 0 1 61 640 Tm (Proposed action) Tj ET
-BT /F2 9 Tf 1 1 1 rg 1 0 0 1 251 640 Tm (Verification / owner) Tj ET
-BT /F2 9 Tf 1 1 1 rg 1 0 0 1 471 640 Tm (Status) Tj ET
-1 1 1 rg 54 596 485 36 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 619 Tm (Correct identified equipment fault) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 251 619 Tm (Engineering: documented repair and) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 251 607 Tm (functional test) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 471 619 Tm (Pending) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 471 607 Tm (cause) Tj ET
-0.933 0.906 0.843 rg 54 560 485 36 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 583 Tm (Review alarm response and escalation) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 251 583 Tm (QA / production: approved procedure and) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 251 571 Tm (training) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 471 583 Tm (Proposed) Tj ET
-1 1 1 rg 54 524 485 36 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 547 Tm (Assess HVAC control robustness) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 251 547 Tm (Engineering / validation: risk review;) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 251 535 Tm (targeted test if needed) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 471 547 Tm (Proposed) Tj ET
-0.933 0.906 0.843 rg 54 488 485 36 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 511 Tm (Trend similar events) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 251 511 Tm (QA / QC: review trends and identify) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 251 499 Tm (recurrence) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 471 511 Tm (Proposed) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 464 Tm (06  Example effectiveness criteria) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 456 m 539 456 l S
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 440 Tm (Agree a risk-based observation period \(illustratively 30 operating days\), defined monitoring) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 426 Tm (coverage and review owner. Example criterion: no recurrence attributable to the verified root) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 412 Tm (cause, with alarm response and applicable controls demonstrated. Investigate recurrence rather) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 398 Tm (than automatically closing the CAPA. Set actual thresholds and timing through the site QMS.) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 369 Tm (07  Change control and closure) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 361 m 539 361 l S
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 345 Tm (Evaluate whether corrective measures affect the qualified state, contamination control) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 331 Tm (strategy, procedures or training. Complete change control and requalification if required. QA) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 317 Tm (reviews verified cause, product impact, completed actions and effectiveness before closure.) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 288 Tm (08  Reference framework) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 280 m 539 280 l S
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 264 Tm (EU GMP Chapter 1 and Chapter 4; Annex 1 where applicable; ICH Q9\(R1\) and Q10. All event) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 250 Tm (descriptions, assumptions and proposed criteria are fictional and require site verification.) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 46 m 539 46 l S
-BT /F1 8 Tf 0.345 0.337 0.298 rg 1 0 0 1 54 30 Tm (ProcessQuill | Original fictional portfolio example | processquill.github.io) Tj ET
-BT /F2 9 Tf 0.345 0.337 0.298 rg 1 0 0 1 502 30 Tm (2 / 2) Tj ET
+0.14 0.15 0.14 rg 0 727 595 115 re f
+0.69 0.53 0.30 rg 0 724 595 3 re f
+BT /F2 10 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 814.00 Tm (PROCESSQUILL  /  GMP - VALIDATION - QUALITY) Tj ET
+BT /F1 9 Tf 1 1 1 rg 1 0 0 1 48.00 793.00 Tm (PQ-DEMO-CAPA-011  |  REV 02  |  05 DEC 2026) Tj ET
+BT /F3 23 Tf 1 1 1 rg 1 0 0 1 48.00 768.00 Tm (CAPA & Technical Deviation Assessment) Tj ET
+BT /F1 9.5 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 735.00 Tm (Quality event | differential pressure excursion) Tj ET
+BT /F2 8.6 Tf 0.60 0.43 0.20 rg 1 0 0 1 48.00 705.00 Tm (FICTIONAL PORTFOLIO SAMPLE  |  NO GMP APPROVAL) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 682.00 Tm (5. Conditional action register) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 671 m 547 671 l S
+0.14 0.15 0.14 rg 48 635 499 24 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 646.00 Tm (Action / owner) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 199.71 646.00 Tm (Verification) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 424.26 646.00 Tm (Status) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 635 m 547 635 l S
+0.96 0.94 0.90 rg 48 599 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 622.00 Tm (Equipment fault / engineering) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 622.00 Tm (Document repair and functional test if fault) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 610.00 Tm (confirmed.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 622.00 Tm (Conditional) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 599 m 547 599 l S
+0.99 0.99 0.98 rg 48 563 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 586.00 Tm (Alarm response / QA +) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 574.00 Tm (production) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 586.00 Tm (Review response timing; revise) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 574.00 Tm (procedure/training only if a gap is confirmed.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 586.00 Tm (Proposed) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 563 m 547 563 l S
+0.96 0.94 0.90 rg 48 527 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 550.00 Tm (HVAC control / engineering) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 550.00 Tm (Risk review; targeted requalification if qualified) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 538.00 Tm (state affected.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 550.00 Tm (Proposed) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 527 m 547 527 l S
+0.99 0.99 0.98 rg 48 503 499 24 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 514.00 Tm (Recurrence review / QA + QC) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 514.00 Tm (Review similar events and trend patterns.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 514.00 Tm (Proposed) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 503 m 547 503 l S
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 481.00 Tm (6. Effectiveness and closure) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 470 m 547 470 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 453.00 Tm (Define an observation period using the verified cause, operating frequency and risk. An illustrative) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 439.00 Tm (period is 30 operating days; verify comparable operating conditions, monitoring coverage and alarm) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 425.00 Tm (response. No recurrence attributable to the confirmed cause during the defined period is an example) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 411.00 Tm (effectiveness criterion, not proof by itself. Investigate recurrence and reopen actions as needed. QA) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 397.00 Tm (approves cause, impact, actions and effectiveness before closure.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 371.00 Tm (7. References) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 360 m 547 360 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 343.00 Tm (EU GMP Chapters 1 and 4; Annex 1 \(premises and monitoring\); Annex 15 \(change control\); ICH) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 329.00 Tm (Q9\(R1\) and Q10.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 303.00 Tm (Revision history) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 292 m 547 292 l S
+0.14 0.15 0.14 rg 48 256 499 24 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 267.00 Tm (Revision) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 199.71 267.00 Tm (Date) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 424.26 267.00 Tm (Change) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 256 m 547 256 l S
+0.96 0.94 0.90 rg 48 196 499 60 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 243.00 Tm (02) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 243.00 Tm (05 Dec 2026) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 243.00 Tm (Technical and editorial) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 231.00 Tm (revision of the portfolio) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 219.00 Tm (sample; supersedes) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 207.00 Tm (revision 01.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 196 m 547 196 l S
+0.82 0.79 0.73 RG 0.55 w 48 51 m 547 51 l S
+BT /F1 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 48.00 40.00 Tm (ProcessQuill | Illustrative technical sample. Not approved for operational use.) Tj ET
+BT /F2 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 503 40 Tm (2 / 2) Tj ET
 endstream
 endobj
+10 0 obj
+<< /Title (CAPA & Technical Deviation Assessment) /Author (ProcessQuill) /Subject (Illustrative technical portfolio sample - Revision 02) /CreationDate (D:20261205) /ModDate (D:20261205) >>
+endobj
 xref
-0 10
+0 11
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
 0000000121 00000 n 
-0000000191 00000 n 
-0000000266 00000 n 
-0000000338 00000 n 
-0000000484 00000 n 
-0000005183 00000 n 
-0000005329 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000419 00000 n 
+0000000565 00000 n 
+0000006001 00000 n 
+0000006147 00000 n 
+0000011499 00000 n 
 trailer
-<< /Size 10 /Root 1 0 R >>
+<< /Size 11 /Root 1 0 R /Info 10 0 R >>
 startxref
-10000
+11705
 %%EOF

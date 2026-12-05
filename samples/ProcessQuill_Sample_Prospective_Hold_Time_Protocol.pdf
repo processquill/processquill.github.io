@@ -6,153 +6,173 @@ endobj
 << /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
 endobj
 3 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
 endobj
 4 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>
 endobj
 6 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
 endobj
 7 0 obj
-<< /Length 4646 >>
+<< /Length 6861 >>
 stream
-0.980 0.976 0.965 rg 0 0 595 842 re f
-0.141 0.153 0.137 rg 0 715 595 127 re f
-0.659 0.518 0.259 rg 0 713 595 3 re f
-BT /F2 10 Tf 0.843 0.733 0.514 rg 1 0 0 1 54 810 Tm (PROCESSQUILL  /  PHARMACEUTICAL CONSULTING) Tj ET
-BT /F1 9 Tf 1 1 1 rg 1 0 0 1 54 787 Tm (PQ-DEMO-HT-012  |  REV 01  |  DEMONSTRATION) Tj ET
-BT /F3 23 Tf 1 1 1 rg 1 0 0 1 54 755 Tm (Prospective Hold-Time Validation Protocol) Tj ET
-BT /F1 10 Tf 0.843 0.733 0.514 rg 1 0 0 1 54 725 Tm (Illustrative pre-sterile-filtration bulk hold study) Tj ET
-BT /F2 9 Tf 0.345 0.337 0.298 rg 1 0 0 1 54 691 Tm (FICTIONAL SAMPLE - NOT FOR GMP EXECUTION OR APPROVAL) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 669 Tm (01  Objective and defined boundaries) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 661 m 539 661 l S
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 645 Tm (Example aqueous bulk solution for subsequent sterile filtration. Demonstrate that proposed) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 631 Tm (pre-filtration storage does not adversely affect defined quality attributes under justified) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 617 Tm (conditions. Start: completion of bulk preparation; end: start of sterile filtration. Other) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 603 Tm (periods, including preparation duration, filtration and aseptic filling, require separate defined) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 589 Tm (control and justification as applicable.) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 560 Tm (02  Study prerequisites and worst-case rationale) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 552 m 539 552 l S
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 536 Tm (Approved process description, product specifications, qualified vessel and storage conditions,) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 522 Tm (calibrated monitoring, approved sampling methods and established bioburden limits. Justify) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 508 Tm (worst-case product characteristics, batch size, vessel configuration, temperature, mixing and) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 494 Tm (maximum proposed duration. Confirm actual limits before execution.) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 465 Tm (03  Illustrative sampling plan) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 457 m 539 457 l S
-0.141 0.153 0.137 rg 54 428 485 22 re f
-BT /F2 9 Tf 1 1 1 rg 1 0 0 1 61 436 Tm (Time point*) Tj ET
-BT /F2 9 Tf 1 1 1 rg 1 0 0 1 166 436 Tm (Sample / test strategy) Tj ET
-BT /F2 9 Tf 1 1 1 rg 1 0 0 1 391 436 Tm (Purpose) Tj ET
-1 1 1 rg 54 392 485 36 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 415 Tm (T0) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 166 415 Tm (Representative bulk sample; bioburden, assay,) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 166 403 Tm (pH, appearance) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 391 415 Tm (Initial baseline) Tj ET
-0.933 0.906 0.843 rg 54 368 485 24 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 379 Tm (T24 h) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 166 379 Tm (Same applicable tests; record conditions) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 391 379 Tm (Intermediate trend) Tj ET
-1 1 1 rg 54 344 485 24 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 355 Tm (T48 h) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 166 355 Tm (Same applicable tests; record conditions) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 391 355 Tm (Proposed maximum) Tj ET
-0.933 0.906 0.843 rg 54 320 485 24 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 331 Tm (T60 h) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 166 331 Tm (If justified, additional challenge point) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 391 331 Tm (Margin assessment) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 296 Tm (04  Study design note) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 288 m 539 288 l S
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 272 Tm (*All times are hypothetical and not validated limits. Number of study runs, sample locations, test) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 258 Tm (methods and any challenge point must be scientifically justified and approved. Maintain) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 244 Tm (closed-system integrity and avoid sampling-induced contamination.) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 46 m 539 46 l S
-BT /F1 8 Tf 0.345 0.337 0.298 rg 1 0 0 1 54 30 Tm (ProcessQuill | Original fictional portfolio example | processquill.github.io) Tj ET
-BT /F2 9 Tf 0.345 0.337 0.298 rg 1 0 0 1 502 30 Tm (1 / 2) Tj ET
+0.14 0.15 0.14 rg 0 727 595 115 re f
+0.69 0.53 0.30 rg 0 724 595 3 re f
+BT /F2 10 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 814.00 Tm (PROCESSQUILL  /  GMP - VALIDATION - QUALITY) Tj ET
+BT /F1 9 Tf 1 1 1 rg 1 0 0 1 48.00 793.00 Tm (PQ-DEMO-HT-012  |  REV 02  |  05 DEC 2026) Tj ET
+BT /F3 23 Tf 1 1 1 rg 1 0 0 1 48.00 768.00 Tm (Prospective Hold-Time Validation Protocol) Tj ET
+BT /F1 9.5 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 735.00 Tm (Study concept | bulk prior to sterile filtration) Tj ET
+BT /F2 8.6 Tf 0.60 0.43 0.20 rg 1 0 0 1 48.00 705.00 Tm (FICTIONAL PORTFOLIO SAMPLE  |  NO GMP APPROVAL) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 682.00 Tm (1. Objective and time boundaries) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 671 m 547 671 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 654.00 Tm (Assess the effect of proposed pre-filtration storage on a fictional aqueous bulk solution. Record Tprep) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 640.00 Tm (\(start of preparation\), T0 \(completion of preparation\), Tf-start and Tf-end \(start/end of sterile filtration\),) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 626.00 Tm (and Tfill-end \(end of aseptic filling\). The storage study covers T0 to Tf-start only. EU GMP Annex 1) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 612.00 Tm (section 8.18 also requires justified limits for the overall period from Tprep through filtration to Tfill-end,) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 598.00 Tm (including post-filtration hold and filling. These separate intervals are not validated by this study alone.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 572.00 Tm (2. Study prerequisites and design) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 561 m 547 561 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 544.00 Tm (Before execution, approve product specifications, pre-filtration bioburden limit, sampling methods,) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 530.00 Tm (qualified vessel and storage conditions, calibrated monitoring and study run count. Justify worst-case) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 516.00 Tm (product, batch size, vessel, temperature, mixing and maximum storage duration using product and) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 502.00 Tm (process knowledge. Use representative independent runs as justified by risk; define acceptance) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 488.00 Tm (criteria, sample volumes and locations before approval.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 462.00 Tm (3. Proposed sampling schedule) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 451 m 547 451 l S
+0.14 0.15 0.14 rg 48 415 499 24 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 426.00 Tm (Time from T0) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 199.71 426.00 Tm (Sample / tests) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 424.26 426.00 Tm (Purpose) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 415 m 547 415 l S
+0.96 0.94 0.90 rg 48 379 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 402.00 Tm (0 h) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 402.00 Tm (Representative bulk; bioburden, assay, pH,) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 390.00 Tm (appearance) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 402.00 Tm (Baseline) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 379 m 547 379 l S
+0.99 0.99 0.98 rg 48 355 499 24 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 366.00 Tm (24 h) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 366.00 Tm (Same applicable tests; record storage conditions) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 366.00 Tm (Intermediate trend) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 355 m 547 355 l S
+0.96 0.94 0.90 rg 48 319 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 342.00 Tm (48 h) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 342.00 Tm (Same applicable tests; sample immediately) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 330.00 Tm (before filtration if this is the maximum hold) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 342.00 Tm (Proposed maximum) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 319 m 547 319 l S
+0.99 0.99 0.98 rg 48 283 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 306.00 Tm (60 h) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 306.00 Tm (Optional separate justified challenge; not a) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 294.00 Tm (routine limit) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 306.00 Tm (Margin assessment) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 283 m 547 283 l S
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 261.00 Tm (4. Proposed acceptance framework) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 250 m 547 250 l S
+0.14 0.15 0.14 rg 48 214 499 24 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 225.00 Tm (Attribute) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 199.71 225.00 Tm (Acceptance basis / record) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 214 m 547 214 l S
+0.96 0.94 0.90 rg 48 178 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 201.00 Tm (Bioburden) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 201.00 Tm (Product/process-specific approved limit; validated method and representative) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 189.00 Tm (sample before final filter.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 178 m 547 178 l S
+0.99 0.99 0.98 rg 48 154 499 24 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 165.00 Tm (Assay and pH) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 165.00 Tm (Approved specifications or scientifically justified study limits; QC source data.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 154 m 547 154 l S
+0.96 0.94 0.90 rg 48 130 499 24 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 141.00 Tm (Appearance) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 141.00 Tm (Approved acceptance description; documented observation.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 130 m 547 130 l S
+0.99 0.99 0.98 rg 48 94 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 117.00 Tm (Storage) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 117.00 Tm (Approved temperature, vessel, mixing and time boundaries; continuous or) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 105.00 Tm (justified monitoring.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 94 m 547 94 l S
+0.96 0.94 0.90 rg 48 70 499 24 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 81.00 Tm (Study integrity) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 81.00 Tm (No unassessed critical deviations; complete sample and time traceability.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 70 m 547 70 l S
+0.82 0.79 0.73 RG 0.55 w 48 51 m 547 51 l S
+BT /F1 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 48.00 40.00 Tm (ProcessQuill | Illustrative technical sample. Not approved for operational use.) Tj ET
+BT /F2 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 503 40 Tm (1 / 2) Tj ET
 endstream
 endobj
 8 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
 endobj
 9 0 obj
-<< /Length 4805 >>
+<< /Length 4006 >>
 stream
-0.980 0.976 0.965 rg 0 0 595 842 re f
-0.141 0.153 0.137 rg 0 715 595 127 re f
-0.659 0.518 0.259 rg 0 713 595 3 re f
-BT /F2 10 Tf 0.843 0.733 0.514 rg 1 0 0 1 54 810 Tm (PROCESSQUILL  /  PHARMACEUTICAL CONSULTING) Tj ET
-BT /F1 9 Tf 1 1 1 rg 1 0 0 1 54 787 Tm (PQ-DEMO-HT-012  |  REV 01  |  DEMONSTRATION) Tj ET
-BT /F3 23 Tf 1 1 1 rg 1 0 0 1 54 755 Tm (Prospective Hold-Time Validation Protocol) Tj ET
-BT /F1 10 Tf 0.843 0.733 0.514 rg 1 0 0 1 54 725 Tm (Illustrative pre-sterile-filtration bulk hold study) Tj ET
-BT /F2 9 Tf 0.345 0.337 0.298 rg 1 0 0 1 54 691 Tm (FICTIONAL SAMPLE - NOT FOR GMP EXECUTION OR APPROVAL) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 669 Tm (05  Proposed acceptance framework) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 661 m 539 661 l S
-0.141 0.153 0.137 rg 54 632 485 22 re f
-BT /F2 9 Tf 1 1 1 rg 1 0 0 1 61 640 Tm (Attribute) Tj ET
-BT /F2 9 Tf 1 1 1 rg 1 0 0 1 186 640 Tm (Acceptance basis) Tj ET
-BT /F2 9 Tf 1 1 1 rg 1 0 0 1 406 640 Tm (Evidence) Tj ET
-1 1 1 rg 54 596 485 36 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 619 Tm (Bioburden) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 186 619 Tm (Approved product/process-specific) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 186 607 Tm (pre-filtration limit) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 406 619 Tm (Validated test records) Tj ET
-0.933 0.906 0.843 rg 54 560 485 36 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 583 Tm (Assay / pH) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 186 583 Tm (Approved specifications or justified study) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 186 571 Tm (limits) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 406 583 Tm (QC source results) Tj ET
-1 1 1 rg 54 536 485 24 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 547 Tm (Appearance) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 186 547 Tm (Approved acceptance description) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 406 547 Tm (Documented observations) Tj ET
-0.933 0.906 0.843 rg 54 500 485 36 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 523 Tm (Storage conditions) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 186 523 Tm (Approved operating ranges and time) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 186 511 Tm (boundaries) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 406 523 Tm (Calibrated time/temp) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 406 511 Tm (record) Tj ET
-1 1 1 rg 54 476 485 24 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 487 Tm (Study integrity) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 186 487 Tm (No unassessed critical deviations) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 406 487 Tm (Deviation review) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 452 Tm (06  Execution and deviations) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 444 m 539 444 l S
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 428 Tm (Site personnel execute the approved protocol, record actual start/end times, conditions and) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 414 Tm (sample identity, and retain original source records. Investigate excursions, missing samples or) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 400 Tm (out-of-specification results under approved procedures. Do not replace missing evidence with) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 386 Tm (assumed compliance.) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 357 Tm (07  Evaluation and approval) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 349 m 539 349 l S
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 333 Tm (Assess each run against predefined criteria and trends. A supported hold time may be proposed) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 319 Tm (only after all required verified results and deviations are reviewed. If evidence is insufficient,) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 305 Tm (investigate and repeat or revise the study as justified. Final approved limits are controlled in) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 291 Tm (site procedures and batch records.) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 262 Tm (08  References and status) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 254 m 539 254 l S
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 238 Tm (EU GMP Annex 1 and Annex 15, ICH Q9\(R1\) as applicable. Protocol concept only; no execution,) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 224 Tm (actual results or validated hold-time claim. Client QA approval is required before use.) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 46 m 539 46 l S
-BT /F1 8 Tf 0.345 0.337 0.298 rg 1 0 0 1 54 30 Tm (ProcessQuill | Original fictional portfolio example | processquill.github.io) Tj ET
-BT /F2 9 Tf 0.345 0.337 0.298 rg 1 0 0 1 502 30 Tm (2 / 2) Tj ET
+0.14 0.15 0.14 rg 0 727 595 115 re f
+0.69 0.53 0.30 rg 0 724 595 3 re f
+BT /F2 10 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 814.00 Tm (PROCESSQUILL  /  GMP - VALIDATION - QUALITY) Tj ET
+BT /F1 9 Tf 1 1 1 rg 1 0 0 1 48.00 793.00 Tm (PQ-DEMO-HT-012  |  REV 02  |  05 DEC 2026) Tj ET
+BT /F3 23 Tf 1 1 1 rg 1 0 0 1 48.00 768.00 Tm (Prospective Hold-Time Validation Protocol) Tj ET
+BT /F1 9.5 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 735.00 Tm (Study concept | bulk prior to sterile filtration) Tj ET
+BT /F2 8.6 Tf 0.60 0.43 0.20 rg 1 0 0 1 48.00 705.00 Tm (FICTIONAL PORTFOLIO SAMPLE  |  NO GMP APPROVAL) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 682.00 Tm (5. Execution) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 671 m 547 671 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 654.00 Tm (Record actual preparation start/end, sampling times, vessel identification, conditions, and filtration) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 640.00 Tm (start/end. Maintain closed-system integrity and avoid sampling-induced contamination. Retain original) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 626.00 Tm (time, temperature and test records. Do not extend routine manufacture beyond an existing approved) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 612.00 Tm (limit on the basis of this concept.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 586.00 Tm (6. Deviations and evaluation) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 575 m 547 575 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 558.00 Tm (Investigate excursions, missed samples and out-of-specification results under approved procedures.) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 544.00 Tm (Evaluate every run against predefined limits and trends. Do not average away failures. A proposed 48) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 530.00 Tm (h storage limit can be supported only if all required evidence is satisfactory and the overall process) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 516.00 Tm (time boundaries are separately justified. If not, investigate and repeat or revise the study through the) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 502.00 Tm (quality system.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 476.00 Tm (7. Approval and references) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 465 m 547 465 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 448.00 Tm (Protocol concept: execution and approval pending. No hold time is validated by this document.) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 434.00 Tm (Transfer approved limits into the relevant SOP and batch record after completion. References: EU) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 420.00 Tm (GMP Annex 1, sections 8.18 and 8.85; Annex 15; ICH Q9\(R1\).) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 394.00 Tm (Revision history) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 383 m 547 383 l S
+0.14 0.15 0.14 rg 48 347 499 24 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 358.00 Tm (Revision) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 199.71 358.00 Tm (Date) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 424.26 358.00 Tm (Change) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 347 m 547 347 l S
+0.96 0.94 0.90 rg 48 287 499 60 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 334.00 Tm (02) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 334.00 Tm (05 Dec 2026) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 334.00 Tm (Technical and editorial) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 322.00 Tm (revision of the portfolio) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 310.00 Tm (sample; supersedes) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 298.00 Tm (revision 01.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 287 m 547 287 l S
+0.82 0.79 0.73 RG 0.55 w 48 51 m 547 51 l S
+BT /F1 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 48.00 40.00 Tm (ProcessQuill | Illustrative technical sample. Not approved for operational use.) Tj ET
+BT /F2 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 503 40 Tm (2 / 2) Tj ET
 endstream
 endobj
+10 0 obj
+<< /Title (Prospective Hold-Time Validation Protocol) /Author (ProcessQuill) /Subject (Illustrative technical portfolio sample - Revision 02) /CreationDate (D:20261205) /ModDate (D:20261205) >>
+endobj
 xref
-0 10
+0 11
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
 0000000121 00000 n 
-0000000191 00000 n 
-0000000266 00000 n 
-0000000338 00000 n 
-0000000484 00000 n 
-0000005181 00000 n 
-0000005327 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000419 00000 n 
+0000000565 00000 n 
+0000007477 00000 n 
+0000007623 00000 n 
+0000011680 00000 n 
 trailer
-<< /Size 10 /Root 1 0 R >>
+<< /Size 11 /Root 1 0 R /Info 10 0 R >>
 startxref
-10183
+11890
 %%EOF

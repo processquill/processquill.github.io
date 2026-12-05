@@ -1,732 +1,206 @@
 %PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<<
-/F1 2 0 R /F2 3 0 R
->>
+<< /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
->>
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
 endobj
 3 0 obj
-<<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
 endobj
 4 0 obj
-<<
-/Contents 9 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 8 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<<
-/Contents 10 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 8 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>
 endobj
 6 0 obj
-<<
-/PageMode /UseNone /Pages 8 0 R /Type /Catalog
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
 endobj
 7 0 obj
-<<
-/Author (ProcessQuill) /CreationDate (D:20260915085516+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20260915085516+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Process FMEA & Quality Risk Assessment) /Trapped /False
->>
+<< /Length 7537 >>
+stream
+0.14 0.15 0.14 rg 0 727 595 115 re f
+0.69 0.53 0.30 rg 0 724 595 3 re f
+BT /F2 10 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 814.00 Tm (PROCESSQUILL  /  GMP - VALIDATION - QUALITY) Tj ET
+BT /F1 9 Tf 1 1 1 rg 1 0 0 1 48.00 793.00 Tm (PQ-DEMO-FMEA-001  |  REV 02  |  05 DEC 2026) Tj ET
+BT /F3 23 Tf 1 1 1 rg 1 0 0 1 48.00 768.00 Tm (Process FMEA & Quality Risk Assessment) Tj ET
+BT /F1 9.5 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 735.00 Tm (Quality risk management | filtration and transfer) Tj ET
+BT /F2 8.6 Tf 0.60 0.43 0.20 rg 1 0 0 1 48.00 705.00 Tm (FICTIONAL PORTFOLIO SAMPLE  |  NO GMP APPROVAL) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 682.00 Tm (1. Purpose and scope) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 671 m 547 671 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 654.00 Tm (Identify and prioritise product-quality risks for sterile filtration and subsequent aseptic transfer. The) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 640.00 Tm (assessment covers filter selection and assembly, differential pressure, pre-filtration bulk hold and) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 626.00 Tm (aseptic connection. Scores and existing controls are assumed for this example and require verification) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 612.00 Tm (at the site.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 586.00 Tm (2. Risk method) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 575 m 547 575 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 558.00 Tm (Score severity \(S\), occurrence \(O\) and difficulty of detection \(D\) on a 1-5 scale. S: 1 negligible, 3) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 544.00 Tm (significant quality impact, 5 potential critical product or patient impact. O: 1 remote, 3 occasional, 5) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 530.00 Tm (frequent. D: 1 readily detected before impact, 3 partly detectable, 5 unlikely to be detected.) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 516.00 Tm (Intermediate scores require justification. RPN = S x O x D; example bands 1-19 low, 20-39 medium,) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 502.00 Tm (40-125 high. Any S=5 requires explicit QA review regardless of RPN.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 476.00 Tm (3. Initial risk register) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 465 m 547 465 l S
+0.14 0.15 0.14 rg 48 429 499 24 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 440.00 Tm (Failure mode / effect) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 189.73 440.00 Tm (Assumed control) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 329.45 440.00 Tm (S/O/D = RPN) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 419.27 440.00 Tm (Proposed verification) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 429 m 547 429 l S
+0.96 0.94 0.90 rg 48 393 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 416.00 Tm (Incorrect filter / reduced) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 404.00 Tm (retention) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 189.73 416.00 Tm (Approved BOM; filter ID;) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 189.73 404.00 Tm (PUPSIT) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 329.45 416.00 Tm (5/2/2 = 20) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 419.27 416.00 Tm (Verify filter identity and) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 419.27 404.00 Tm (assembly record.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 393 m 547 393 l S
+0.99 0.99 0.98 rg 48 357 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 380.00 Tm (Filter damage / loss of) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 368.00 Tm (sterility assurance) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 189.73 380.00 Tm (Controlled setup; PUPSIT) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 329.45 380.00 Tm (5/2/3 = 30) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 419.27 380.00 Tm (Challenge assembly and) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 419.27 368.00 Tm (integrity procedure.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 357 m 547 357 l S
+0.96 0.94 0.90 rg 48 321 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 344.00 Tm (Excess pressure / filter) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 332.00 Tm (stress) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 189.73 344.00 Tm (Pressure alarm and stop limit) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 329.45 344.00 Tm (4/2/2 = 16) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 419.27 344.00 Tm (Verify alarm, stop and) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 419.27 332.00 Tm (operating range.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 321 m 547 321 l S
+0.99 0.99 0.98 rg 48 285 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 308.00 Tm (Extended bulk hold /) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 296.00 Tm (bioburden growth) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 189.73 308.00 Tm (Hold time and temperature) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 189.73 296.00 Tm (controls) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 329.45 308.00 Tm (4/3/3 = 36) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 419.27 308.00 Tm (Prospective hold-time study) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 419.27 296.00 Tm (and monitoring.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 285 m 547 285 l S
+0.96 0.94 0.90 rg 48 237 499 48 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 272.00 Tm (Aseptic connection breach /) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 260.00 Tm (contamination) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 189.73 272.00 Tm (Qualified connection; Grade) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 189.73 260.00 Tm (A protection) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 329.45 272.00 Tm (5/2/4 = 40) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 419.27 272.00 Tm (Challenge interventions in) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 419.27 260.00 Tm (APS and verify operator) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 419.27 248.00 Tm (qualification.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 237 m 547 237 l S
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 215.00 Tm (4. Action plan and target residual risks) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 204 m 547 204 l S
+0.14 0.15 0.14 rg 48 168 499 24 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 179.00 Tm (Action / owner) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 199.71 179.00 Tm (Target S/O/D = RPN) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 424.26 179.00 Tm (Closure evidence) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 168 m 547 168 l S
+0.96 0.94 0.90 rg 48 132 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 155.00 Tm (Filter ID / production) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 155.00 Tm (5/1/1 = 5) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 155.00 Tm (Traceable ID check;) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 143.00 Tm (documented challenge.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 132 m 547 132 l S
+0.99 0.99 0.98 rg 48 96 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 119.00 Tm (Assembly / validation) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 119.00 Tm (5/1/2 = 10) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 119.00 Tm (Verified PUPSIT and setup) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 107.00 Tm (controls.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 96 m 547 96 l S
+0.82 0.79 0.73 RG 0.55 w 48 51 m 547 51 l S
+BT /F1 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 48.00 40.00 Tm (ProcessQuill | Illustrative technical sample. Not approved for operational use.) Tj ET
+BT /F2 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 503 40 Tm (1 / 2) Tj ET
+endstream
 endobj
 8 0 obj
-<<
-/Count 2 /Kids [ 4 0 R 5 0 R ] /Type /Pages
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
 endobj
 9 0 obj
-<< /Length 3251 >>
+<< /Length 4593 >>
 stream
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-.854902 .827451 .772549 RG
-.4 w
-n 51.02362 39.68504 m 544.252 39.68504 l S
-BT /F1 7.2 Tf 8.64 TL ET
-.384314 .372549 .333333 rg
-BT 1 0 0 1 51.02362 24.09449 Tm (ProcessQuill - Fictional demonstration sample - Not for operational use) Tj T* ET
-BT 1 0 0 1 521.4352 24.09449 Tm (Page 1) Tj T* ET
-Q
-q
-1 0 0 1 57.02362 759.3543 cm
-Q
-q
-1 0 0 1 51.02362 727.3543 cm
-q
-.141176 .152941 .137255 rg
-n 0 32 493.2283 -32 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 10 10 cm
-q
-BT 1 0 0 1 0 -4 Tm 12 TL /F2 16 Tf 1 1 1 rg (Process) Tj .843137 .733333 .513725 rg (Quill) Tj T* ET
-Q
-Q
-q
-1 0 0 1 265.1181 10 cm
-q
-.933333 .905882 .843137 rg
-BT 1 0 0 1 0 4 Tm /F2 8 Tf 12 TL 53.66224 0 Td (NON-CONFIDENTIAL PORTFOLIO SAMPLE) Tj T* -53.66224 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 57.02362 687.6693 cm
-Q
-q
-1 0 0 1 57.02362 631.6693 cm
-q
-BT 1 0 0 1 0 32 Tm 71.89417 0 Td 28 TL /F2 24 Tf .141176 .152941 .137255 rg (Process FMEA & Quality Risk) Tj T* 98.028 0 Td (Assessment) Tj T* -169.9222 0 Td ET
-Q
-Q
-q
-1 0 0 1 57.02362 603.6693 cm
-q
-.384314 .372549 .333333 rg
-BT 1 0 0 1 0 5 Tm /F1 11 Tf 16 TL (Illustrative pharmaceutical FMEA showing how failure modes and controls drive validation strategy.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 68.0315 441.6693 cm
-q
-.980392 .976471 .964706 rg
-n 0 144 119.0551 -144 re f*
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 129.5 Tm (Document ID) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 129.5 Tm (PQ-DEMO-FMEA-001) Tj T* ET
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 105.5 Tm (Version) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 105.5 Tm (01) Tj T* ET
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 81.5 Tm (Discipline) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 81.5 Tm (Quality risk management) Tj T* ET
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 57.5 Tm (Deliverable type) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 57.5 Tm (FMEA / risk assessment) Tj T* ET
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 33.5 Tm (Status) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 33.5 Tm (Fictional demonstration sample) Tj T* ET
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 9.5 Tm (Prepared for) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 9.5 Tm (Public ProcessQuill portfolio) Tj T* ET
-q
-1 J
-1 j
-.854902 .827451 .772549 RG
-.45 w
-n 0 144 m 459.2126 144 l S
-n 0 0 m 459.2126 0 l S
-n 0 0 m 0 144 l S
-n 459.2126 0 m 459.2126 144 l S
-n 0 120 m 459.2126 120 l S
-n 0 96 m 459.2126 96 l S
-n 0 72 m 459.2126 72 l S
-n 0 48 m 459.2126 48 l S
-n 0 24 m 459.2126 24 l S
-n 119.0551 0 m 119.0551 144 l S
-Q
-Q
-Q
-q
-1 0 0 1 57.02362 413.3228 cm
-Q
-q
-1 0 0 1 57.02362 372.8228 cm
-q
-.890196 .784314 .368627 RG
-.5 w
-1 .968627 .839216 rg
-n -7 -7 495.2283 48.5 re B*
-Q
-q
-.435294 .321569 0 rg
-BT 1 0 0 1 0 26.3 Tm /F2 8.2 Tf 11.5 TL (This document is intentionally fictional. It demonstrates document architecture, technical reasoning and presentation style) Tj T* (only. It does not contain employer, client or proprietary data and must not be used as an approved GMP instruction,) Tj T* (protocol or validation record.) Tj T* ET
-Q
-Q
- 
-
+0.14 0.15 0.14 rg 0 727 595 115 re f
+0.69 0.53 0.30 rg 0 724 595 3 re f
+BT /F2 10 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 814.00 Tm (PROCESSQUILL  /  GMP - VALIDATION - QUALITY) Tj ET
+BT /F1 9 Tf 1 1 1 rg 1 0 0 1 48.00 793.00 Tm (PQ-DEMO-FMEA-001  |  REV 02  |  05 DEC 2026) Tj ET
+BT /F3 23 Tf 1 1 1 rg 1 0 0 1 48.00 768.00 Tm (Process FMEA & Quality Risk Assessment) Tj ET
+BT /F1 9.5 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 735.00 Tm (Quality risk management | filtration and transfer) Tj ET
+BT /F2 8.6 Tf 0.60 0.43 0.20 rg 1 0 0 1 48.00 705.00 Tm (FICTIONAL PORTFOLIO SAMPLE  |  NO GMP APPROVAL) Tj ET
+0.14 0.15 0.14 rg 48 663 499 24 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 674.00 Tm (Action / owner) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 199.71 674.00 Tm (Target S/O/D = RPN) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 424.26 674.00 Tm (Closure evidence) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 663 m 547 663 l S
+0.96 0.94 0.90 rg 48 627 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 650.00 Tm (Pressure / engineering) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 650.00 Tm (4/1/1 = 4) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 650.00 Tm (Alarm and stop test;) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 638.00 Tm (calibrated sensor.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 627 m 547 627 l S
+0.99 0.99 0.98 rg 48 591 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 614.00 Tm (Hold / validation and QC) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 614.00 Tm (4/1/2 = 8) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 614.00 Tm (Approved study and) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 602.00 Tm (monitoring limits.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 591 m 547 591 l S
+0.96 0.94 0.90 rg 48 555 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 578.00 Tm (Connection / production and) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 566.00 Tm (QA) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 578.00 Tm (5/1/2 = 10) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 578.00 Tm (Approved APS and) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 566.00 Tm (operator qualification.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 555 m 547 555 l S
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 533.00 Tm (5. Risk decision and follow-up) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 522 m 547 522 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 505.00 Tm (The aseptic connection breach and bulk hold require priority action; all severity-5 items require review.) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 491.00 Tm (Target scores are estimates only. No residual risk is accepted before implementation and effectiveness) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 477.00 Tm (verification. Link approved actions to validation protocols and change control; reassess after relevant) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 463.00 Tm (deviations or process changes.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 437.00 Tm (6. References) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 426 m 547 426 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 409.00 Tm (ICH Q9\(R1\), Quality Risk Management; EU GMP Annex 1, sections 8 and 9; Annex 15. The example) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 395.00 Tm (scoring thresholds are internal assumptions, not regulatory limits.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 369.00 Tm (Revision history) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 358 m 547 358 l S
+0.14 0.15 0.14 rg 48 322 499 24 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 333.00 Tm (Revision) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 199.71 333.00 Tm (Date) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 424.26 333.00 Tm (Change) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 322 m 547 322 l S
+0.96 0.94 0.90 rg 48 262 499 60 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 309.00 Tm (02) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 309.00 Tm (05 Dec 2026) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 309.00 Tm (Technical and editorial) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 297.00 Tm (revision of the portfolio) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 285.00 Tm (sample; supersedes) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 273.00 Tm (revision 01.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 262 m 547 262 l S
+0.82 0.79 0.73 RG 0.55 w 48 51 m 547 51 l S
+BT /F1 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 48.00 40.00 Tm (ProcessQuill | Illustrative technical sample. Not approved for operational use.) Tj ET
+BT /F2 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 503 40 Tm (2 / 2) Tj ET
 endstream
 endobj
 10 0 obj
-<< /Length 10900 >>
-stream
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-.854902 .827451 .772549 RG
-.4 w
-n 51.02362 39.68504 m 544.252 39.68504 l S
-BT /F1 7.2 Tf 8.64 TL ET
-.384314 .372549 .333333 rg
-BT 1 0 0 1 51.02362 24.09449 Tm (ProcessQuill - Fictional demonstration sample - Not for operational use) Tj T* ET
-BT 1 0 0 1 521.4352 24.09449 Tm (Page 2) Tj T* ET
-Q
-q
-1 0 0 1 57.02362 768.7008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (1. Purpose and scope) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 734.3008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 17.2 Tm /F1 9.2 Tf 13.2 TL (This sample FMEA demonstrates how process risk should drive validation depth rather than exist as a separate) Tj T* (scoring exercise. It covers selected failure modes for a fictional sterile-filtration and aseptic-transfer process.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 705.3008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (2. Scoring model) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 684.1008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Severity \(S\): 1 = negligible impact, 5 = potential critical product-quality or patient impact.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 664.9008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Occurrence \(O\): 1 = remote, 5 = frequent / expected without additional control.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 645.7008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Detection \(D\): 1 = almost certain detection before impact, 5 = low probability of timely detection.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 626.5008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Illustrative RPN = S x O x D. The example uses qualitative judgment alongside the numeric score.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 597.5008 cm
-q
-.890196 .784314 .368627 RG
-.5 w
-1 .968627 .839216 rg
-n -7 -7 495.2283 37 re B*
-Q
-q
-.435294 .321569 0 rg
-BT 1 0 0 1 0 14.8 Tm /F2 8.2 Tf 11.5 TL (Numeric thresholds are intentionally illustrative. A real QRM procedure must define the approved scoring and escalation) Tj T* (method.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 568.5008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (3. Example FMEA table) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 389.2008 cm
-q
-.188235 .2 .180392 rg
-n 0 171.3 518.7402 -19 re f*
-1 1 1 rg
-n 0 152.3 518.7402 -28.6 re f*
-.980392 .976471 .964706 rg
-n 0 123.7 518.7402 -28.6 re f*
-1 1 1 rg
-n 0 95.1 518.7402 -28.6 re f*
-.980392 .976471 .964706 rg
-n 0 66.5 518.7402 -28.6 re f*
-1 1 1 rg
-n 0 37.9 518.7402 -37.9 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 5 157.3 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Failure mode) Tj T* ET
-Q
-Q
-q
-1 0 0 1 92.87402 157.3 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Potential effect) Tj T* ET
-Q
-Q
-q
-1 0 0 1 203.4252 157.3 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (S) Tj T* ET
-Q
-Q
-q
-1 0 0 1 226.1024 157.3 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (O) Tj T* ET
-Q
-Q
-q
-1 0 0 1 248.7795 157.3 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (D) Tj T* ET
-Q
-Q
-q
-1 0 0 1 271.4567 157.3 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (RPN) Tj T* ET
-Q
-Q
-q
-1 0 0 1 302.6378 157.3 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Existing controls) Tj T* ET
-Q
-Q
-q
-1 0 0 1 416.0236 157.3 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Validation / action) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 138 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Incorrect filter installed) Tj T* ET
-Q
-Q
-q
-1 0 0 1 92.87402 128.7 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL (Loss of validated retention) Tj T* (performance) Tj T* ET
-Q
-Q
-q
-1 0 0 1 203.4252 138 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (5) Tj T* ET
-Q
-Q
-q
-1 0 0 1 226.1024 138 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (2) Tj T* ET
-Q
-Q
-q
-1 0 0 1 248.7795 138 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (2) Tj T* ET
-Q
-Q
-q
-1 0 0 1 271.4567 138 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (20) Tj T* ET
-Q
-Q
-q
-1 0 0 1 302.6378 128.7 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL (Filter ID verification; approved) Tj T* (BOM; pre-use integrity) Tj T* ET
-Q
-Q
-q
-1 0 0 1 416.0236 128.7 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL (Maintain; verify traceability in) Tj T* (batch record) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 100.1 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL (Filter damaged during) Tj T* (setup) Tj T* ET
-Q
-Q
-q
-1 0 0 1 92.87402 100.1 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL (Potential loss of sterility) Tj T* (assurance) Tj T* ET
-Q
-Q
-q
-1 0 0 1 203.4252 109.4 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (5) Tj T* ET
-Q
-Q
-q
-1 0 0 1 226.1024 109.4 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (2) Tj T* ET
-Q
-Q
-q
-1 0 0 1 248.7795 109.4 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (3) Tj T* ET
-Q
-Q
-q
-1 0 0 1 271.4567 109.4 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (30) Tj T* ET
-Q
-Q
-q
-1 0 0 1 302.6378 100.1 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL (Visual check; pre-use integrity;) Tj T* (controlled assembly) Tj T* ET
-Q
-Q
-q
-1 0 0 1 416.0236 100.1 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL (Challenge setup and integrity) Tj T* (sequence during validation) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 71.5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL (Differential pressure) Tj T* (exceeds limit) Tj T* ET
-Q
-Q
-q
-1 0 0 1 92.87402 71.5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL (Filter stress / reduced process) Tj T* (control) Tj T* ET
-Q
-Q
-q
-1 0 0 1 203.4252 80.8 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (4) Tj T* ET
-Q
-Q
-q
-1 0 0 1 226.1024 80.8 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (2) Tj T* ET
-Q
-Q
-q
-1 0 0 1 248.7795 80.8 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (2) Tj T* ET
-Q
-Q
-q
-1 0 0 1 271.4567 80.8 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (16) Tj T* ET
-Q
-Q
-q
-1 0 0 1 302.6378 71.5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL (Pressure monitoring; alarm /) Tj T* (stop limit) Tj T* ET
-Q
-Q
-q
-1 0 0 1 416.0236 71.5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL (Verify alarm and defined) Tj T* (operating envelope) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 42.9 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL (Excessive bulk hold) Tj T* (before filtration) Tj T* ET
-Q
-Q
-q
-1 0 0 1 92.87402 42.9 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL (Bioburden growth before) Tj T* (sterile filtration) Tj T* ET
-Q
-Q
-q
-1 0 0 1 203.4252 52.2 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (4) Tj T* ET
-Q
-Q
-q
-1 0 0 1 226.1024 52.2 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (3) Tj T* ET
-Q
-Q
-q
-1 0 0 1 248.7795 52.2 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (3) Tj T* ET
-Q
-Q
-q
-1 0 0 1 271.4567 52.2 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (36) Tj T* ET
-Q
-Q
-q
-1 0 0 1 302.6378 42.9 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL (Approved hold time;) Tj T* (temperature control) Tj T* ET
-Q
-Q
-q
-1 0 0 1 416.0236 42.9 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL (Dedicated hold-time evidence) Tj T* (/ monitoring) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 14.3 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL (Aseptic connection) Tj T* (compromised) Tj T* ET
-Q
-Q
-q
-1 0 0 1 92.87402 23.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Post-filter contamination) Tj T* ET
-Q
-Q
-q
-1 0 0 1 203.4252 23.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (5) Tj T* ET
-Q
-Q
-q
-1 0 0 1 226.1024 23.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (2) Tj T* ET
-Q
-Q
-q
-1 0 0 1 248.7795 23.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (4) Tj T* ET
-Q
-Q
-q
-1 0 0 1 271.4567 23.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (40) Tj T* ET
-Q
-Q
-q
-1 0 0 1 302.6378 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 20.5 Tm /F1 7.4 Tf 9.3 TL (Qualified connection method;) Tj T* (Grade A protection; operator) Tj T* (qualification) Tj T* ET
-Q
-Q
-q
-1 0 0 1 416.0236 14.3 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL -0.089032 Tw (Include intervention challenge) Tj T* 0 Tw (in APS / training) Tj T* ET
-Q
-Q
-q
-1 J
-1 j
-.854902 .827451 .772549 RG
-.35 w
-n 0 171.3 m 518.7402 171.3 l S
-n 0 0 m 518.7402 0 l S
-n 0 0 m 0 171.3 l S
-n 518.7402 0 m 518.7402 171.3 l S
-n 0 152.3 m 518.7402 152.3 l S
-n 0 123.7 m 518.7402 123.7 l S
-n 0 95.1 m 518.7402 95.1 l S
-n 0 66.5 m 518.7402 66.5 l S
-n 0 37.9 m 518.7402 37.9 l S
-n 87.87402 0 m 87.87402 171.3 l S
-n 198.4252 0 m 198.4252 171.3 l S
-n 221.1024 0 m 221.1024 171.3 l S
-n 243.7795 0 m 243.7795 171.3 l S
-n 266.4567 0 m 266.4567 171.3 l S
-n 297.6378 0 m 297.6378 171.3 l S
-n 411.0236 0 m 411.0236 171.3 l S
-Q
-Q
-Q
-q
-1 0 0 1 57.02362 360.2008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (4. Risk-based validation decisions) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 339.0008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 High-severity risks should influence validation even where occurrence is low.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 306.6008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 17.2 Tm /F1 9.2 Tf 13.2 TL (\177 Controls that rely on operator technique should be challenged through training, observation or APS rather than) Tj T* (accepted only on procedure text.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 287.4008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Monitoring limits and alarms should be verified where they are credited as preventive or detective controls.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 268.2008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Residual risk should be documented after actions and linked to routine control strategy.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 239.2008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (5. Conclusion) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 207.2008 cm
-q
-.658824 .517647 .258824 RG
-.6 w
-.933333 .905882 .843137 rg
-n -7 -7 495.2283 38 re B*
-Q
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 15.6 Tm /F2 8.4 Tf 12 TL (A useful FMEA creates a direct line from failure mode to control to validation evidence. This sample therefore treats risk) Tj T* (ranking as an input to test strategy, not as an isolated table.) Tj T* ET
-Q
-Q
- 
-
-endstream
+<< /Title (Process FMEA & Quality Risk Assessment) /Author (ProcessQuill) /Subject (Illustrative technical portfolio sample - Revision 02) /CreationDate (D:20261205) /ModDate (D:20261205) >>
 endobj
 xref
 0 11
 0000000000 65535 f 
-0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000524 00000 n 
-0000000728 00000 n 
-0000000796 00000 n 
-0000001100 00000 n 
-0000001165 00000 n 
-0000004468 00000 n 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000419 00000 n 
+0000000565 00000 n 
+0000008153 00000 n 
+0000008299 00000 n 
+0000012943 00000 n 
 trailer
-<<
-/ID 
-[<e65bc18649957b90856a313a8788ab46><e65bc18649957b90856a313a8788ab46>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 7 0 R
-/Root 6 0 R
-/Size 11
->>
+<< /Size 11 /Root 1 0 R /Info 10 0 R >>
 startxref
-15422
+13150
 %%EOF

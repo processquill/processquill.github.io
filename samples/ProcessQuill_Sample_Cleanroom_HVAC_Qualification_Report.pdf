@@ -1,796 +1,180 @@
 %PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<<
-/F1 2 0 R /F2 3 0 R
->>
+<< /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
->>
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
 endobj
 3 0 obj
-<<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
 endobj
 4 0 obj
-<<
-/Contents 10 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 9 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<<
-/Contents 11 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 9 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>
 endobj
 6 0 obj
-<<
-/Contents 12 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 9 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
 endobj
 7 0 obj
-<<
-/PageMode /UseNone /Pages 9 0 R /Type /Catalog
->>
+<< /Length 6755 >>
+stream
+0.14 0.15 0.14 rg 0 727 595 115 re f
+0.69 0.53 0.30 rg 0 724 595 3 re f
+BT /F2 10 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 814.00 Tm (PROCESSQUILL  /  GMP - VALIDATION - QUALITY) Tj ET
+BT /F1 9 Tf 1 1 1 rg 1 0 0 1 48.00 793.00 Tm (PQ-DEMO-HVAC-001  |  REV 02  |  05 DEC 2026) Tj ET
+BT /F3 23 Tf 1 1 1 rg 1 0 0 1 48.00 768.00 Tm (Cleanroom & HVAC Qualification Report) Tj ET
+BT /F1 9.5 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 735.00 Tm (Facility qualification | AHU-02) Tj ET
+BT /F2 8.6 Tf 0.60 0.43 0.20 rg 1 0 0 1 48.00 705.00 Tm (FICTIONAL PORTFOLIO SAMPLE  |  NO GMP APPROVAL) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 682.00 Tm (1. Purpose and scope) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 671 m 547 671 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 654.00 Tm (Assess the Grade C preparation room and adjacent Grade D support room supplied by AHU-02. The) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 640.00 Tm (boundary includes the air-handling unit, terminal HEPA filters, supply and return paths, pressure) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 626.00 Tm (monitoring and associated controls. Results below are hypothetical and do not establish an actual) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 612.00 Tm (classified state.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 586.00 Tm (2. Prerequisites and test conditions) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 575 m 547 575 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 558.00 Tm (Confirm approved room data sheets, drawings, filter identification, calibration, cleaning status and) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 544.00 Tm (occupancy conditions. Qualification includes at-rest and, where required, in-operation classification,) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 530.00 Tm (filter integrity, airflow, pressure cascade, recovery, airflow visualisation and microbiological qualification) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 516.00 Tm (as applicable to the room use and contamination control strategy \(CCS\).) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 490.00 Tm (3. Results and acceptance) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 479 m 547 479 l S
+0.14 0.15 0.14 rg 48 431 499 36 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 454.00 Tm (Test / location) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 199.71 454.00 Tm (Illustrative result) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 424.26 454.00 Tm (Acceptance /) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 424.26 442.00 Tm (assessment) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 431 m 547 431 l S
+0.96 0.94 0.90 rg 48 383 499 48 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 418.00 Tm (Terminal HEPA filters) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 418.00 Tm (Pass \(assumed\)) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 418.00 Tm (No leak above approved) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 406.00 Tm (scan limit; detailed test) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 394.00 Tm (sheets required.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 383 m 547 383 l S
+0.99 0.99 0.98 rg 48 335 499 48 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 370.00 Tm (Supply airflow) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 370.00 Tm (Not provided) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 370.00 Tm (Compare measured) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 358.00 Tm (volume and air changes) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 346.00 Tm (with approved design.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 335 m 547 335 l S
+0.96 0.94 0.90 rg 48 299 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 322.00 Tm (Grade C to Grade D) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 322.00 Tm (12-15 Pa) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 322.00 Tm (Example target 10-20 Pa;) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 310.00 Tm (satisfactory.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 299 m 547 299 l S
+0.99 0.99 0.98 rg 48 251 499 48 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 286.00 Tm (Grade D to unclassified) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 286.00 Tm (7-10 Pa) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 286.00 Tm (Below 10 Pa guidance at) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 274.00 Tm (times; assess design/CCS) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 262.00 Tm (justification or correct.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 251 m 547 251 l S
+0.96 0.94 0.90 rg 48 203 499 48 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 238.00 Tm (Grade C particle classification) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 238.00 Tm (At-rest pass \(assumed\)) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 238.00 Tm (Verify raw counts;) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 226.00 Tm (in-operation classification) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 214.00 Tm (outstanding.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 203 m 547 203 l S
+0.99 0.99 0.98 rg 48 155 499 48 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 190.00 Tm (Grade D classification) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 190.00 Tm (Not provided) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 190.00 Tm (At-rest limits applicable;) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 178.00 Tm (define operational limits by) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 166.00 Tm (risk.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 155 m 547 155 l S
+0.96 0.94 0.90 rg 48 119 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 142.00 Tm (Grade C recovery) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 142.00 Tm (11 min) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 142.00 Tm (Example limit <=15 min;) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 130.00 Tm (satisfactory.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 119 m 547 119 l S
+0.99 0.99 0.98 rg 48 71 499 48 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 106.00 Tm (Airflow visualisation / microbial) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 94.00 Tm (tests) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 106.00 Tm (Not provided) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 106.00 Tm (Document applicable) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 94.00 Tm (studies and approved) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 82.00 Tm (results.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 71 m 547 71 l S
+0.82 0.79 0.73 RG 0.55 w 48 51 m 547 51 l S
+BT /F1 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 48.00 40.00 Tm (ProcessQuill | Illustrative technical sample. Not approved for operational use.) Tj ET
+BT /F2 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 503 40 Tm (1 / 2) Tj ET
+endstream
 endobj
 8 0 obj
-<<
-/Author (ProcessQuill) /CreationDate (D:20260915085516+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20260915085516+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Cleanroom & HVAC Qualification Report) /Trapped /False
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
 endobj
 9 0 obj
-<<
-/Count 3 /Kids [ 4 0 R 5 0 R 6 0 R ] /Type /Pages
->>
+<< /Length 3906 >>
+stream
+0.14 0.15 0.14 rg 0 727 595 115 re f
+0.69 0.53 0.30 rg 0 724 595 3 re f
+BT /F2 10 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 814.00 Tm (PROCESSQUILL  /  GMP - VALIDATION - QUALITY) Tj ET
+BT /F1 9 Tf 1 1 1 rg 1 0 0 1 48.00 793.00 Tm (PQ-DEMO-HVAC-001  |  REV 02  |  05 DEC 2026) Tj ET
+BT /F3 23 Tf 1 1 1 rg 1 0 0 1 48.00 768.00 Tm (Cleanroom & HVAC Qualification Report) Tj ET
+BT /F1 9.5 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 735.00 Tm (Facility qualification | AHU-02) Tj ET
+BT /F2 8.6 Tf 0.60 0.43 0.20 rg 1 0 0 1 48.00 705.00 Tm (FICTIONAL PORTFOLIO SAMPLE  |  NO GMP APPROVAL) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 682.00 Tm (4. Qualification assessment) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 671 m 547 671 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 654.00 Tm (The pressure cascade from Grade C to Grade D meets the illustrative design range. The lower) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 640.00 Tm (differential from Grade D to the unclassified area requires assessment against the CCS. Confirm) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 626.00 Tm (airflow direction and pressure alarm response, including representative door operation. The results are) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 612.00 Tm (insufficient for a full qualification decision because several essential records are absent.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 586.00 Tm (5. Decision and lifecycle) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 575 m 547 575 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 558.00 Tm (Release is pending review of the pressure finding and completion of the outstanding studies.) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 544.00 Tm (Requalification of Grade C and D areas is required at intervals not exceeding 12 months under Annex) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 530.00 Tm (1, with additional assessment after relevant changes or remedial work. Routine monitoring is not a) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 516.00 Tm (substitute for requalification.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 490.00 Tm (6. Supporting documents) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 479 m 547 479 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 462.00 Tm (Room specifications; HVAC drawings; HEPA scan, airflow, pressure, particle and recovery data; airflow) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 448.00 Tm (visualisation and microbial qualification records; instrument certificates; deviations and change records.) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 434.00 Tm (References: EU GMP Annex 1, sections 4.23-4.32; Annex 15, sections 2-4.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 408.00 Tm (Revision history) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 397 m 547 397 l S
+0.14 0.15 0.14 rg 48 361 499 24 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 372.00 Tm (Revision) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 199.71 372.00 Tm (Date) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 424.26 372.00 Tm (Change) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 361 m 547 361 l S
+0.96 0.94 0.90 rg 48 301 499 60 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 348.00 Tm (02) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 348.00 Tm (05 Dec 2026) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 348.00 Tm (Technical and editorial) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 336.00 Tm (revision of the portfolio) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 324.00 Tm (sample; supersedes) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 312.00 Tm (revision 01.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 301 m 547 301 l S
+0.82 0.79 0.73 RG 0.55 w 48 51 m 547 51 l S
+BT /F1 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 48.00 40.00 Tm (ProcessQuill | Illustrative technical sample. Not approved for operational use.) Tj ET
+BT /F2 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 503 40 Tm (2 / 2) Tj ET
+endstream
 endobj
 10 0 obj
-<< /Length 3267 >>
-stream
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-.854902 .827451 .772549 RG
-.4 w
-n 51.02362 39.68504 m 544.252 39.68504 l S
-BT /F1 7.2 Tf 8.64 TL ET
-.384314 .372549 .333333 rg
-BT 1 0 0 1 51.02362 24.09449 Tm (ProcessQuill - Fictional demonstration sample - Not for operational use) Tj T* ET
-BT 1 0 0 1 521.4352 24.09449 Tm (Page 1) Tj T* ET
-Q
-q
-1 0 0 1 57.02362 759.3543 cm
-Q
-q
-1 0 0 1 51.02362 727.3543 cm
-q
-.141176 .152941 .137255 rg
-n 0 32 493.2283 -32 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 10 10 cm
-q
-BT 1 0 0 1 0 -4 Tm 12 TL /F2 16 Tf 1 1 1 rg (Process) Tj .843137 .733333 .513725 rg (Quill) Tj T* ET
-Q
-Q
-q
-1 0 0 1 265.1181 10 cm
-q
-.933333 .905882 .843137 rg
-BT 1 0 0 1 0 4 Tm /F2 8 Tf 12 TL 53.66224 0 Td (NON-CONFIDENTIAL PORTFOLIO SAMPLE) Tj T* -53.66224 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 57.02362 687.6693 cm
-Q
-q
-1 0 0 1 57.02362 659.6693 cm
-q
-BT 1 0 0 1 0 4 Tm 10.58617 0 Td 28 TL /F2 24 Tf .141176 .152941 .137255 rg (Cleanroom & HVAC Qualification Report) Tj T* -10.58617 0 Td ET
-Q
-Q
-q
-1 0 0 1 57.02362 615.6693 cm
-q
-.384314 .372549 .333333 rg
-BT 1 0 0 1 0 21 Tm /F1 11 Tf 16 TL (Illustrative facility qualification structure covering HEPA integrity, airflow, pressure, classification) Tj T* (and recovery.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 68.0315 453.6693 cm
-q
-.980392 .976471 .964706 rg
-n 0 144 119.0551 -144 re f*
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 129.5 Tm (Document ID) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 129.5 Tm (PQ-DEMO-HVAC-001) Tj T* ET
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 105.5 Tm (Version) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 105.5 Tm (01) Tj T* ET
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 81.5 Tm (Discipline) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 81.5 Tm (Facility / cleanroom qualification) Tj T* ET
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 57.5 Tm (Deliverable type) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 57.5 Tm (Qualification report) Tj T* ET
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 33.5 Tm (Status) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 33.5 Tm (Fictional demonstration sample) Tj T* ET
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 9.5 Tm (Prepared for) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 9.5 Tm (Public ProcessQuill portfolio) Tj T* ET
-q
-1 J
-1 j
-.854902 .827451 .772549 RG
-.45 w
-n 0 144 m 459.2126 144 l S
-n 0 0 m 459.2126 0 l S
-n 0 0 m 0 144 l S
-n 459.2126 0 m 459.2126 144 l S
-n 0 120 m 459.2126 120 l S
-n 0 96 m 459.2126 96 l S
-n 0 72 m 459.2126 72 l S
-n 0 48 m 459.2126 48 l S
-n 0 24 m 459.2126 24 l S
-n 119.0551 0 m 119.0551 144 l S
-Q
-Q
-Q
-q
-1 0 0 1 57.02362 425.3228 cm
-Q
-q
-1 0 0 1 57.02362 384.8228 cm
-q
-.890196 .784314 .368627 RG
-.5 w
-1 .968627 .839216 rg
-n -7 -7 495.2283 48.5 re B*
-Q
-q
-.435294 .321569 0 rg
-BT 1 0 0 1 0 26.3 Tm /F2 8.2 Tf 11.5 TL (This document is intentionally fictional. It demonstrates document architecture, technical reasoning and presentation style) Tj T* (only. It does not contain employer, client or proprietary data and must not be used as an approved GMP instruction,) Tj T* (protocol or validation record.) Tj T* ET
-Q
-Q
- 
-
-endstream
-endobj
-11 0 obj
-<< /Length 10671 >>
-stream
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-.854902 .827451 .772549 RG
-.4 w
-n 51.02362 39.68504 m 544.252 39.68504 l S
-BT /F1 7.2 Tf 8.64 TL ET
-.384314 .372549 .333333 rg
-BT 1 0 0 1 51.02362 24.09449 Tm (ProcessQuill - Fictional demonstration sample - Not for operational use) Tj T* ET
-BT 1 0 0 1 521.4352 24.09449 Tm (Page 2) Tj T* ET
-Q
-q
-1 0 0 1 57.02362 768.7008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (1. Purpose and scope) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 721.1008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 30.4 Tm /F1 9.2 Tf 13.2 TL (This sample qualification report demonstrates a concise approach for a GMP cleanroom/HVAC system. It combines) Tj T* (facility checks, HEPA integrity, airflow, room pressure, particle classification and recovery evidence into one controlled) Tj T* (qualification conclusion.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 692.1008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (2. Area and system boundary) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 657.7008 cm
-q
-BT 1 0 0 1 0 17.2 Tm 13.2 TL /F1 9.2 Tf .141176 .152941 .137255 rg (\177 ) Tj /F2 9.2 Tf (Example area:) Tj /F1 9.2 Tf ( one Grade C preparation room and adjacent Grade D support room served by a dedicated) Tj T* (air-handling unit.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 625.3008 cm
-q
-BT 1 0 0 1 0 17.2 Tm 13.2 TL /F1 9.2 Tf .141176 .152941 .137255 rg (\177 ) Tj /F2 9.2 Tf (System boundary:) Tj /F1 9.2 Tf ( AHU, terminal HEPA filters, supply/return paths, room pressure monitoring and environmental) Tj T* (controls.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 592.9008 cm
-q
-BT 1 0 0 1 0 17.2 Tm 13.2 TL /F1 9.2 Tf .141176 .152941 .137255 rg (\177 ) Tj /F2 9.2 Tf (Qualification conditions:) Tj /F1 9.2 Tf ( at-rest classification unless otherwise defined, calibrated instruments, approved) Tj T* (occupancy state and established cleaning status.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 563.9008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (3. Qualification matrix) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 393.2008 cm
-q
-.188235 .2 .180392 rg
-n 0 162.7 484.7244 -19 re f*
-1 1 1 rg
-n 0 143.7 484.7244 -28.6 re f*
-.980392 .976471 .964706 rg
-n 0 115.1 484.7244 -28.6 re f*
-1 1 1 rg
-n 0 86.5 484.7244 -19.3 re f*
-.980392 .976471 .964706 rg
-n 0 67.2 484.7244 -19.3 re f*
-1 1 1 rg
-n 0 47.9 484.7244 -28.6 re f*
-.980392 .976471 .964706 rg
-n 0 19.3 484.7244 -19.3 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 5 148.7 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Test area) Tj T* ET
-Q
-Q
-q
-1 0 0 1 138.2283 148.7 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Evidence) Tj T* ET
-Q
-Q
-q
-1 0 0 1 370.6693 148.7 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Example acceptance) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 129.4 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Installation / documentation) Tj T* ET
-Q
-Q
-q
-1 0 0 1 138.2283 120.1 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL (AHU ID, filter IDs, drawings, pressure instruments, calibration,) Tj T* (maintenance status) Tj T* ET
-Q
-Q
-q
-1 0 0 1 370.6693 129.4 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Complete and traceable) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 100.8 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (HEPA integrity) Tj T* ET
-Q
-Q
-q
-1 0 0 1 138.2283 100.8 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Aerosol challenge and downstream scan of terminal filters) Tj T* ET
-Q
-Q
-q
-1 0 0 1 370.6693 91.5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL (No local leak above approved) Tj T* (criterion) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 72.2 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Air volume / ACH) Tj T* ET
-Q
-Q
-q
-1 0 0 1 138.2283 72.2 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Supply airflow measurements and room volume calculation) Tj T* ET
-Q
-Q
-q
-1 0 0 1 370.6693 72.2 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Within approved design range) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 52.9 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Pressure cascade) Tj T* ET
-Q
-Q
-q
-1 0 0 1 138.2283 52.9 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Room-to-room differential pressure under normal operation) Tj T* ET
-Q
-Q
-q
-1 0 0 1 370.6693 52.9 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Maintains directional cascade) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 33.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Particle classification) Tj T* ET
-Q
-Q
-q
-1 0 0 1 138.2283 33.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Non-viable particle counts at defined locations) Tj T* ET
-Q
-Q
-q
-1 0 0 1 370.6693 24.3 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL (Meets applicable classification) Tj T* (limit) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Recovery) Tj T* ET
-Q
-Q
-q
-1 0 0 1 138.2283 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Time to return below target particle level after challenge) Tj T* ET
-Q
-Q
-q
-1 0 0 1 370.6693 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Within defined recovery time) Tj T* ET
-Q
-Q
-q
-1 J
-1 j
-.854902 .827451 .772549 RG
-.35 w
-n 0 162.7 m 484.7244 162.7 l S
-n 0 0 m 484.7244 0 l S
-n 0 0 m 0 162.7 l S
-n 484.7244 0 m 484.7244 162.7 l S
-n 0 143.7 m 484.7244 143.7 l S
-n 0 115.1 m 484.7244 115.1 l S
-n 0 86.5 m 484.7244 86.5 l S
-n 0 67.2 m 484.7244 67.2 l S
-n 0 47.9 m 484.7244 47.9 l S
-n 0 19.3 m 484.7244 19.3 l S
-n 133.2283 0 m 133.2283 162.7 l S
-n 365.6693 0 m 365.6693 162.7 l S
-Q
-Q
-Q
-q
-1 0 0 1 57.02362 379.0276 cm
-Q
-q
-1 0 0 1 57.02362 350.0276 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (4. Example results summary) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 226.5276 cm
-q
-.188235 .2 .180392 rg
-n 0 115.5 484.7244 -19 re f*
-1 1 1 rg
-n 0 96.5 484.7244 -19.3 re f*
-.980392 .976471 .964706 rg
-n 0 77.2 484.7244 -19.3 re f*
-1 1 1 rg
-n 0 57.9 484.7244 -19.3 re f*
-.980392 .976471 .964706 rg
-n 0 38.6 484.7244 -19.3 re f*
-1 1 1 rg
-n 0 19.3 484.7244 -19.3 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 5 101.5 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Area) Tj T* ET
-Q
-Q
-q
-1 0 0 1 112.7165 101.5 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Test) Tj T* ET
-Q
-Q
-q
-1 0 0 1 240.2756 101.5 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Result) Tj T* ET
-Q
-Q
-q
-1 0 0 1 328.1496 101.5 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Assessment) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 82.2 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Grade C room) Tj T* ET
-Q
-Q
-q
-1 0 0 1 112.7165 82.2 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (HEPA integrity) Tj T* ET
-Q
-Q
-q
-1 0 0 1 240.2756 82.2 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Pass) Tj T* ET
-Q
-Q
-q
-1 0 0 1 328.1496 82.2 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (All terminal filters acceptable) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 62.9 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Grade C room) Tj T* ET
-Q
-Q
-q
-1 0 0 1 112.7165 62.9 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Differential pressure) Tj T* ET
-Q
-Q
-q
-1 0 0 1 240.2756 62.9 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (12-15 Pa) Tj T* ET
-Q
-Q
-q
-1 0 0 1 328.1496 62.9 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Within 10-20 Pa target) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 43.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Grade C room) Tj T* ET
-Q
-Q
-q
-1 0 0 1 112.7165 43.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Particle classification) Tj T* ET
-Q
-Q
-q
-1 0 0 1 240.2756 43.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Pass) Tj T* ET
-Q
-Q
-q
-1 0 0 1 328.1496 43.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (At-rest classification acceptable) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 24.3 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Grade C room) Tj T* ET
-Q
-Q
-q
-1 0 0 1 112.7165 24.3 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Recovery) Tj T* ET
-Q
-Q
-q
-1 0 0 1 240.2756 24.3 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (11 min) Tj T* ET
-Q
-Q
-q
-1 0 0 1 328.1496 24.3 cm
-q
-BT 1 0 0 1 0 1.9 Tm 9.3 TL /F1 7.4 Tf .141176 .152941 .137255 rg (Target <) Tj (= 15 min) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Grade D support) Tj T* ET
-Q
-Q
-q
-1 0 0 1 112.7165 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Differential pressure) Tj T* ET
-Q
-Q
-q
-1 0 0 1 240.2756 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (7-10 Pa) Tj T* ET
-Q
-Q
-q
-1 0 0 1 328.1496 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Directional cascade maintained) Tj T* ET
-Q
-Q
-q
-1 J
-1 j
-.854902 .827451 .772549 RG
-.35 w
-n 0 115.5 m 484.7244 115.5 l S
-n 0 0 m 484.7244 0 l S
-n 0 0 m 0 115.5 l S
-n 484.7244 0 m 484.7244 115.5 l S
-n 0 96.5 m 484.7244 96.5 l S
-n 0 77.2 m 484.7244 77.2 l S
-n 0 57.9 m 484.7244 57.9 l S
-n 0 38.6 m 484.7244 38.6 l S
-n 0 19.3 m 484.7244 19.3 l S
-n 107.7165 0 m 107.7165 115.5 l S
-n 235.2756 0 m 235.2756 115.5 l S
-n 323.1496 0 m 323.1496 115.5 l S
-Q
-Q
-Q
-q
-1 0 0 1 57.02362 197.5276 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (5. Risk-based interpretation) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 149.9276 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 30.4 Tm /F1 9.2 Tf 13.2 TL (The report should not treat individual test results in isolation. The qualification decision should confirm that airflow) Tj T* (control, filtration, pressure direction and cleanroom classification collectively support the intended) Tj T* (contamination-control strategy for the defined room use.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 120.9276 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (6. Qualification conclusion) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 76.92756 cm
-q
-.658824 .517647 .258824 RG
-.6 w
-.933333 .905882 .843137 rg
-n -7 -7 495.2283 50 re B*
-Q
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 27.6 Tm /F2 8.4 Tf 12 TL (The fictional results support qualification of the defined rooms and HVAC system for the intended operating state.) Tj T* (Continued suitability depends on approved environmental monitoring, filter maintenance, pressure alarm management,) Tj T* (periodic classification and change control.) Tj T* ET
-Q
-Q
- 
-
-endstream
-endobj
-12 0 obj
-<< /Length 1523 >>
-stream
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-.854902 .827451 .772549 RG
-.4 w
-n 51.02362 39.68504 m 544.252 39.68504 l S
-BT /F1 7.2 Tf 8.64 TL ET
-.384314 .372549 .333333 rg
-BT 1 0 0 1 51.02362 24.09449 Tm (ProcessQuill - Fictional demonstration sample - Not for operational use) Tj T* ET
-BT 1 0 0 1 521.4352 24.09449 Tm (Page 3) Tj T* ET
-Q
-q
-1 0 0 1 57.02362 768.7008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (7. Typical supporting records) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 747.5008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Room data sheets and airflow schematics) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 728.3008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 HEPA integrity test sheets) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 709.1008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Airflow and differential-pressure raw data) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 689.9008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Particle-count printouts) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 670.7008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Recovery study data) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 651.5008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Calibration records) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 632.3008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Deviation assessments and final traceability review) Tj T* ET
-Q
-Q
- 
-
-endstream
+<< /Title (Cleanroom & HVAC Qualification Report) /Author (ProcessQuill) /Subject (Illustrative technical portfolio sample - Revision 02) /CreationDate (D:20261205) /ModDate (D:20261205) >>
 endobj
 xref
-0 13
+0 11
 0000000000 65535 f 
-0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000525 00000 n 
-0000000729 00000 n 
-0000000933 00000 n 
-0000001001 00000 n 
-0000001304 00000 n 
-0000001375 00000 n 
-0000004695 00000 n 
-0000015420 00000 n 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000419 00000 n 
+0000000565 00000 n 
+0000007371 00000 n 
+0000007517 00000 n 
+0000011474 00000 n 
 trailer
-<<
-/ID 
-[<b2b6cf75f306302aab945d18c55de620><b2b6cf75f306302aab945d18c55de620>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 8 0 R
-/Root 7 0 R
-/Size 13
->>
+<< /Size 11 /Root 1 0 R /Info 10 0 R >>
 startxref
-16996
+11680
 %%EOF

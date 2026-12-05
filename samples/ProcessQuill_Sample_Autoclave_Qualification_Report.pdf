@@ -1,826 +1,182 @@
 %PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<<
-/F1 2 0 R /F2 3 0 R
->>
+<< /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
->>
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
 endobj
 3 0 obj
-<<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
 endobj
 4 0 obj
-<<
-/Contents 10 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 9 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<<
-/Contents 11 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 9 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>
 endobj
 6 0 obj
-<<
-/Contents 12 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 9 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
 endobj
 7 0 obj
-<<
-/PageMode /UseNone /Pages 9 0 R /Type /Catalog
->>
+<< /Length 6861 >>
+stream
+0.14 0.15 0.14 rg 0 727 595 115 re f
+0.69 0.53 0.30 rg 0 724 595 3 re f
+BT /F2 10 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 814.00 Tm (PROCESSQUILL  /  GMP - VALIDATION - QUALITY) Tj ET
+BT /F1 9 Tf 1 1 1 rg 1 0 0 1 48.00 793.00 Tm (PQ-DEMO-AUT-001  |  REV 02  |  05 DEC 2026) Tj ET
+BT /F3 23 Tf 1 1 1 rg 1 0 0 1 48.00 768.00 Tm (Steam Steriliser Qualification Report) Tj ET
+BT /F1 9.5 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 735.00 Tm (Equipment qualification | ST-01) Tj ET
+BT /F2 8.6 Tf 0.60 0.43 0.20 rg 1 0 0 1 48.00 705.00 Tm (FICTIONAL PORTFOLIO SAMPLE  |  NO GMP APPROVAL) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 682.00 Tm (1. Purpose and scope) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 671 m 547 671 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 654.00 Tm (Assessment of installation, operation and performance of a jacketed pre-vacuum steam steriliser) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 640.00 Tm (\(ST-01\) for the maximum porous load. The example cycle and results below are hypothetical. Hard) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 626.00 Tm (goods, alternative cycles and other load configurations are outside this assessment.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 600.00 Tm (2. Qualification basis) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 589 m 547 589 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 572.00 Tm (The URS, load specification, cycle specification and risk assessment define the scope. Verify) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 558.00 Tm (installation against approved drawings and utility specifications; confirm instrument calibration, recipe) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 544.00 Tm (identification and software configuration. OQ covers alarms, interlocks, vacuum/leak performance, air) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 530.00 Tm (removal and empty-chamber temperature distribution. PQ covers loaded heat penetration and) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 516.00 Tm (reproducibility.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 490.00 Tm (3. Acceptance criteria) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 479 m 547 479 l S
+0.14 0.15 0.14 rg 48 443 499 24 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 454.00 Tm (Stage / test) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 199.71 454.00 Tm (Acceptance basis) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 424.26 454.00 Tm (Example record status) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 443 m 547 443 l S
+0.96 0.94 0.90 rg 48 407 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 430.00 Tm (IQ / installation) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 430.00 Tm (Equipment, utilities and instruments match) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 418.00 Tm (approved design; calibration current.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 430.00 Tm (Assumed satisfactory) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 407 m 547 407 l S
+0.99 0.99 0.98 rg 48 371 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 394.00 Tm (OQ / functional tests) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 394.00 Tm (All specified alarm, interlock, air removal and leak) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 382.00 Tm (tests meet protocol limits.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 394.00 Tm (Assumed satisfactory) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 371 m 547 371 l S
+0.96 0.94 0.90 rg 48 335 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 358.00 Tm (OQ / empty chamber) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 358.00 Tm (Temperature distribution meets approved cycle) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 346.00 Tm (and uniformity criteria.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 358.00 Tm (Assumed satisfactory) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 335 m 547 335 l S
+0.99 0.99 0.98 rg 48 287 499 48 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 322.00 Tm (PQ / maximum porous load) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 322.00 Tm (All load probes at 121.1-124.0 deg C for at least) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 310.00 Tm (20 min; F0 >= 20 min at every monitored load) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 298.00 Tm (position.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 322.00 Tm (See section 4) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 287 m 547 287 l S
+0.96 0.94 0.90 rg 48 239 499 48 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 274.00 Tm (PQ / microbiology) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 274.00 Tm (Where justified, suitable biological indicators at) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 262.00 Tm (worst-case positions show no growth; positive) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 250.00 Tm (control grows.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 274.00 Tm (Supporting record absent) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 239 m 547 239 l S
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 217.00 Tm (4. Performance results) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 206 m 547 206 l S
+0.14 0.15 0.14 rg 48 170 499 24 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 181.00 Tm (Run) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 129.85 181.00 Tm (Exposure range) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 279.55 181.00 Tm (Minimum dwell) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 399.31 181.00 Tm (F0 range \(min\)) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 170 m 547 170 l S
+0.96 0.94 0.90 rg 48 146 499 24 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 157.00 Tm (PQ-01) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 129.85 157.00 Tm (121.3-122.1 deg C) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 279.55 157.00 Tm (20 min) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 399.31 157.00 Tm (21.0-25.2) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 146 m 547 146 l S
+0.99 0.99 0.98 rg 48 122 499 24 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 133.00 Tm (PQ-02) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 129.85 133.00 Tm (121.2-122.0 deg C) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 279.55 133.00 Tm (20 min) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 399.31 133.00 Tm (20.6-24.8) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 122 m 547 122 l S
+0.96 0.94 0.90 rg 48 98 499 24 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 109.00 Tm (PQ-03) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 129.85 109.00 Tm (121.4-122.2 deg C) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 279.55 109.00 Tm (20 min) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 399.31 109.00 Tm (21.4-25.7) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 98 m 547 98 l S
+0.82 0.79 0.73 RG 0.55 w 48 51 m 547 51 l S
+BT /F1 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 48.00 40.00 Tm (ProcessQuill | Illustrative technical sample. Not approved for operational use.) Tj ET
+BT /F2 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 503 40 Tm (1 / 2) Tj ET
+endstream
 endobj
 8 0 obj
-<<
-/Author (ProcessQuill) /CreationDate (D:20260915085516+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20260915085516+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Steam Sterilizer / Autoclave Qualification Report) /Trapped /False
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
 endobj
 9 0 obj
-<<
-/Count 3 /Kids [ 4 0 R 5 0 R 6 0 R ] /Type /Pages
->>
+<< /Length 3885 >>
+stream
+0.14 0.15 0.14 rg 0 727 595 115 re f
+0.69 0.53 0.30 rg 0 724 595 3 re f
+BT /F2 10 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 814.00 Tm (PROCESSQUILL  /  GMP - VALIDATION - QUALITY) Tj ET
+BT /F1 9 Tf 1 1 1 rg 1 0 0 1 48.00 793.00 Tm (PQ-DEMO-AUT-001  |  REV 02  |  05 DEC 2026) Tj ET
+BT /F3 23 Tf 1 1 1 rg 1 0 0 1 48.00 768.00 Tm (Steam Steriliser Qualification Report) Tj ET
+BT /F1 9.5 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 735.00 Tm (Equipment qualification | ST-01) Tj ET
+BT /F2 8.6 Tf 0.60 0.43 0.20 rg 1 0 0 1 48.00 705.00 Tm (FICTIONAL PORTFOLIO SAMPLE  |  NO GMP APPROVAL) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 682.00 Tm (5. Evaluation and deviation) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 671 m 547 671 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 654.00 Tm (The three illustrative runs meet the example physical limits. F0 is evaluated at the load probes using a) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 640.00 Tm (reference temperature of 121.1 deg C and z = 10 deg C. A pre-run logger communication fault was) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 626.00 Tm (assumed; the logger was replaced before the cycle. Confirm the deviation record, calibration and) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 612.00 Tm (complete raw data before accepting the result.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 586.00 Tm (6. Decision and follow-up) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 575 m 547 575 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 558.00 Tm (Physical performance is satisfactory within the stated scenario. Qualification release remains open until) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 544.00 Tm (IQ/OQ records, sensor locations, steam quality, load rationale, biological challenge where applicable) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 530.00 Tm (and deviations are verified. Establish minimum/maximum load applicability and requalification intervals) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 516.00 Tm (in the approved programme. Do not extrapolate to other loads.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 490.00 Tm (7. Supporting documents) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 479 m 547 479 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 462.00 Tm (URS, risk assessment, IQ/OQ/PQ protocols, mapping and penetration records, cycle printouts,) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 448.00 Tm (calibration and indicator records, deviation assessment, traceability matrix. References: EU GMP) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 434.00 Tm (Annex 15, sections 2-4; Annex 1, section 8 \(sterilisation\).) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 408.00 Tm (Revision history) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 397 m 547 397 l S
+0.14 0.15 0.14 rg 48 361 499 24 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 372.00 Tm (Revision) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 199.71 372.00 Tm (Date) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 424.26 372.00 Tm (Change) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 361 m 547 361 l S
+0.96 0.94 0.90 rg 48 301 499 60 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 348.00 Tm (02) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 348.00 Tm (05 Dec 2026) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 348.00 Tm (Technical and editorial) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 336.00 Tm (revision of the portfolio) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 324.00 Tm (sample; supersedes) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 312.00 Tm (revision 01.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 301 m 547 301 l S
+0.82 0.79 0.73 RG 0.55 w 48 51 m 547 51 l S
+BT /F1 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 48.00 40.00 Tm (ProcessQuill | Illustrative technical sample. Not approved for operational use.) Tj ET
+BT /F2 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 503 40 Tm (2 / 2) Tj ET
+endstream
 endobj
 10 0 obj
-<< /Length 3258 >>
-stream
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-.854902 .827451 .772549 RG
-.4 w
-n 51.02362 39.68504 m 544.252 39.68504 l S
-BT /F1 7.2 Tf 8.64 TL ET
-.384314 .372549 .333333 rg
-BT 1 0 0 1 51.02362 24.09449 Tm (ProcessQuill - Fictional demonstration sample - Not for operational use) Tj T* ET
-BT 1 0 0 1 521.4352 24.09449 Tm (Page 1) Tj T* ET
-Q
-q
-1 0 0 1 57.02362 759.3543 cm
-Q
-q
-1 0 0 1 51.02362 727.3543 cm
-q
-.141176 .152941 .137255 rg
-n 0 32 493.2283 -32 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 10 10 cm
-q
-BT 1 0 0 1 0 -4 Tm 12 TL /F2 16 Tf 1 1 1 rg (Process) Tj .843137 .733333 .513725 rg (Quill) Tj T* ET
-Q
-Q
-q
-1 0 0 1 265.1181 10 cm
-q
-.933333 .905882 .843137 rg
-BT 1 0 0 1 0 4 Tm /F2 8 Tf 12 TL 53.66224 0 Td (NON-CONFIDENTIAL PORTFOLIO SAMPLE) Tj T* -53.66224 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 57.02362 687.6693 cm
-Q
-q
-1 0 0 1 57.02362 631.6693 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 32 Tm /F2 24 Tf 28 TL 7.202173 0 Td (Steam Sterilizer / Autoclave Qualification) Tj T* 194.748 0 Td (Report) Tj T* -201.9502 0 Td ET
-Q
-Q
-q
-1 0 0 1 57.02362 603.6693 cm
-q
-.384314 .372549 .333333 rg
-BT 1 0 0 1 0 5 Tm /F1 11 Tf 16 TL (Illustrative IQ/OQ/PQ structure with mapping, heat penetration and final qualification decision.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 68.0315 441.6693 cm
-q
-.980392 .976471 .964706 rg
-n 0 144 119.0551 -144 re f*
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 129.5 Tm (Document ID) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 129.5 Tm (PQ-DEMO-AUT-001) Tj T* ET
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 105.5 Tm (Version) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 105.5 Tm (01) Tj T* ET
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 81.5 Tm (Discipline) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 81.5 Tm (Equipment qualification) Tj T* ET
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 57.5 Tm (Deliverable type) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 57.5 Tm (Qualification report) Tj T* ET
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 33.5 Tm (Status) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 33.5 Tm (Fictional demonstration sample) Tj T* ET
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 9.5 Tm (Prepared for) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 9.5 Tm (Public ProcessQuill portfolio) Tj T* ET
-q
-1 J
-1 j
-.854902 .827451 .772549 RG
-.45 w
-n 0 144 m 459.2126 144 l S
-n 0 0 m 459.2126 0 l S
-n 0 0 m 0 144 l S
-n 459.2126 0 m 459.2126 144 l S
-n 0 120 m 459.2126 120 l S
-n 0 96 m 459.2126 96 l S
-n 0 72 m 459.2126 72 l S
-n 0 48 m 459.2126 48 l S
-n 0 24 m 459.2126 24 l S
-n 119.0551 0 m 119.0551 144 l S
-Q
-Q
-Q
-q
-1 0 0 1 57.02362 413.3228 cm
-Q
-q
-1 0 0 1 57.02362 372.8228 cm
-q
-.890196 .784314 .368627 RG
-.5 w
-1 .968627 .839216 rg
-n -7 -7 495.2283 48.5 re B*
-Q
-q
-.435294 .321569 0 rg
-BT 1 0 0 1 0 26.3 Tm /F2 8.2 Tf 11.5 TL (This document is intentionally fictional. It demonstrates document architecture, technical reasoning and presentation style) Tj T* (only. It does not contain employer, client or proprietary data and must not be used as an approved GMP instruction,) Tj T* (protocol or validation record.) Tj T* ET
-Q
-Q
- 
-
-endstream
-endobj
-11 0 obj
-<< /Length 11091 >>
-stream
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-.854902 .827451 .772549 RG
-.4 w
-n 51.02362 39.68504 m 544.252 39.68504 l S
-BT /F1 7.2 Tf 8.64 TL ET
-.384314 .372549 .333333 rg
-BT 1 0 0 1 51.02362 24.09449 Tm (ProcessQuill - Fictional demonstration sample - Not for operational use) Tj T* ET
-BT 1 0 0 1 521.4352 24.09449 Tm (Page 2) Tj T* ET
-Q
-q
-1 0 0 1 57.02362 768.7008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (1. Purpose and scope) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 721.1008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 30.4 Tm /F1 9.2 Tf 13.2 TL (This sample report demonstrates how installation, operational and performance qualification evidence for a) Tj T* (pre-vacuum steam sterilizer can be structured into a concise lifecycle conclusion. The sample assumes qualification of) Tj T* (one chamber used for defined porous and hard-goods loads.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 692.1008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (2. System and validation approach) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 657.7008 cm
-q
-BT 1 0 0 1 0 17.2 Tm 13.2 TL /F1 9.2 Tf .141176 .152941 .137255 rg (\177 ) Tj /F2 9.2 Tf (System:) Tj /F1 9.2 Tf ( jacketed pre-vacuum steam sterilizer with automated cycle control and independent temperature/pressure) Tj T* (recording.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 625.3008 cm
-q
-BT 1 0 0 1 0 17.2 Tm 13.2 TL /F1 9.2 Tf .141176 .152941 .137255 rg (\177 ) Tj /F2 9.2 Tf (Qualification stages:) Tj /F1 9.2 Tf ( IQ confirmation, OQ functional/challenge testing, PQ empty-chamber mapping and loaded) Tj T* (heat-penetration runs.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 592.9008 cm
-q
-BT 1 0 0 1 0 17.2 Tm 13.2 TL /F1 9.2 Tf .141176 .152941 .137255 rg (\177 ) Tj /F2 9.2 Tf (Reference logic:) Tj /F1 9.2 Tf ( user requirements, approved cycle parameters, calibration status, load definition and risk-based) Tj T* (worst-case positions.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 560.5008 cm
-q
-BT 1 0 0 1 0 17.2 Tm 13.2 TL /F1 9.2 Tf .141176 .152941 .137255 rg (\177 ) Tj /F2 9.2 Tf (Evidence:) Tj /F1 9.2 Tf ( calibrated temperature loggers, chamber pressure records, chemical/biological indicators where justified,) Tj T* (raw-data review and deviation assessment.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 543.0008 cm
-q
-.890196 .784314 .368627 RG
-.5 w
-1 .968627 .839216 rg
-n -7 -7 495.2283 25.5 re B*
-Q
-q
-.435294 .321569 0 rg
-BT 1 0 0 1 0 3.3 Tm /F2 8.2 Tf 11.5 TL (Illustrative acceptance criteria shown below are fictional and must be replaced by approved site-specific criteria.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 514.0008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (3. Qualification test matrix) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 334.7008 cm
-q
-.188235 .2 .180392 rg
-n 0 171.3 484.7244 -19 re f*
-1 1 1 rg
-n 0 152.3 484.7244 -28.6 re f*
-.980392 .976471 .964706 rg
-n 0 123.7 484.7244 -37.9 re f*
-1 1 1 rg
-n 0 85.8 484.7244 -28.6 re f*
-.980392 .976471 .964706 rg
-n 0 57.2 484.7244 -28.6 re f*
-1 1 1 rg
-n 0 28.6 484.7244 -28.6 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 5 157.3 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Stage) Tj T* ET
-Q
-Q
-q
-1 0 0 1 56.02362 157.3 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Test) Tj T* ET
-Q
-Q
-q
-1 0 0 1 152.4016 157.3 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Evidence generated) Tj T* ET
-Q
-Q
-q
-1 0 0 1 353.6614 157.3 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Example decision) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 138 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (IQ) Tj T* ET
-Q
-Q
-q
-1 0 0 1 56.02362 138 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Installation / utilities) Tj T* ET
-Q
-Q
-q
-1 0 0 1 152.4016 128.7 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL (Equipment ID, chamber volume, piping/utilities, instrument) Tj T* (list, software/recipe identification, calibration status) Tj T* ET
-Q
-Q
-q
-1 0 0 1 353.6614 128.7 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL (Installed condition matches approved) Tj T* (design and controlled records) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 109.4 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (OQ) Tj T* ET
-Q
-Q
-q
-1 0 0 1 56.02362 100.1 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL (Vacuum / leak) Tj T* (performance) Tj T* ET
-Q
-Q
-q
-1 0 0 1 152.4016 100.1 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL (Leak test, vacuum sequence, alarms/interlocks, cycle) Tj T* (controls, recorder verification) Tj T* ET
-Q
-Q
-q
-1 0 0 1 353.6614 90.8 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 20.5 Tm /F1 7.4 Tf 9.3 TL (Functions operate as specified;) Tj T* (alarms/interlocks challenge) Tj T* (successfully) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 71.5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (OQ) Tj T* ET
-Q
-Q
-q
-1 0 0 1 56.02362 62.2 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL (Empty chamber) Tj T* (distribution) Tj T* ET
-Q
-Q
-q
-1 0 0 1 152.4016 62.2 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL (Temperature mapping at representative empty-chamber) Tj T* (locations) Tj T* ET
-Q
-Q
-q
-1 0 0 1 353.6614 62.2 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL -0.052652 Tw (Defined sterilization band reached and) Tj T* 0 Tw (maintained throughout exposure) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 42.9 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (PQ) Tj T* ET
-Q
-Q
-q
-1 0 0 1 56.02362 42.9 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Loaded heat penetration) Tj T* ET
-Q
-Q
-q
-1 0 0 1 152.4016 42.9 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Worst-case load, cold-spot sensors, routine configuration) Tj T* ET
-Q
-Q
-q
-1 0 0 1 353.6614 33.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL (All monitored load locations meet) Tj T* (approved lethality/temperature criteria) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 14.3 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (PQ) Tj T* ET
-Q
-Q
-q
-1 0 0 1 56.02362 14.3 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Microbiological challenge) Tj T* ET
-Q
-Q
-q
-1 0 0 1 152.4016 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL (BI placement at justified worst-case positions where) Tj T* (applicable) Tj T* ET
-Q
-Q
-q
-1 0 0 1 353.6614 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL (Required growth/no-growth outcome) Tj T* (after incubation) Tj T* ET
-Q
-Q
-q
-1 J
-1 j
-.854902 .827451 .772549 RG
-.35 w
-n 0 171.3 m 484.7244 171.3 l S
-n 0 0 m 484.7244 0 l S
-n 0 0 m 0 171.3 l S
-n 484.7244 0 m 484.7244 171.3 l S
-n 0 152.3 m 484.7244 152.3 l S
-n 0 123.7 m 484.7244 123.7 l S
-n 0 85.8 m 484.7244 85.8 l S
-n 0 57.2 m 484.7244 57.2 l S
-n 0 28.6 m 484.7244 28.6 l S
-n 51.02362 0 m 51.02362 171.3 l S
-n 147.4016 0 m 147.4016 171.3 l S
-n 348.6614 0 m 348.6614 171.3 l S
-Q
-Q
-Q
-q
-1 0 0 1 57.02362 320.5276 cm
-Q
-q
-1 0 0 1 57.02362 291.5276 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (4. Example performance results) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 206.6276 cm
-q
-.188235 .2 .180392 rg
-n 0 76.9 484.7244 -19 re f*
-1 1 1 rg
-n 0 57.9 484.7244 -19.3 re f*
-.980392 .976471 .964706 rg
-n 0 38.6 484.7244 -19.3 re f*
-1 1 1 rg
-n 0 19.3 484.7244 -19.3 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 5 62.9 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Run) Tj T* ET
-Q
-Q
-q
-1 0 0 1 61.69291 62.9 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Load) Tj T* ET
-Q
-Q
-q
-1 0 0 1 209.0945 62.9 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Observed exposure range) Tj T* ET
-Q
-Q
-q
-1 0 0 1 328.1496 62.9 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Illustrative lethality) Tj T* ET
-Q
-Q
-q
-1 0 0 1 433.0315 62.9 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Result) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 43.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (PQ-01) Tj T* ET
-Q
-Q
-q
-1 0 0 1 61.69291 43.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Porous load - max configuration) Tj T* ET
-Q
-Q
-q
-1 0 0 1 209.0945 43.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (132.3-133.1 \260C) Tj T* ET
-Q
-Q
-q
-1 0 0 1 328.1496 43.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (F0 18.7-24.3) Tj T* ET
-Q
-Q
-q
-1 0 0 1 433.0315 43.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Pass) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 24.3 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (PQ-02) Tj T* ET
-Q
-Q
-q
-1 0 0 1 61.69291 24.3 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Porous load - max configuration) Tj T* ET
-Q
-Q
-q
-1 0 0 1 209.0945 24.3 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (132.1-133.0 \260C) Tj T* ET
-Q
-Q
-q
-1 0 0 1 328.1496 24.3 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (F0 18.2-23.8) Tj T* ET
-Q
-Q
-q
-1 0 0 1 433.0315 24.3 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Pass) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (PQ-03) Tj T* ET
-Q
-Q
-q
-1 0 0 1 61.69291 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Porous load - max configuration) Tj T* ET
-Q
-Q
-q
-1 0 0 1 209.0945 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (132.4-133.2 \260C) Tj T* ET
-Q
-Q
-q
-1 0 0 1 328.1496 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (F0 19.1-24.8) Tj T* ET
-Q
-Q
-q
-1 0 0 1 433.0315 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Pass) Tj T* ET
-Q
-Q
-q
-1 J
-1 j
-.854902 .827451 .772549 RG
-.35 w
-n 0 76.9 m 484.7244 76.9 l S
-n 0 0 m 484.7244 0 l S
-n 0 0 m 0 76.9 l S
-n 484.7244 0 m 484.7244 76.9 l S
-n 0 57.9 m 484.7244 57.9 l S
-n 0 38.6 m 484.7244 38.6 l S
-n 0 19.3 m 484.7244 19.3 l S
-n 56.69291 0 m 56.69291 76.9 l S
-n 204.0945 0 m 204.0945 76.9 l S
-n 323.1496 0 m 323.1496 76.9 l S
-n 428.0315 0 m 428.0315 76.9 l S
-Q
-Q
-Q
-q
-1 0 0 1 57.02362 195.289 cm
-Q
-q
-1 0 0 1 57.02362 162.889 cm
-q
-BT 1 0 0 1 0 17.2 Tm 13.2 TL /F2 9.2 Tf .141176 .152941 .137255 rg (Interpretation:) Tj /F1 9.2 Tf ( All fictional runs remained within the approved exposure range. The defined cold-spot positions) Tj T* (achieved the illustrative lethality requirement and no unresolved deviation affected the conclusion.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 133.889 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (5. Deviations and data integrity) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 99.48898 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 17.2 Tm /F1 9.2 Tf 13.2 TL (\177 One logger communication interruption was documented during pre-run setup; no exposure data were lost and the) Tj T* (logger was replaced before execution.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 80.28898 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Calibration certificates were reviewed before use and remained valid through the qualification period.) Tj T* ET
-Q
-Q
- 
-
-endstream
-endobj
-12 0 obj
-<< /Length 2429 >>
-stream
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-.854902 .827451 .772549 RG
-.4 w
-n 51.02362 39.68504 m 544.252 39.68504 l S
-BT /F1 7.2 Tf 8.64 TL ET
-.384314 .372549 .333333 rg
-BT 1 0 0 1 51.02362 24.09449 Tm (ProcessQuill - Fictional demonstration sample - Not for operational use) Tj T* ET
-BT 1 0 0 1 521.4352 24.09449 Tm (Page 3) Tj T* ET
-Q
-q
-1 0 0 1 57.02362 774.5008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Raw electronic data, cycle printouts and executed protocol pages were reconciled before report approval.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 745.5008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (6. Qualification conclusion) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 701.5008 cm
-q
-.658824 .517647 .258824 RG
-.6 w
-.933333 .905882 .843137 rg
-n -7 -7 495.2283 50 re B*
-Q
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 27.6 Tm /F2 8.4 Tf 12 TL (Based on the fictional evidence summarized in this sample, the sterilizer is considered qualified for the defined cycle) Tj T* (and load configuration. Routine use remains conditional on approved operating procedures, calibrated instrumentation,) Tj T* (controlled load patterns, deviation management and periodic requalification.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 672.5008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (7. Example report appendices) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 651.3008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Executed IQ/OQ/PQ protocol) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 632.1008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Sensor-position diagrams) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 612.9008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Calibration certificates) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 593.7008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Raw mapping files and cycle records) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 574.5008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 BI incubation records where applicable) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 555.3008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Deviation forms and impact assessments) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 536.1008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Traceability matrix / requirement coverage summary) Tj T* ET
-Q
-Q
- 
-
-endstream
+<< /Title (Steam Steriliser Qualification Report) /Author (ProcessQuill) /Subject (Illustrative technical portfolio sample - Revision 02) /CreationDate (D:20261205) /ModDate (D:20261205) >>
 endobj
 xref
-0 13
+0 11
 0000000000 65535 f 
-0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000525 00000 n 
-0000000729 00000 n 
-0000000933 00000 n 
-0000001001 00000 n 
-0000001316 00000 n 
-0000001387 00000 n 
-0000004698 00000 n 
-0000015843 00000 n 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000419 00000 n 
+0000000565 00000 n 
+0000007477 00000 n 
+0000007623 00000 n 
+0000011559 00000 n 
 trailer
-<<
-/ID 
-[<f7009223e1b7819c1dc3a292e8e8b38b><f7009223e1b7819c1dc3a292e8e8b38b>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 8 0 R
-/Root 7 0 R
-/Size 13
->>
+<< /Size 11 /Root 1 0 R /Info 10 0 R >>
 startxref
-18325
+11765
 %%EOF

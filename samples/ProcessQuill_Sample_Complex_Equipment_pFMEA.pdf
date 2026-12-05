@@ -6,158 +6,190 @@ endobj
 << /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
 endobj
 3 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
 endobj
 4 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>
 endobj
 6 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
 endobj
 7 0 obj
-<< /Length 4793 >>
+<< /Length 6532 >>
 stream
-0.980 0.976 0.965 rg 0 0 595 842 re f
-0.141 0.153 0.137 rg 0 715 595 127 re f
-0.659 0.518 0.259 rg 0 713 595 3 re f
-BT /F2 10 Tf 0.843 0.733 0.514 rg 1 0 0 1 54 810 Tm (PROCESSQUILL  /  PHARMACEUTICAL CONSULTING) Tj ET
-BT /F1 9 Tf 1 1 1 rg 1 0 0 1 54 787 Tm (PQ-DEMO-QRM-008  |  REV 01  |  DEMONSTRATION) Tj ET
-BT /F3 28 Tf 1 1 1 rg 1 0 0 1 54 755 Tm (Complex Equipment Risk Assessment) Tj ET
-BT /F1 10 Tf 0.843 0.733 0.514 rg 1 0 0 1 54 725 Tm (Illustrative process FMEA - automated visual inspection) Tj ET
-BT /F2 9 Tf 0.345 0.337 0.298 rg 1 0 0 1 54 691 Tm (FICTIONAL SAMPLE - NOT FOR GMP EXECUTION OR APPROVAL) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 669 Tm (01  Scope and risk method) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 661 m 539 661 l S
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 645 Tm (Fictional automated visual inspection unit AVI-01 for sterile vial inspection. Scope: recipe) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 631 Tm (selection, image acquisition, defect classification, reject handling and electronic records. The) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 617 Tm (study considers quality risk, not operator safety. Example scales: S \(severity\), O) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 603 Tm (\(occurrence\), D \(difficulty of detection\), each 1-5; larger values represent greater risk.) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 574 Tm (02  Scoring and decision rules) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 566 m 539 566 l S
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 550 Tm (Example RPN = S x O x D. Internal demonstration bands: 1-19 low, 20-39 medium, 40-125 high.) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 536 Tm (Any severity 5 item requires explicit QA review regardless of RPN. Scores are illustrative) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 522 Tm (assumptions, not measurements. Residual risk is provisional until controls are implemented and) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 508 Tm (verified.) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 479 Tm (03  Initial failure-mode register) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 471 m 539 471 l S
-0.141 0.153 0.137 rg 54 442 485 22 re f
-BT /F2 9 Tf 1 1 1 rg 1 0 0 1 61 450 Tm (Failure mode / effect) Tj ET
-BT /F2 9 Tf 1 1 1 rg 1 0 0 1 251 450 Tm (Existing assumed control) Tj ET
-BT /F2 9 Tf 1 1 1 rg 1 0 0 1 431 450 Tm (S/O/D = RPN) Tj ET
-1 1 1 rg 54 418 485 24 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 429 Tm (Wrong recipe; defect missed) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 251 429 Tm (Role permissions; recipe identifier) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 431 429 Tm (5/2/3 = 30) Tj ET
-0.933 0.906 0.843 rg 54 394 485 24 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 405 Tm (Lighting drift; detection degraded) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 251 405 Tm (Startup checks; maintenance) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 431 405 Tm (4/3/3 = 36) Tj ET
-1 1 1 rg 54 358 485 36 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 381 Tm (Reject mechanism fails; defective vial) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 369 Tm (retained) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 251 381 Tm (Reject sensor; alarm) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 431 381 Tm (5/2/4 = 40) Tj ET
-0.933 0.906 0.843 rg 54 322 485 36 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 345 Tm (Challenge set unrepresentative;) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 333 Tm (overstated detection) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 251 345 Tm (Defect library review) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 431 345 Tm (5/3/3 = 45) Tj ET
-1 1 1 rg 54 286 485 36 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 309 Tm (Audit trail incomplete; traceability) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 297 Tm (lost) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 251 309 Tm (User access; record review) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 431 309 Tm (4/2/3 = 24) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 262 Tm (04  Risk prioritisation) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 254 m 539 254 l S
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 238 Tm (Address reject failure and challenge-set representativeness first. Escalate every severity 5) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 224 Tm (mode for review. Do not treat arithmetic ranking as a substitute for scientific judgement.) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 46 m 539 46 l S
-BT /F1 8 Tf 0.345 0.337 0.298 rg 1 0 0 1 54 30 Tm (ProcessQuill | Original fictional portfolio example | processquill.github.io) Tj ET
-BT /F2 9 Tf 0.345 0.337 0.298 rg 1 0 0 1 502 30 Tm (1 / 2) Tj ET
+0.14 0.15 0.14 rg 0 727 595 115 re f
+0.69 0.53 0.30 rg 0 724 595 3 re f
+BT /F2 10 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 814.00 Tm (PROCESSQUILL  /  GMP - VALIDATION - QUALITY) Tj ET
+BT /F1 9 Tf 1 1 1 rg 1 0 0 1 48.00 793.00 Tm (PQ-DEMO-QRM-008  |  REV 02  |  05 DEC 2026) Tj ET
+BT /F3 23 Tf 1 1 1 rg 1 0 0 1 48.00 768.00 Tm (Complex Equipment Risk Assessment) Tj ET
+BT /F1 9.5 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 735.00 Tm (Process FMEA | automated visual inspection AVI-01) Tj ET
+BT /F2 8.6 Tf 0.60 0.43 0.20 rg 1 0 0 1 48.00 705.00 Tm (FICTIONAL PORTFOLIO SAMPLE  |  NO GMP APPROVAL) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 682.00 Tm (1. Scope and method) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 671 m 547 671 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 654.00 Tm (Assess product-quality risks associated with automated visual inspection of sterile vials: recipe) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 640.00 Tm (selection, image acquisition, defect classification, reject handling and electronic records. Operator) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 626.00 Tm (safety is excluded. The initial scores and controls are hypothetical; no production or machine data are) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 612.00 Tm (represented.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 586.00 Tm (2. Scoring and escalation) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 575 m 547 575 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 558.00 Tm (Use S/O/D scores 1-5: severity from negligible to critical product/patient impact; occurrence from) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 544.00 Tm (remote to frequent; detection from almost certain before impact to unlikely. Score 3 denotes an) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 530.00 Tm (intermediate condition; document justification for each score. RPN = S x O x D. Internal example) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 516.00 Tm (bands: 1-19 low, 20-39 medium, 40-125 high. Escalate every S=5 risk to QA irrespective of rank.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 490.00 Tm (3. Initial risk register) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 479 m 547 479 l S
+0.14 0.15 0.14 rg 48 443 499 24 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 454.00 Tm (Failure / effect) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 199.71 454.00 Tm (Assumed control) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 424.26 454.00 Tm (S/O/D = RPN) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 443 m 547 443 l S
+0.96 0.94 0.90 rg 48 419 499 24 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 430.00 Tm (Wrong recipe / defect missed) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 430.00 Tm (Role permissions; recipe identifier) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 430.00 Tm (5/2/3 = 30) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 419 m 547 419 l S
+0.99 0.99 0.98 rg 48 383 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 406.00 Tm (Lighting drift / reduced) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 394.00 Tm (detection) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 406.00 Tm (Start-up checks; maintenance) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 406.00 Tm (4/3/3 = 36) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 383 m 547 383 l S
+0.96 0.94 0.90 rg 48 347 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 370.00 Tm (Reject failure / defective vial) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 358.00 Tm (retained) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 370.00 Tm (Reject sensor; alarm) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 370.00 Tm (5/2/4 = 40) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 347 m 547 347 l S
+0.99 0.99 0.98 rg 48 311 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 334.00 Tm (Unrepresentative defect set /) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 322.00 Tm (detection overstated) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 334.00 Tm (Defect library review) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 334.00 Tm (5/3/3 = 45) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 311 m 547 311 l S
+0.96 0.94 0.90 rg 48 275 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 298.00 Tm (Incomplete audit trail / lost) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 286.00 Tm (traceability) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 298.00 Tm (User access; record review) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 298.00 Tm (4/2/3 = 24) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 275 m 547 275 l S
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 253.00 Tm (4. Mitigation and verification) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 242 m 547 242 l S
+0.14 0.15 0.14 rg 48 206 499 24 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 217.00 Tm (Mode) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 199.71 217.00 Tm (Action and evidence) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 424.26 217.00 Tm (Target S/O/D) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 206 m 547 206 l S
+0.96 0.94 0.90 rg 48 170 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 193.00 Tm (Recipe) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 193.00 Tm (Engineering: verify recipe interlock and) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 181.00 Tm (permissions by wrong-recipe challenge.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 193.00 Tm (5/1/1 = 5) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 170 m 547 170 l S
+0.99 0.99 0.98 rg 48 134 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 157.00 Tm (Lighting) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 157.00 Tm (Engineering: verify alarm and detection response) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 145.00 Tm (at justified intensity limits.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 157.00 Tm (4/2/1 = 8) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 134 m 547 134 l S
+0.96 0.94 0.90 rg 48 98 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 121.00 Tm (Reject) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 121.00 Tm (Validation: challenge reject failure, alarm,) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 109.00 Tm (segregation and reconciliation.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 121.00 Tm (5/1/1 = 5) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 98 m 547 98 l S
+0.82 0.79 0.73 RG 0.55 w 48 51 m 547 51 l S
+BT /F1 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 48.00 40.00 Tm (ProcessQuill | Illustrative technical sample. Not approved for operational use.) Tj ET
+BT /F2 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 503 40 Tm (1 / 2) Tj ET
 endstream
 endobj
 8 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
 endobj
 9 0 obj
-<< /Length 4894 >>
+<< /Length 4972 >>
 stream
-0.980 0.976 0.965 rg 0 0 595 842 re f
-0.141 0.153 0.137 rg 0 715 595 127 re f
-0.659 0.518 0.259 rg 0 713 595 3 re f
-BT /F2 10 Tf 0.843 0.733 0.514 rg 1 0 0 1 54 810 Tm (PROCESSQUILL  /  PHARMACEUTICAL CONSULTING) Tj ET
-BT /F1 9 Tf 1 1 1 rg 1 0 0 1 54 787 Tm (PQ-DEMO-QRM-008  |  REV 01  |  DEMONSTRATION) Tj ET
-BT /F3 28 Tf 1 1 1 rg 1 0 0 1 54 755 Tm (Complex Equipment Risk Assessment) Tj ET
-BT /F1 10 Tf 0.843 0.733 0.514 rg 1 0 0 1 54 725 Tm (Illustrative process FMEA - automated visual inspection) Tj ET
-BT /F2 9 Tf 0.345 0.337 0.298 rg 1 0 0 1 54 691 Tm (FICTIONAL SAMPLE - NOT FOR GMP EXECUTION OR APPROVAL) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 669 Tm (05  Proposed mitigation and verification) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 661 m 539 661 l S
-0.141 0.153 0.137 rg 54 632 485 22 re f
-BT /F2 9 Tf 1 1 1 rg 1 0 0 1 61 640 Tm (Mode) Tj ET
-BT /F2 9 Tf 1 1 1 rg 1 0 0 1 181 640 Tm (Action / verification) Tj ET
-BT /F2 9 Tf 1 1 1 rg 1 0 0 1 436 640 Tm (Target residual*) Tj ET
-1 1 1 rg 54 596 485 36 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 619 Tm (Recipe) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 181 619 Tm (Interlock against approved recipe; challenge wrong) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 181 607 Tm (recipe and permissions) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 436 619 Tm (5/1/1 = 5) Tj ET
-0.933 0.906 0.843 rg 54 560 485 36 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 583 Tm (Lighting) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 181 583 Tm (Define checks and alarm limits; challenge low/high) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 181 571 Tm (intensity) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 436 583 Tm (4/2/1 = 8) Tj ET
-1 1 1 rg 54 524 485 36 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 547 Tm (Reject) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 181 547 Tm (Challenge reject failure, alarm and segregation;) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 181 535 Tm (reconcile rejects) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 436 547 Tm (5/1/1 = 5) Tj ET
-0.933 0.906 0.843 rg 54 488 485 36 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 511 Tm (Challenge set) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 181 511 Tm (Justify defect classes and representative sets;) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 181 499 Tm (assess detection capability) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 436 511 Tm (5/2/2 = 20) Tj ET
-1 1 1 rg 54 452 485 36 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 475 Tm (Audit trail) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 181 475 Tm (Verify record capture, review and access; test) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 181 463 Tm (changes) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 436 475 Tm (4/1/1 = 4) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 428 Tm (06  Action and ownership) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 420 m 539 420 l S
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 404 Tm (Validation and engineering to define approved challenge protocols; production to verify) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 390 Tm (reconciliation and operator response; QA to review risk acceptance and outstanding evidence.) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 376 Tm (Actions remain open. *Target scores are illustrative estimates conditional on verified) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 362 Tm (effectiveness; no residual risk is accepted by this document.) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 333 Tm (07  Link to qualification and lifecycle) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 325 m 539 325 l S
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 309 Tm (Translate the proposed controls into traceable URS and qualification test cases. Assess) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 295 Tm (detection performance using a justified defect library and study design. Reassess after) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 281 Tm (recipe, camera, lighting or reject-system changes and relevant deviations.) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 252 Tm (08  Reference framework) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 244 m 539 244 l S
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 228 Tm (ICH Q9\(R1\) Quality Risk Management; EU GMP Annex 1 where relevant; Annex 15 for applicable) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 214 Tm (qualification and validation activities. The example scoring matrix is not a mandated regulatory) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 200 Tm (scale.) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 46 m 539 46 l S
-BT /F1 8 Tf 0.345 0.337 0.298 rg 1 0 0 1 54 30 Tm (ProcessQuill | Original fictional portfolio example | processquill.github.io) Tj ET
-BT /F2 9 Tf 0.345 0.337 0.298 rg 1 0 0 1 502 30 Tm (2 / 2) Tj ET
+0.14 0.15 0.14 rg 0 727 595 115 re f
+0.69 0.53 0.30 rg 0 724 595 3 re f
+BT /F2 10 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 814.00 Tm (PROCESSQUILL  /  GMP - VALIDATION - QUALITY) Tj ET
+BT /F1 9 Tf 1 1 1 rg 1 0 0 1 48.00 793.00 Tm (PQ-DEMO-QRM-008  |  REV 02  |  05 DEC 2026) Tj ET
+BT /F3 23 Tf 1 1 1 rg 1 0 0 1 48.00 768.00 Tm (Complex Equipment Risk Assessment) Tj ET
+BT /F1 9.5 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 735.00 Tm (Process FMEA | automated visual inspection AVI-01) Tj ET
+BT /F2 8.6 Tf 0.60 0.43 0.20 rg 1 0 0 1 48.00 705.00 Tm (FICTIONAL PORTFOLIO SAMPLE  |  NO GMP APPROVAL) Tj ET
+0.14 0.15 0.14 rg 48 663 499 24 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 674.00 Tm (Mode) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 199.71 674.00 Tm (Action and evidence) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 424.26 674.00 Tm (Target S/O/D) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 663 m 547 663 l S
+0.99 0.99 0.98 rg 48 615 499 48 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 650.00 Tm (Defect set) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 650.00 Tm (QA/validation: establish representative defect) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 638.00 Tm (library, reference classification and detection) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 626.00 Tm (probability study.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 650.00 Tm (5/2/2 = 20) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 615 m 547 615 l S
+0.96 0.94 0.90 rg 48 579 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 602.00 Tm (Audit trail) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 602.00 Tm (QA/automation: verify user access, record) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 590.00 Tm (capture, audit trail and review.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 602.00 Tm (4/1/1 = 4) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 579 m 547 579 l S
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 557.00 Tm (5. Qualification and performance study) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 546 m 547 546 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 529.00 Tm (Link controls to URS and IQ/OQ/PQ tests. Define representative defect classes and sizes, reference) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 515.00 Tm (inspection, blinded/randomised challenges and statistical acceptance criteria. Assess defect detection) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 501.00 Tm (probability and false rejection of known acceptable units. Confirm reject recovery and production) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 487.00 Tm (reconciliation. Detection capability is not inferred solely from equipment qualification.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 461.00 Tm (6. Risk decision) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 450 m 547 450 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 433.00 Tm (Reject failure and defect-set representativeness are priorities. Target scores are conditional estimates.) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 419.00 Tm (The challenge-set target remains medium and severity 5; QA shall assess residual risk after verified) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 405.00 Tm (performance. All actions remain open. Reassess after recipe, camera, lighting, reject-system or) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 391.00 Tm (container changes and relevant deviations.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 365.00 Tm (7. References) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 354 m 547 354 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 337.00 Tm (ICH Q9\(R1\); EU GMP Annex 1, section 8 \(visual inspection\); Annex 15; Annex 11 for GMP electronic) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 323.00 Tm (records.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 297.00 Tm (Revision history) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 286 m 547 286 l S
+0.14 0.15 0.14 rg 48 250 499 24 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 261.00 Tm (Revision) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 199.71 261.00 Tm (Date) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 424.26 261.00 Tm (Change) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 250 m 547 250 l S
+0.96 0.94 0.90 rg 48 190 499 60 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 237.00 Tm (02) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 237.00 Tm (05 Dec 2026) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 237.00 Tm (Technical and editorial) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 225.00 Tm (revision of the portfolio) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 213.00 Tm (sample; supersedes) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 201.00 Tm (revision 01.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 190 m 547 190 l S
+0.82 0.79 0.73 RG 0.55 w 48 51 m 547 51 l S
+BT /F1 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 48.00 40.00 Tm (ProcessQuill | Illustrative technical sample. Not approved for operational use.) Tj ET
+BT /F2 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 503 40 Tm (2 / 2) Tj ET
 endstream
 endobj
+10 0 obj
+<< /Title (Complex Equipment Risk Assessment) /Author (ProcessQuill) /Subject (Illustrative technical portfolio sample - Revision 02) /CreationDate (D:20261205) /ModDate (D:20261205) >>
+endobj
 xref
-0 10
+0 11
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
 0000000121 00000 n 
-0000000191 00000 n 
-0000000266 00000 n 
-0000000338 00000 n 
-0000000484 00000 n 
-0000005328 00000 n 
-0000005474 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000419 00000 n 
+0000000565 00000 n 
+0000007148 00000 n 
+0000007294 00000 n 
+0000012317 00000 n 
 trailer
-<< /Size 10 /Root 1 0 R >>
+<< /Size 11 /Root 1 0 R /Info 10 0 R >>
 startxref
-10419
+12519
 %%EOF

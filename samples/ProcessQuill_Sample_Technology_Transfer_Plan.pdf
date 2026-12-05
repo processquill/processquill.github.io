@@ -6,159 +6,204 @@ endobj
 << /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
 endobj
 3 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
 endobj
 4 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>
 endobj
 6 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
 endobj
 7 0 obj
-<< /Length 4950 >>
+<< /Length 6387 >>
 stream
-0.980 0.976 0.965 rg 0 0 595 842 re f
-0.141 0.153 0.137 rg 0 715 595 127 re f
-0.659 0.518 0.259 rg 0 713 595 3 re f
-BT /F2 10 Tf 0.843 0.733 0.514 rg 1 0 0 1 54 810 Tm (PROCESSQUILL  /  PHARMACEUTICAL CONSULTING) Tj ET
-BT /F1 9 Tf 1 1 1 rg 1 0 0 1 54 787 Tm (PQ-DEMO-TT-010  |  REV 01  |  DEMONSTRATION) Tj ET
-BT /F3 28 Tf 1 1 1 rg 1 0 0 1 54 755 Tm (Technology Transfer Plan) Tj ET
-BT /F1 10 Tf 0.843 0.733 0.514 rg 1 0 0 1 54 725 Tm (Illustrative sending-to-receiving site transfer) Tj ET
-BT /F2 9 Tf 0.345 0.337 0.298 rg 1 0 0 1 54 691 Tm (FICTIONAL SAMPLE - NOT FOR GMP EXECUTION OR APPROVAL) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 669 Tm (01  Purpose and scope) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 661 m 539 661 l S
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 645 Tm (Fictional transfer of an immediate-release tablet process from Sending Site A to Receiving Site) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 631 Tm (B. Scope: manufacturing process, equipment, analytical methods, documentation, training and) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 617 Tm (qualification/validation readiness. Regulatory submission or variation decisions are outside this) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 603 Tm (sample and require responsible regulatory assessment.) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 574 Tm (02  Transfer responsibilities) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 566 m 539 566 l S
-1 1 1 rg 54 522 485 38 re f
-BT /F2 10 Tf 0.141 0.153 0.137 rg 1 0 0 1 62 547 Tm (Sending site) Tj ET
-BT /F1 10 Tf 0.141 0.153 0.137 rg 1 0 0 1 205 547 Tm (Provide approved process history, specifications, development) Tj ET
-BT /F1 10 Tf 0.141 0.153 0.137 rg 1 0 0 1 205 534 Tm (knowledge, source records and known deviations.) Tj ET
-1 1 1 rg 54 481 485 38 re f
-BT /F2 10 Tf 0.141 0.153 0.137 rg 1 0 0 1 62 506 Tm (Receiving site) Tj ET
-BT /F1 10 Tf 0.141 0.153 0.137 rg 1 0 0 1 205 506 Tm (Evaluate equipment, utilities, personnel, procedures, method) Tj ET
-BT /F1 10 Tf 0.141 0.153 0.137 rg 1 0 0 1 205 493 Tm (readiness and local requirements.) Tj ET
-1 1 1 rg 54 440 485 38 re f
-BT /F2 10 Tf 0.141 0.153 0.137 rg 1 0 0 1 62 465 Tm (Transfer lead) Tj ET
-BT /F1 10 Tf 0.141 0.153 0.137 rg 1 0 0 1 205 465 Tm (Coordinate gap assessment, action register, dependencies,) Tj ET
-BT /F1 10 Tf 0.141 0.153 0.137 rg 1 0 0 1 205 452 Tm (milestones and technical handover.) Tj ET
-1 1 1 rg 54 399 485 38 re f
-BT /F2 10 Tf 0.141 0.153 0.137 rg 1 0 0 1 62 424 Tm (QA / regulatory) Tj ET
-BT /F1 10 Tf 0.141 0.153 0.137 rg 1 0 0 1 205 424 Tm (Approve scope, change control, validation strategy and applicable) Tj ET
-BT /F1 10 Tf 0.141 0.153 0.137 rg 1 0 0 1 205 411 Tm (regulatory impact.) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 376 Tm (03  Technical gap register) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 368 m 539 368 l S
-0.141 0.153 0.137 rg 54 339 485 22 re f
-BT /F2 9 Tf 1 1 1 rg 1 0 0 1 61 347 Tm (Interface) Tj ET
-BT /F2 9 Tf 1 1 1 rg 1 0 0 1 176 347 Tm (Example gap / concern) Tj ET
-BT /F2 9 Tf 1 1 1 rg 1 0 0 1 366 347 Tm (Proposed evidence) Tj ET
-1 1 1 rg 54 315 485 24 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 326 Tm (Blending) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 176 326 Tm (Different blender geometry) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 366 326 Tm (Scale and mixing risk assessment) Tj ET
-0.933 0.906 0.843 rg 54 291 485 24 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 302 Tm (Compression) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 176 302 Tm (Different press and tooling) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 366 302 Tm (Parameter comparison; qualification) Tj ET
-1 1 1 rg 54 255 485 36 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 278 Tm (Analytical) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 176 278 Tm (Method transfer not complete) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 366 278 Tm (Approved transfer / verification) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 366 266 Tm (results) Tj ET
-0.933 0.906 0.843 rg 54 219 485 36 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 242 Tm (Documentation) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 176 242 Tm (Site-specific SOP differences) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 366 242 Tm (Reconciled instructions and) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 366 230 Tm (training) Tj ET
-1 1 1 rg 54 195 485 24 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 206 Tm (Packaging) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 176 206 Tm (Different line controls) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 366 206 Tm (Configuration and verification plan) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 46 m 539 46 l S
-BT /F1 8 Tf 0.345 0.337 0.298 rg 1 0 0 1 54 30 Tm (ProcessQuill | Original fictional portfolio example | processquill.github.io) Tj ET
-BT /F2 9 Tf 0.345 0.337 0.298 rg 1 0 0 1 502 30 Tm (1 / 2) Tj ET
+0.14 0.15 0.14 rg 0 727 595 115 re f
+0.69 0.53 0.30 rg 0 724 595 3 re f
+BT /F2 10 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 814.00 Tm (PROCESSQUILL  /  GMP - VALIDATION - QUALITY) Tj ET
+BT /F1 9 Tf 1 1 1 rg 1 0 0 1 48.00 793.00 Tm (PQ-DEMO-TT-010  |  REV 02  |  05 DEC 2026) Tj ET
+BT /F3 23 Tf 1 1 1 rg 1 0 0 1 48.00 768.00 Tm (Technology Transfer Plan) Tj ET
+BT /F1 9.5 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 735.00 Tm (Immediate-release tablet | Site A to Site B) Tj ET
+BT /F2 8.6 Tf 0.60 0.43 0.20 rg 1 0 0 1 48.00 705.00 Tm (FICTIONAL PORTFOLIO SAMPLE  |  NO GMP APPROVAL) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 682.00 Tm (1. Purpose and scope) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 671 m 547 671 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 654.00 Tm (Define the transfer of an immediate-release tablet process from Sending Site A to Receiving Site B.) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 640.00 Tm (Scope includes manufacturing equipment, process parameters, quality attributes, analytical methods,) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 626.00 Tm (documentation, cleaning, training and qualification/validation readiness. The product and sites are) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 612.00 Tm (fictional. Regulatory filing and approval decisions remain with the designated regulatory function.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 586.00 Tm (2. Responsibilities) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 575 m 547 575 l S
+0.14 0.15 0.14 rg 48 539 499 24 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 550.00 Tm (Role) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 199.71 550.00 Tm (Responsibility) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 539 m 547 539 l S
+0.96 0.94 0.90 rg 48 503 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 526.00 Tm (Sending site) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 526.00 Tm (Provide process history, approved specifications, development knowledge,) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 514.00 Tm (source records and known deviations.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 503 m 547 503 l S
+0.99 0.99 0.98 rg 48 467 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 490.00 Tm (Receiving site) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 490.00 Tm (Evaluate equipment, utilities, personnel, procedures, analytical readiness and) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 478.00 Tm (local requirements.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 467 m 547 467 l S
+0.96 0.94 0.90 rg 48 443 499 24 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 454.00 Tm (Transfer lead) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 454.00 Tm (Coordinate gap assessment, milestones, actions, dependencies and handover.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 443 m 547 443 l S
+0.99 0.99 0.98 rg 48 407 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 430.00 Tm (QA / regulatory) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 430.00 Tm (Assess change and regulatory impact; approve relevant quality documents and) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 418.00 Tm (readiness decisions.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 407 m 547 407 l S
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 385.00 Tm (3. Technical gap register) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 374 m 547 374 l S
+0.14 0.15 0.14 rg 48 326 499 36 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 349.00 Tm (Interface) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 199.71 349.00 Tm (Assumed difference) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 424.26 349.00 Tm (Required assessment /) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 424.26 337.00 Tm (evidence) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 326 m 547 326 l S
+0.96 0.94 0.90 rg 48 278 499 48 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 313.00 Tm (Blending) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 313.00 Tm (Different blender geometry) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 313.00 Tm (Scale and mixing risk) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 301.00 Tm (assessment; blend) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 289.00 Tm (uniformity strategy.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 278 m 547 278 l S
+0.99 0.99 0.98 rg 48 230 499 48 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 265.00 Tm (Compression) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 265.00 Tm (Different press and tooling) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 265.00 Tm (Parameter comparison;) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 253.00 Tm (qualification and process) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 241.00 Tm (capability.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 230 m 547 230 l S
+0.96 0.94 0.90 rg 48 182 499 48 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 217.00 Tm (Analytical) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 217.00 Tm (Method transfer incomplete) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 217.00 Tm (Approved method) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 205.00 Tm (transfer/verification) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 193.00 Tm (protocol and results.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 182 m 547 182 l S
+0.99 0.99 0.98 rg 48 146 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 169.00 Tm (Documentation) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 169.00 Tm (Site-specific SOP differences) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 169.00 Tm (Reconciled instructions,) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 157.00 Tm (batch records and training.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 146 m 547 146 l S
+0.96 0.94 0.90 rg 48 98 499 48 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 133.00 Tm (Packaging) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 133.00 Tm (Different line controls) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 133.00 Tm (Configuration, line) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 121.00 Tm (clearance and verification) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 109.00 Tm (plan.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 98 m 547 98 l S
+0.82 0.79 0.73 RG 0.55 w 48 51 m 547 51 l S
+BT /F1 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 48.00 40.00 Tm (ProcessQuill | Illustrative technical sample. Not approved for operational use.) Tj ET
+BT /F2 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 503 40 Tm (1 / 2) Tj ET
 endstream
 endobj
 8 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
 endobj
 9 0 obj
-<< /Length 4523 >>
+<< /Length 5980 >>
 stream
-0.980 0.976 0.965 rg 0 0 595 842 re f
-0.141 0.153 0.137 rg 0 715 595 127 re f
-0.659 0.518 0.259 rg 0 713 595 3 re f
-BT /F2 10 Tf 0.843 0.733 0.514 rg 1 0 0 1 54 810 Tm (PROCESSQUILL  /  PHARMACEUTICAL CONSULTING) Tj ET
-BT /F1 9 Tf 1 1 1 rg 1 0 0 1 54 787 Tm (PQ-DEMO-TT-010  |  REV 01  |  DEMONSTRATION) Tj ET
-BT /F3 28 Tf 1 1 1 rg 1 0 0 1 54 755 Tm (Technology Transfer Plan) Tj ET
-BT /F1 10 Tf 0.843 0.733 0.514 rg 1 0 0 1 54 725 Tm (Illustrative sending-to-receiving site transfer) Tj ET
-BT /F2 9 Tf 0.345 0.337 0.298 rg 1 0 0 1 54 691 Tm (FICTIONAL SAMPLE - NOT FOR GMP EXECUTION OR APPROVAL) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 669 Tm (04  Transfer milestones and readiness gates) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 661 m 539 661 l S
-0.141 0.153 0.137 rg 54 632 485 22 re f
-BT /F2 9 Tf 1 1 1 rg 1 0 0 1 61 640 Tm (Gate) Tj ET
-BT /F2 9 Tf 1 1 1 rg 1 0 0 1 186 640 Tm (Evidence before progression) Tj ET
-BT /F2 9 Tf 1 1 1 rg 1 0 0 1 471 640 Tm (Status) Tj ET
-1 1 1 rg 54 608 485 24 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 619 Tm (T1 Scope) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 186 619 Tm (Approved transfer plan, source inventory, change control) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 471 619 Tm (Open) Tj ET
-0.933 0.906 0.843 rg 54 584 485 24 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 595 Tm (T2 Site readiness) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 186 595 Tm (Closed critical gaps; qualified systems; trained personnel) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 471 595 Tm (Open) Tj ET
-1 1 1 rg 54 548 485 36 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 571 Tm (T3 Study readiness) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 186 571 Tm (Approved protocols, methods, materials and acceptance) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 186 559 Tm (criteria) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 471 571 Tm (Open) Tj ET
-0.933 0.906 0.843 rg 54 512 485 36 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 535 Tm (T4 Handover) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 186 535 Tm (Verified study results, deviation assessment, approved) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 186 523 Tm (report) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 471 535 Tm (Open) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 488 Tm (05  Validation and sampling approach) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 480 m 539 480 l S
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 464 Tm (Identify product quality attributes and process parameters using prior knowledge and) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 450 Tm (receiving-site risk review. Define qualification, process validation, cleaning and analytical) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 436 Tm (transfer requirements based on documented differences and applicable requirements. Sampling,) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 422 Tm (batch strategy and acceptance criteria are set in approved protocols, not assumed from) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 408 Tm (sending-site equivalence.) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 379 Tm (06  Change and communication) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 371 m 539 371 l S
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 355 Tm (Maintain a joint action register with named owners, target dates, dependencies and escalation) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 341 Tm (paths. Document decisions, controlled versions and unresolved risks. Review regulatory and) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 327 Tm (quality impact before changes are implemented.) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 298 Tm (07  Handover and references) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 290 m 539 290 l S
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 274 Tm (The receiving site assumes ownership after applicable QA approvals and verified readiness. No) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 260 Tm (transfer or commercial manufacture is authorised by this demonstration. Framework: EU GMP) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 246 Tm (Chapter 1, Chapter 4 and Annex 15; ICH Q9\(R1\) and Q10 as applicable.) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 46 m 539 46 l S
-BT /F1 8 Tf 0.345 0.337 0.298 rg 1 0 0 1 54 30 Tm (ProcessQuill | Original fictional portfolio example | processquill.github.io) Tj ET
-BT /F2 9 Tf 0.345 0.337 0.298 rg 1 0 0 1 502 30 Tm (2 / 2) Tj ET
+0.14 0.15 0.14 rg 0 727 595 115 re f
+0.69 0.53 0.30 rg 0 724 595 3 re f
+BT /F2 10 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 814.00 Tm (PROCESSQUILL  /  GMP - VALIDATION - QUALITY) Tj ET
+BT /F1 9 Tf 1 1 1 rg 1 0 0 1 48.00 793.00 Tm (PQ-DEMO-TT-010  |  REV 02  |  05 DEC 2026) Tj ET
+BT /F3 23 Tf 1 1 1 rg 1 0 0 1 48.00 768.00 Tm (Technology Transfer Plan) Tj ET
+BT /F1 9.5 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 735.00 Tm (Immediate-release tablet | Site A to Site B) Tj ET
+BT /F2 8.6 Tf 0.60 0.43 0.20 rg 1 0 0 1 48.00 705.00 Tm (FICTIONAL PORTFOLIO SAMPLE  |  NO GMP APPROVAL) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 682.00 Tm (4. Transfer readiness gates) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 671 m 547 671 l S
+0.14 0.15 0.14 rg 48 635 499 24 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 646.00 Tm (Gate) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 199.71 646.00 Tm (Required evidence) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 424.26 646.00 Tm (Status) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 635 m 547 635 l S
+0.96 0.94 0.90 rg 48 599 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 622.00 Tm (T1 Scope) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 622.00 Tm (Approved plan, source inventory, change control) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 610.00 Tm (and regulatory assessment.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 622.00 Tm (Open) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 599 m 547 599 l S
+0.99 0.99 0.98 rg 48 563 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 586.00 Tm (T2 Site readiness) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 586.00 Tm (Critical gaps closed; qualified systems,) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 574.00 Tm (procedures and trained personnel.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 586.00 Tm (Open) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 563 m 547 563 l S
+0.96 0.94 0.90 rg 48 527 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 550.00 Tm (T3 Study readiness) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 550.00 Tm (Approved protocols, methods, materials,) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 538.00 Tm (sampling and criteria.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 550.00 Tm (Open) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 527 m 547 527 l S
+0.99 0.99 0.98 rg 48 491 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 514.00 Tm (T4 Handover) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 514.00 Tm (Verified study results, deviations assessed,) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 502.00 Tm (approved report, remaining responsibilities.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 514.00 Tm (Open) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 491 m 547 491 l S
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 469.00 Tm (5. Validation strategy) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 458 m 547 458 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 441.00 Tm (Identify critical quality attributes and process parameters using prior knowledge and receiving-site risk) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 427.00 Tm (assessment. Define engineering batches and process validation strategy based on scale, equipment) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 413.00 Tm (differences and process capability. Establish cleaning validation, method transfer and stability) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 399.00 Tm (commitments where required. Do not assume sending-site equivalence without documented) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 385.00 Tm (justification.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 359.00 Tm (6. Change and handover) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 348 m 547 348 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 331.00 Tm (Maintain an action register with named owners, target dates, dependencies and escalation paths.) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 317.00 Tm (Document decisions, controlled versions and unresolved risks. Receiving-site ownership transfers after) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 303.00 Tm (authorised approval of readiness, validation and applicable regulatory requirements. No commercial) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 289.00 Tm (manufacture is authorised by this plan.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 263.00 Tm (7. References) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 252 m 547 252 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 235.00 Tm (EU GMP Chapters 1 and 4; Annex 15; ICH Q9\(R1\) and Q10. Related records: transfer risk) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 221.00 Tm (assessment, change control, technical reports, training, protocols and final handover report.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 195.00 Tm (Revision history) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 184 m 547 184 l S
+0.14 0.15 0.14 rg 48 148 499 24 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 159.00 Tm (Revision) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 199.71 159.00 Tm (Date) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 424.26 159.00 Tm (Change) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 148 m 547 148 l S
+0.96 0.94 0.90 rg 48 88 499 60 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 135.00 Tm (02) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 135.00 Tm (05 Dec 2026) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 135.00 Tm (Technical and editorial) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 123.00 Tm (revision of the portfolio) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 111.00 Tm (sample; supersedes) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 99.00 Tm (revision 01.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 88 m 547 88 l S
+0.82 0.79 0.73 RG 0.55 w 48 51 m 547 51 l S
+BT /F1 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 48.00 40.00 Tm (ProcessQuill | Illustrative technical sample. Not approved for operational use.) Tj ET
+BT /F2 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 503 40 Tm (2 / 2) Tj ET
 endstream
 endobj
+10 0 obj
+<< /Title (Technology Transfer Plan) /Author (ProcessQuill) /Subject (Illustrative technical portfolio sample - Revision 02) /CreationDate (D:20261205) /ModDate (D:20261205) >>
+endobj
 xref
-0 10
+0 11
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
 0000000121 00000 n 
-0000000191 00000 n 
-0000000266 00000 n 
-0000000338 00000 n 
-0000000484 00000 n 
-0000005485 00000 n 
-0000005631 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000419 00000 n 
+0000000565 00000 n 
+0000007003 00000 n 
+0000007149 00000 n 
+0000013180 00000 n 
 trailer
-<< /Size 10 /Root 1 0 R >>
+<< /Size 11 /Root 1 0 R /Info 10 0 R >>
 startxref
-10205
+13373
 %%EOF

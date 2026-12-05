@@ -1,710 +1,191 @@
 %PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<<
-/F1 2 0 R /F2 3 0 R /F3 5 0 R
->>
+<< /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
->>
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
 endobj
 3 0 obj
-<<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
 endobj
 4 0 obj
-<<
-/Contents 10 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 9 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<<
-/BaseFont /Symbol /Name /F3 /Subtype /Type1 /Type /Font
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>
 endobj
 6 0 obj
-<<
-/Contents 11 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 9 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
 endobj
 7 0 obj
-<<
-/PageMode /UseNone /Pages 9 0 R /Type /Catalog
->>
+<< /Length 5669 >>
+stream
+0.14 0.15 0.14 rg 0 727 595 115 re f
+0.69 0.53 0.30 rg 0 724 595 3 re f
+BT /F2 10 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 814.00 Tm (PROCESSQUILL  /  GMP - VALIDATION - QUALITY) Tj ET
+BT /F1 9 Tf 1 1 1 rg 1 0 0 1 48.00 793.00 Tm (PQ-DEMO-SF-001  |  REV 02  |  05 DEC 2026) Tj ET
+BT /F3 23 Tf 1 1 1 rg 1 0 0 1 48.00 768.00 Tm (Sterile Filtration Validation Report) Tj ET
+BT /F1 9.5 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 735.00 Tm (Process validation | 0.22 micrometre filter) Tj ET
+BT /F2 8.6 Tf 0.60 0.43 0.20 rg 1 0 0 1 48.00 705.00 Tm (FICTIONAL PORTFOLIO SAMPLE  |  NO GMP APPROVAL) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 682.00 Tm (1. Purpose and scope) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 671 m 547 671 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 654.00 Tm (Assess the suitability of a sterilising-grade 0.22 micrometre filter for an aqueous parenteral solution.) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 640.00 Tm (The boundary extends from bulk preparation and pre-filtration controls to the filter assembly, filtration,) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 626.00 Tm (integrity testing and aseptic transfer. Filter model, material, area and product-specific requirements) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 612.00 Tm (must be defined in the approved protocol.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 586.00 Tm (2. Required validation evidence) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 575 m 547 575 l S
+0.14 0.15 0.14 rg 48 539 499 24 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 550.00 Tm (Evidence) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 199.71 550.00 Tm (Acceptance basis) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 424.26 550.00 Tm (Status) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 539 m 547 539 l S
+0.96 0.94 0.90 rg 48 491 499 48 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 526.00 Tm (Bacterial retention) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 526.00 Tm (Product challenge where feasible; justify) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 514.00 Tm (surrogate and organism if needed. Worst-case) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 502.00 Tm (conditions represented.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 526.00 Tm (Report not supplied) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 491 m 547 491 l S
+0.99 0.99 0.98 rg 48 443 499 48 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 478.00 Tm (Compatibility / adsorption) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 478.00 Tm (Product quality and filter performance maintained) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 466.00 Tm (over maximum contact; assess) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 454.00 Tm (extractables/leachables as applicable.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 478.00 Tm (Open) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 443 m 547 443 l S
+0.96 0.94 0.90 rg 48 395 499 48 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 430.00 Tm (Integrity test correlation) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 430.00 Tm (Validated test method and product- or) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 418.00 Tm (wetting-fluid-specific limit correlated to microbial) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 406.00 Tm (retention.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 430.00 Tm (Open) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 395 m 547 395 l S
+0.99 0.99 0.98 rg 48 347 499 48 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 382.00 Tm (Operating range) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 382.00 Tm (Pressure, volume, flow, time, temperature and) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 370.00 Tm (contact time challenged with justified worst) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 358.00 Tm (cases.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 382.00 Tm (Partial example only) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 347 m 547 347 l S
+0.96 0.94 0.90 rg 48 299 499 48 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 334.00 Tm (Bioburden / hold time) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 334.00 Tm (Approved product-specific limits and justified) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 322.00 Tm (pre-filtration hold time; representative sample) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 310.00 Tm (before final filter.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 334.00 Tm (Open) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 299 m 547 299 l S
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 277.00 Tm (3. Integrity testing sequence) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 266 m 547 266 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 249.00 Tm (Perform pre-use post-sterilisation integrity testing \(PUPSIT\) on the sterilised filter assembly before) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 235.00 Tm (filtration, and non-destructive post-use testing before removal from the housing. Where PUPSIT cannot) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 221.00 Tm (be performed because of a documented process constraint, assess the specific risk and implement) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 207.00 Tm (justified alternative controls; the exception requires approval within the pharmaceutical quality system.) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 193.00 Tm (The example assumes PUPSIT is feasible.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 51 m 547 51 l S
+BT /F1 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 48.00 40.00 Tm (ProcessQuill | Illustrative technical sample. Not approved for operational use.) Tj ET
+BT /F2 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 503 40 Tm (1 / 2) Tj ET
+endstream
 endobj
 8 0 obj
-<<
-/Author (ProcessQuill) /CreationDate (D:20260915085516+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20260915085516+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Sterile Filtration Validation Report) /Trapped /False
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
 endobj
 9 0 obj
-<<
-/Count 2 /Kids [ 4 0 R 6 0 R ] /Type /Pages
->>
+<< /Length 5884 >>
+stream
+0.14 0.15 0.14 rg 0 727 595 115 re f
+0.69 0.53 0.30 rg 0 724 595 3 re f
+BT /F2 10 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 814.00 Tm (PROCESSQUILL  /  GMP - VALIDATION - QUALITY) Tj ET
+BT /F1 9 Tf 1 1 1 rg 1 0 0 1 48.00 793.00 Tm (PQ-DEMO-SF-001  |  REV 02  |  05 DEC 2026) Tj ET
+BT /F3 23 Tf 1 1 1 rg 1 0 0 1 48.00 768.00 Tm (Sterile Filtration Validation Report) Tj ET
+BT /F1 9.5 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 735.00 Tm (Process validation | 0.22 micrometre filter) Tj ET
+BT /F2 8.6 Tf 0.60 0.43 0.20 rg 1 0 0 1 48.00 705.00 Tm (FICTIONAL PORTFOLIO SAMPLE  |  NO GMP APPROVAL) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 682.00 Tm (4. Example process results) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 671 m 547 671 l S
+0.14 0.15 0.14 rg 48 623 499 36 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 646.00 Tm (Run) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 134.84 646.00 Tm (Max differential) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 134.84 634.00 Tm (pressure) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 244.62 646.00 Tm (Temperature) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 344.42 646.00 Tm (Total contact) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 444.22 646.00 Tm (Pre/post test) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 623 m 547 623 l S
+0.96 0.94 0.90 rg 48 599 499 24 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 610.00 Tm (PV-01) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 134.84 610.00 Tm (0.9 bar) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 244.62 610.00 Tm (21 deg C) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 344.42 610.00 Tm (2.8 h) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 444.22 610.00 Tm (Pass / pass) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 599 m 547 599 l S
+0.99 0.99 0.98 rg 48 575 499 24 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 586.00 Tm (PV-02) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 134.84 586.00 Tm (1.2 bar) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 244.62 586.00 Tm (23 deg C) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 344.42 586.00 Tm (3.4 h) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 444.22 586.00 Tm (Pass / pass) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 575 m 547 575 l S
+0.96 0.94 0.90 rg 48 551 499 24 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 562.00 Tm (PV-03) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 134.84 562.00 Tm (1.6 bar) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 244.62 562.00 Tm (24 deg C) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 344.42 562.00 Tm (3.8 h) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 444.22 562.00 Tm (Pass / pass) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 551 m 547 551 l S
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 529.00 Tm (5. Proposed limits and assessment) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 518 m 547 518 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 501.00 Tm (The illustrative proposed envelope is <=1.8 bar differential pressure, 18-25 deg C and <=4 h total) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 487.00 Tm (product contact, including conditioning if product is used, interruptions and filtration. The observed runs) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 473.00 Tm (do not establish the proposed extrema. Define separate maximum filtration time, volume, flow and) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 459.00 Tm (wetting/test conditions. Evaluate actual measured integrity values, not pass/fail alone. The values in) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 445.00 Tm (this document are hypothetical, not approved process settings.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 419.00 Tm (6. Conclusion and lifecycle) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 408 m 547 408 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 391.00 Tm (The three example runs are within the proposed ranges but do not validate the process. Close the) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 377.00 Tm (retention, compatibility, correlation and hold-time evidence gaps; challenge or justify the full operating) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 363.00 Tm (envelope and assess deviations before approval. Establish batch record controls for critical) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 349.00 Tm (parameters, integrity results and filter traceability. Evaluate changes in product, filter, sterilisation or) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 335.00 Tm (operating conditions.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 309.00 Tm (7. References) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 298 m 547 298 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 281.00 Tm (EU GMP Annex 1, sections 8.18 and 8.79-8.93, particularly 8.84-8.87; Annex 15; ICH Q9\(R1\).) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 255.00 Tm (Revision history) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 244 m 547 244 l S
+0.14 0.15 0.14 rg 48 208 499 24 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 219.00 Tm (Revision) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 199.71 219.00 Tm (Date) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 424.26 219.00 Tm (Change) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 208 m 547 208 l S
+0.96 0.94 0.90 rg 48 148 499 60 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 195.00 Tm (02) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 195.00 Tm (05 Dec 2026) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 195.00 Tm (Technical and editorial) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 183.00 Tm (revision of the portfolio) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 171.00 Tm (sample; supersedes) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 159.00 Tm (revision 01.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 148 m 547 148 l S
+0.82 0.79 0.73 RG 0.55 w 48 51 m 547 51 l S
+BT /F1 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 48.00 40.00 Tm (ProcessQuill | Illustrative technical sample. Not approved for operational use.) Tj ET
+BT /F2 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 503 40 Tm (2 / 2) Tj ET
+endstream
 endobj
 10 0 obj
-<< /Length 3206 >>
-stream
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-.854902 .827451 .772549 RG
-.4 w
-n 51.02362 39.68504 m 544.252 39.68504 l S
-BT /F1 7.2 Tf 8.64 TL ET
-.384314 .372549 .333333 rg
-BT 1 0 0 1 51.02362 24.09449 Tm (ProcessQuill - Fictional demonstration sample - Not for operational use) Tj T* ET
-BT 1 0 0 1 521.4352 24.09449 Tm (Page 1) Tj T* ET
-Q
-q
-1 0 0 1 57.02362 759.3543 cm
-Q
-q
-1 0 0 1 51.02362 727.3543 cm
-q
-.141176 .152941 .137255 rg
-n 0 32 493.2283 -32 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 10 10 cm
-q
-BT 1 0 0 1 0 -4 Tm 12 TL /F2 16 Tf 1 1 1 rg (Process) Tj .843137 .733333 .513725 rg (Quill) Tj T* ET
-Q
-Q
-q
-1 0 0 1 265.1181 10 cm
-q
-.933333 .905882 .843137 rg
-BT 1 0 0 1 0 4 Tm /F2 8 Tf 12 TL 53.66224 0 Td (NON-CONFIDENTIAL PORTFOLIO SAMPLE) Tj T* -53.66224 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 57.02362 687.6693 cm
-Q
-q
-1 0 0 1 57.02362 659.6693 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 24 Tf 28 TL 46.57417 0 Td (Sterile Filtration Validation Report) Tj T* -46.57417 0 Td ET
-Q
-Q
-q
-1 0 0 1 57.02362 631.6693 cm
-q
-.384314 .372549 .333333 rg
-BT 1 0 0 1 0 5 Tm /F1 11 Tf 16 TL (Illustrative risk-based validation structure for a sterilizing-grade filtration process.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 68.0315 469.6693 cm
-q
-.980392 .976471 .964706 rg
-n 0 144 119.0551 -144 re f*
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 129.5 Tm (Document ID) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 129.5 Tm (PQ-DEMO-SF-001) Tj T* ET
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 105.5 Tm (Version) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 105.5 Tm (01) Tj T* ET
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 81.5 Tm (Discipline) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 81.5 Tm (Process validation) Tj T* ET
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 57.5 Tm (Deliverable type) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 57.5 Tm (Validation report) Tj T* ET
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 33.5 Tm (Status) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 33.5 Tm (Fictional demonstration sample) Tj T* ET
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 9.5 Tm (Prepared for) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 9.5 Tm (Public ProcessQuill portfolio) Tj T* ET
-q
-1 J
-1 j
-.854902 .827451 .772549 RG
-.45 w
-n 0 144 m 459.2126 144 l S
-n 0 0 m 459.2126 0 l S
-n 0 0 m 0 144 l S
-n 459.2126 0 m 459.2126 144 l S
-n 0 120 m 459.2126 120 l S
-n 0 96 m 459.2126 96 l S
-n 0 72 m 459.2126 72 l S
-n 0 48 m 459.2126 48 l S
-n 0 24 m 459.2126 24 l S
-n 119.0551 0 m 119.0551 144 l S
-Q
-Q
-Q
-q
-1 0 0 1 57.02362 441.3228 cm
-Q
-q
-1 0 0 1 57.02362 400.8228 cm
-q
-.890196 .784314 .368627 RG
-.5 w
-1 .968627 .839216 rg
-n -7 -7 495.2283 48.5 re B*
-Q
-q
-.435294 .321569 0 rg
-BT 1 0 0 1 0 26.3 Tm /F2 8.2 Tf 11.5 TL (This document is intentionally fictional. It demonstrates document architecture, technical reasoning and presentation style) Tj T* (only. It does not contain employer, client or proprietary data and must not be used as an approved GMP instruction,) Tj T* (protocol or validation record.) Tj T* ET
-Q
-Q
- 
-
-endstream
-endobj
-11 0 obj
-<< /Length 10166 >>
-stream
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-.854902 .827451 .772549 RG
-.4 w
-n 51.02362 39.68504 m 544.252 39.68504 l S
-BT /F1 7.2 Tf 8.64 TL ET
-.384314 .372549 .333333 rg
-BT 1 0 0 1 51.02362 24.09449 Tm (ProcessQuill - Fictional demonstration sample - Not for operational use) Tj T* ET
-BT 1 0 0 1 521.4352 24.09449 Tm (Page 2) Tj T* ET
-Q
-q
-1 0 0 1 57.02362 768.7008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (1. Purpose and scope) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 721.1008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 30.4 Tm /F1 9.2 Tf 13.2 TL (This sample report demonstrates a risk-based sterile-filtration validation structure for an aqueous parenteral solution) Tj T* (using a 0.22 \265m sterilizing-grade filter. The report combines filter suitability, integrity testing and process-operating) Tj T* (evidence into a lifecycle conclusion.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 692.1008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (2. Process boundary) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 670.9008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Bulk solution after final compounding and pre-filtration controls.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 651.7008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Sterilizing-grade filter assembly and housing.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 632.5008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Pre-use integrity test where required by the approved process strategy.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 613.3008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Filtration under monitored differential pressure and temperature.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 594.1008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Post-use integrity test and aseptic transfer to filling.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 565.1008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (3. Validation evidence matrix) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 404.4008 cm
-q
-.188235 .2 .180392 rg
-n 0 152.7 484.7244 -19 re f*
-1 1 1 rg
-n 0 133.7 484.7244 -28.6 re f*
-.980392 .976471 .964706 rg
-n 0 105.1 484.7244 -28.6 re f*
-1 1 1 rg
-n 0 76.5 484.7244 -28.6 re f*
-.980392 .976471 .964706 rg
-n 0 47.9 484.7244 -19.3 re f*
-1 1 1 rg
-n 0 28.6 484.7244 -28.6 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 5 138.7 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Evidence area) Tj T* ET
-Q
-Q
-q
-1 0 0 1 124.0551 138.7 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (What is demonstrated) Tj T* ET
-Q
-Q
-q
-1 0 0 1 342.3228 138.7 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Example conclusion) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 119.4 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Filter compatibility) Tj T* ET
-Q
-Q
-q
-1 0 0 1 124.0551 119.4 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Product/filter contact under defined time and temperature) Tj T* ET
-Q
-Q
-q
-1 0 0 1 342.3228 110.1 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL (No adverse impact on filter or product) Tj T* (attributes) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 90.8 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Bacterial retention) Tj T* ET
-Q
-Q
-q
-1 0 0 1 124.0551 81.5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL (Supplier/site validation using appropriate challenge organism) Tj T* (and worst-case conditions) Tj T* ET
-Q
-Q
-q
-1 0 0 1 342.3228 90.8 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Sterilizing-grade retention demonstrated) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 62.2 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Integrity correlation) Tj T* ET
-Q
-Q
-q
-1 0 0 1 124.0551 52.9 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL (Validated relationship between integrity test and) Tj T* (microbial-retention performance) Tj T* ET
-Q
-Q
-q
-1 0 0 1 342.3228 62.2 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Integrity limit scientifically justified) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 33.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Process envelope) Tj T* ET
-Q
-Q
-q
-1 0 0 1 124.0551 33.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Pressure, flow, time, temperature, filter area) Tj T* ET
-Q
-Q
-q
-1 0 0 1 342.3228 33.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Defined operating range maintained) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 14.3 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Pre/post integrity) Tj T* ET
-Q
-Q
-q
-1 0 0 1 124.0551 14.3 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Executed integrity results) Tj T* ET
-Q
-Q
-q
-1 0 0 1 342.3228 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL (Pass before/after use according to) Tj T* (strategy) Tj T* ET
-Q
-Q
-q
-1 J
-1 j
-.854902 .827451 .772549 RG
-.35 w
-n 0 152.7 m 484.7244 152.7 l S
-n 0 0 m 484.7244 0 l S
-n 0 0 m 0 152.7 l S
-n 484.7244 0 m 484.7244 152.7 l S
-n 0 133.7 m 484.7244 133.7 l S
-n 0 105.1 m 484.7244 105.1 l S
-n 0 76.5 m 484.7244 76.5 l S
-n 0 47.9 m 484.7244 47.9 l S
-n 0 28.6 m 484.7244 28.6 l S
-n 119.0551 0 m 119.0551 152.7 l S
-n 337.3228 0 m 337.3228 152.7 l S
-Q
-Q
-Q
-q
-1 0 0 1 57.02362 375.4008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (4. Example validation runs) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 290.5008 cm
-q
-.188235 .2 .180392 rg
-n 0 76.9 493.2283 -19 re f*
-1 1 1 rg
-n 0 57.9 493.2283 -19.3 re f*
-.980392 .976471 .964706 rg
-n 0 38.6 493.2283 -19.3 re f*
-1 1 1 rg
-n 0 19.3 493.2283 -19.3 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 5 62.9 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Run) Tj T* ET
-Q
-Q
-q
-1 0 0 1 67.3622 62.9 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Max ) Tj /F3 7.6 Tf 9 TL (D) Tj /F2 7.6 Tf 9 TL (P) Tj T* ET
-Q
-Q
-q
-1 0 0 1 138.2283 62.9 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Temperature) Tj T* ET
-Q
-Q
-q
-1 0 0 1 223.2677 62.9 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Filter contact) Tj T* ET
-Q
-Q
-q
-1 0 0 1 311.1417 62.9 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Integrity pre/post) Tj T* ET
-Q
-Q
-q
-1 0 0 1 418.8583 62.9 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Assessment) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 43.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (PV-01) Tj T* ET
-Q
-Q
-q
-1 0 0 1 67.3622 43.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (0.9 bar) Tj T* ET
-Q
-Q
-q
-1 0 0 1 138.2283 43.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (21 \260C) Tj T* ET
-Q
-Q
-q
-1 0 0 1 223.2677 43.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (2.8 h) Tj T* ET
-Q
-Q
-q
-1 0 0 1 311.1417 43.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Pass / Pass) Tj T* ET
-Q
-Q
-q
-1 0 0 1 418.8583 43.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Accepted) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 24.3 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (PV-02) Tj T* ET
-Q
-Q
-q
-1 0 0 1 67.3622 24.3 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (1.2 bar) Tj T* ET
-Q
-Q
-q
-1 0 0 1 138.2283 24.3 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (23 \260C) Tj T* ET
-Q
-Q
-q
-1 0 0 1 223.2677 24.3 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (3.4 h) Tj T* ET
-Q
-Q
-q
-1 0 0 1 311.1417 24.3 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Pass / Pass) Tj T* ET
-Q
-Q
-q
-1 0 0 1 418.8583 24.3 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Accepted) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (PV-03) Tj T* ET
-Q
-Q
-q
-1 0 0 1 67.3622 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (1.6 bar) Tj T* ET
-Q
-Q
-q
-1 0 0 1 138.2283 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (24 \260C) Tj T* ET
-Q
-Q
-q
-1 0 0 1 223.2677 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (3.8 h) Tj T* ET
-Q
-Q
-q
-1 0 0 1 311.1417 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Pass / Pass) Tj T* ET
-Q
-Q
-q
-1 0 0 1 418.8583 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Accepted) Tj T* ET
-Q
-Q
-q
-1 J
-1 j
-.854902 .827451 .772549 RG
-.35 w
-n 0 76.9 m 493.2283 76.9 l S
-n 0 0 m 493.2283 0 l S
-n 0 0 m 0 76.9 l S
-n 493.2283 0 m 493.2283 76.9 l S
-n 0 57.9 m 493.2283 57.9 l S
-n 0 38.6 m 493.2283 38.6 l S
-n 0 19.3 m 493.2283 19.3 l S
-n 62.3622 0 m 62.3622 76.9 l S
-n 133.2283 0 m 133.2283 76.9 l S
-n 218.2677 0 m 218.2677 76.9 l S
-n 306.1417 0 m 306.1417 76.9 l S
-n 413.8583 0 m 413.8583 76.9 l S
-Q
-Q
-Q
-q
-1 0 0 1 57.02362 261.5008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (5. Example process limits) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 219.0008 cm
-q
-.890196 .784314 .368627 RG
-.5 w
-1 .968627 .839216 rg
-n -7 -7 495.2283 48.5 re B*
-Q
-q
-BT 1 0 0 1 0 26.3 Tm 11.5 TL /F2 8.2 Tf .435294 .321569 0 rg (For demonstration only, this sample uses an operating differential-pressure limit of <) Tj (= 1.8 bar, a filtration temperature) Tj T* (range of 18-25 \260C and a defined maximum filter-contact time. These values are not recommendations and must be derived) Tj T* (from the actual product, filter, process and validation evidence.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 190.0008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (6. Validation conclusion) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 146.0008 cm
-q
-.658824 .517647 .258824 RG
-.6 w
-.933333 .905882 .843137 rg
-n -7 -7 495.2283 50 re B*
-Q
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 27.6 Tm /F2 8.4 Tf 12 TL -0.068347 Tw (The fictional evidence supports the defined sterile-filtration process within its approved operating envelope. Routine use) Tj T* 0 Tw (remains dependent on approved filter configuration, integrity testing, batch-specific process records, hold-time) Tj T* (controls, deviation management and continued supplier/change assessment.) Tj T* ET
-Q
-Q
- 
-
-endstream
+<< /Title (Sterile Filtration Validation Report) /Author (ProcessQuill) /Subject (Illustrative technical portfolio sample - Revision 02) /CreationDate (D:20261205) /ModDate (D:20261205) >>
 endobj
 xref
-0 12
+0 11
 0000000000 65535 f 
-0000000061 00000 n 
-0000000112 00000 n 
-0000000219 00000 n 
-0000000331 00000 n 
-0000000535 00000 n 
-0000000612 00000 n 
-0000000816 00000 n 
-0000000884 00000 n 
-0000001186 00000 n 
-0000001251 00000 n 
-0000004510 00000 n 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000419 00000 n 
+0000000565 00000 n 
+0000006285 00000 n 
+0000006431 00000 n 
+0000012366 00000 n 
 trailer
-<<
-/ID 
-[<e5f5e64237c8f0a356d9795c9ee0aa52><e5f5e64237c8f0a356d9795c9ee0aa52>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 8 0 R
-/Root 7 0 R
-/Size 12
->>
+<< /Size 11 /Root 1 0 R /Info 10 0 R >>
 startxref
-14730
+12571
 %%EOF
