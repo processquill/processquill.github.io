@@ -47,6 +47,10 @@ try{
   assert.equal(localImages.length,12);
   assert(localImages.every(x=>x.ok),'Not all twelve local document previews decoded');
   await page.goto(base+'index.html');
+  assert.match(await page.locator('h1').innerText(),/European GMP expertise/);
+  assert.equal(await page.locator('.home-expertise article').count(),4);
+  assert.equal(await page.locator('#experience .sample-card').count(),3);
+  assert.equal(await page.locator('.hero-actions a').count(),2);
   if(viewport.width<1021){
    await page.locator('#menuBtn').click();
    assert.equal(await page.locator('#menuBtn').getAttribute('aria-expanded'),'true');
@@ -59,6 +63,7 @@ try{
   await page.locator('textarea[name=message]').fill('Non-confidential test.');
   assert(await page.locator('#contactForm').evaluate(form=>form.checkValidity()));
   await page.goto(base+'certificates.html');
+  assert.match(await page.locator('#iso9001').innerText(),/ISO 9001/);
   const certImages=await page.locator('.cert-card img').evaluateAll(async imgs=>{await Promise.all(imgs.map(img=>{img.loading='eager';return img.decode().catch(()=>null)}));return imgs.map(img=>({src:img.getAttribute('src'),ok:img.naturalWidth>0}))});
   assert.equal(certImages.length,9);
   assert(certImages.every(x=>x.ok&&x.src.startsWith('assets/media/thumbs/')),'Gallery thumbnails failed to decode');
