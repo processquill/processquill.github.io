@@ -1,0 +1,159 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4558 >>
+stream
+0.980 0.976 0.965 rg 0 0 595 842 re f
+0.141 0.153 0.137 rg 0 715 595 127 re f
+0.659 0.518 0.259 rg 0 713 595 3 re f
+BT /F2 10 Tf 0.843 0.733 0.514 rg 1 0 0 1 54 810 Tm (PROCESSQUILL  /  PHARMACEUTICAL CONSULTING) Tj ET
+BT /F1 9 Tf 1 1 1 rg 1 0 0 1 54 787 Tm (PQ-DEMO-VMP-007  |  REV 01  |  DEMONSTRATION) Tj ET
+BT /F3 28 Tf 1 1 1 rg 1 0 0 1 54 755 Tm (Validation Master Plan) Tj ET
+BT /F1 10 Tf 0.843 0.733 0.514 rg 1 0 0 1 54 725 Tm (Illustrative site-level lifecycle strategy) Tj ET
+BT /F2 9 Tf 0.345 0.337 0.298 rg 1 0 0 1 54 691 Tm (FICTIONAL SAMPLE - NOT FOR GMP EXECUTION OR APPROVAL) Tj ET
+BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 669 Tm (01  Purpose and scope) Tj ET
+0.659 0.518 0.259 RG 0.6 w 54 661 m 539 661 l S
+BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 645 Tm (Example facility: a fictional sterile liquid manufacturing site. This plan defines qualification and) Tj ET
+BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 631 Tm (validation governance for manufacturing equipment, cleanrooms, utilities and supporting) Tj ET
+BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 617 Tm (systems. Product-specific studies, cleaning and computerised systems are included where) Tj ET
+BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 603 Tm (applicable; detailed protocols are controlled separately.) Tj ET
+BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 574 Tm (02  Roles and approval gates) Tj ET
+0.659 0.518 0.259 RG 0.6 w 54 566 m 539 566 l S
+1 1 1 rg 54 535 485 25 re f
+BT /F2 10 Tf 0.141 0.153 0.137 rg 1 0 0 1 62 547 Tm (Engineering / system owner) Tj ET
+BT /F1 10 Tf 0.141 0.153 0.137 rg 1 0 0 1 205 547 Tm (URS, design evidence, installation and maintenance records.) Tj ET
+1 1 1 rg 54 494 485 38 re f
+BT /F2 10 Tf 0.141 0.153 0.137 rg 1 0 0 1 62 519 Tm (Validation lead) Tj ET
+BT /F1 10 Tf 0.141 0.153 0.137 rg 1 0 0 1 205 519 Tm (Risk assessment, study strategy, traceability, protocol and) Tj ET
+BT /F1 10 Tf 0.141 0.153 0.137 rg 1 0 0 1 205 506 Tm (report coordination.) Tj ET
+1 1 1 rg 54 453 485 38 re f
+BT /F2 10 Tf 0.141 0.153 0.137 rg 1 0 0 1 62 478 Tm (Production / QC) Tj ET
+BT /F1 10 Tf 0.141 0.153 0.137 rg 1 0 0 1 205 478 Tm (Execute approved tests and sampling; provide verified source) Tj ET
+BT /F1 10 Tf 0.141 0.153 0.137 rg 1 0 0 1 205 465 Tm (results.) Tj ET
+1 1 1 rg 54 412 485 38 re f
+BT /F2 10 Tf 0.141 0.153 0.137 rg 1 0 0 1 62 437 Tm (Quality assurance) Tj ET
+BT /F1 10 Tf 0.141 0.153 0.137 rg 1 0 0 1 205 437 Tm (Approve applicable documents, deviations, change controls and) Tj ET
+BT /F1 10 Tf 0.141 0.153 0.137 rg 1 0 0 1 205 424 Tm (release decisions.) Tj ET
+BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 389 Tm (03  Example asset and study register) Tj ET
+0.659 0.518 0.259 RG 0.6 w 54 381 m 539 381 l S
+0.141 0.153 0.137 rg 54 352 485 22 re f
+BT /F2 9 Tf 1 1 1 rg 1 0 0 1 61 360 Tm (Asset / process) Tj ET
+BT /F2 9 Tf 1 1 1 rg 1 0 0 1 186 360 Tm (Planned evidence) Tj ET
+BT /F2 9 Tf 1 1 1 rg 1 0 0 1 376 360 Tm (Priority / dependency) Tj ET
+1 1 1 rg 54 328 485 24 re f
+BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 339 Tm (ST-01 steam steriliser) Tj ET
+BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 186 339 Tm (DQ/IQ/OQ/PQ; load studies) Tj ET
+BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 376 339 Tm (High / utilities released) Tj ET
+0.933 0.906 0.843 rg 54 292 485 36 re f
+BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 315 Tm (AHU-02 cleanroom) Tj ET
+BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 303 Tm (HVAC) Tj ET
+BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 186 315 Tm (IQ/OQ/PQ; classification, recovery) Tj ET
+BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 376 315 Tm (High / room readiness) Tj ET
+1 1 1 rg 54 256 485 36 re f
+BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 279 Tm (FL-03 filling line) Tj ET
+BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 186 279 Tm (Qualification; process validation; APS) Tj ET
+BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 186 267 Tm (interface) Tj ET
+BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 376 279 Tm (High / equipment and utilities) Tj ET
+0.933 0.906 0.843 rg 54 232 485 24 re f
+BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 243 Tm (WFI loop W-01) Tj ET
+BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 186 243 Tm (Qualification; monitoring and trends) Tj ET
+BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 376 243 Tm (High / commissioned loop) Tj ET
+0.659 0.518 0.259 RG 0.6 w 54 46 m 539 46 l S
+BT /F1 8 Tf 0.345 0.337 0.298 rg 1 0 0 1 54 30 Tm (ProcessQuill | Original fictional portfolio example | processquill.github.io) Tj ET
+BT /F2 9 Tf 0.345 0.337 0.298 rg 1 0 0 1 502 30 Tm (1 / 2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 4532 >>
+stream
+0.980 0.976 0.965 rg 0 0 595 842 re f
+0.141 0.153 0.137 rg 0 715 595 127 re f
+0.659 0.518 0.259 rg 0 713 595 3 re f
+BT /F2 10 Tf 0.843 0.733 0.514 rg 1 0 0 1 54 810 Tm (PROCESSQUILL  /  PHARMACEUTICAL CONSULTING) Tj ET
+BT /F1 9 Tf 1 1 1 rg 1 0 0 1 54 787 Tm (PQ-DEMO-VMP-007  |  REV 01  |  DEMONSTRATION) Tj ET
+BT /F3 28 Tf 1 1 1 rg 1 0 0 1 54 755 Tm (Validation Master Plan) Tj ET
+BT /F1 10 Tf 0.843 0.733 0.514 rg 1 0 0 1 54 725 Tm (Illustrative site-level lifecycle strategy) Tj ET
+BT /F2 9 Tf 0.345 0.337 0.298 rg 1 0 0 1 54 691 Tm (FICTIONAL SAMPLE - NOT FOR GMP EXECUTION OR APPROVAL) Tj ET
+BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 669 Tm (04  Lifecycle and acceptance strategy) Tj ET
+0.659 0.518 0.259 RG 0.6 w 54 661 m 539 661 l S
+BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 645 Tm (Define intended use and critical requirements through URS and risk review. Use DQ, IQ, OQ and) Tj ET
+BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 631 Tm (PQ as appropriate; justify any combined stages. Map each critical requirement to a test or) Tj ET
+BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 617 Tm (documented evidence. Approve protocols and acceptance criteria before execution; retain raw) Tj ET
+BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 603 Tm (data and resolve deviations before final QA disposition.) Tj ET
+BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 574 Tm (05  Requalification and change control) Tj ET
+0.659 0.518 0.259 RG 0.6 w 54 566 m 539 566 l S
+BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 550 Tm (Review validated status periodically using maintenance, calibration, monitoring, deviations and) Tj ET
+BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 536 Tm (change records. Set review intervals using risk and applicable requirements. Changes affecting) Tj ET
+BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 522 Tm (critical parameters, intended use or controls trigger documented impact assessment and, where) Tj ET
+BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 508 Tm (required, targeted requalification or revalidation.) Tj ET
+BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 479 Tm (06  Stage-gate register) Tj ET
+0.659 0.518 0.259 RG 0.6 w 54 471 m 539 471 l S
+0.141 0.153 0.137 rg 54 442 485 22 re f
+BT /F2 9 Tf 1 1 1 rg 1 0 0 1 61 450 Tm (Gate) Tj ET
+BT /F2 9 Tf 1 1 1 rg 1 0 0 1 171 450 Tm (Required evidence) Tj ET
+BT /F2 9 Tf 1 1 1 rg 1 0 0 1 416 450 Tm (Illustrative status) Tj ET
+1 1 1 rg 54 418 485 24 re f
+BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 429 Tm (G1 Design) Tj ET
+BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 171 429 Tm (Approved URS, risk assessment, design review) Tj ET
+BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 416 429 Tm (Not executed) Tj ET
+0.933 0.906 0.843 rg 54 382 485 36 re f
+BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 405 Tm (G2 Testing) Tj ET
+BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 171 405 Tm (Approved protocol, calibrated instruments,) Tj ET
+BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 171 393 Tm (prerequisites) Tj ET
+BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 416 405 Tm (Not executed) Tj ET
+1 1 1 rg 54 346 485 36 re f
+BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 369 Tm (G3 Release) Tj ET
+BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 171 369 Tm (Verified results, deviation disposition, approved) Tj ET
+BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 171 357 Tm (report) Tj ET
+BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 416 369 Tm (Not executed) Tj ET
+0.933 0.906 0.843 rg 54 322 485 24 re f
+BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 333 Tm (G4 Lifecycle) Tj ET
+BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 171 333 Tm (Periodic review, change history, trend evaluation) Tj ET
+BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 416 333 Tm (Not executed) Tj ET
+BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 298 Tm (07  Decision and references) Tj ET
+0.659 0.518 0.259 RG 0.6 w 54 290 m 539 290 l S
+BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 274 Tm (This sample defines planning logic only. It does not release an asset or establish a validated) Tj ET
+BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 260 Tm (state. Reference framework: EU GMP Annex 15, Annex 1 where applicable, ICH Q9\(R1\), and the) Tj ET
+BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 246 Tm (site's approved pharmaceutical quality system.) Tj ET
+0.659 0.518 0.259 RG 0.6 w 54 46 m 539 46 l S
+BT /F1 8 Tf 0.345 0.337 0.298 rg 1 0 0 1 54 30 Tm (ProcessQuill | Original fictional portfolio example | processquill.github.io) Tj ET
+BT /F2 9 Tf 0.345 0.337 0.298 rg 1 0 0 1 502 30 Tm (2 / 2) Tj ET
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000338 00000 n 
+0000000484 00000 n 
+0000005093 00000 n 
+0000005239 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+9822
+%%EOF

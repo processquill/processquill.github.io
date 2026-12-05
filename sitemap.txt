@@ -24,3 +24,14 @@ https://processquill.github.io/sample-risk-assessment-fmea.html
 https://processquill.github.io/sample-sterile-filtration.html
 https://processquill.github.io/sample-equipment-cleaning-sop.html
 https://processquill.github.io/pricing.html
+https://processquill.github.io/portfolio.html
+https://processquill.github.io/sample-validation-master-plan.html
+https://processquill.github.io/sample-equipment-pfmea.html
+https://processquill.github.io/sample-annex-1-gap-assessment.html
+https://processquill.github.io/sample-technology-transfer-plan.html
+https://processquill.github.io/sample-capa-deviation-assessment.html
+https://processquill.github.io/sample-hold-time-validation.html
+https://processquill.github.io/insight-annex-1-evidence.html
+https://processquill.github.io/insight-transfer-readiness.html
+https://processquill.github.io/insight-hold-time-study.html
+https://processquill.github.io/checklists.html
