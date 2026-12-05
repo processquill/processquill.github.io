@@ -1,0 +1,9 @@
+'use strict';
+const modal=document.getElementById('modal'),img=document.getElementById('modalImage'),title=document.getElementById('modalTitle'),full=document.getElementById('fullLink'),error=document.getElementById('modalError');
+if(modal&&img&&title&&full){let previous=null;const close=modal.querySelector('button[data-close]');
+function closeModal(){if(!modal.classList.contains('open'))return;modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.style.overflow='';img.removeAttribute('src');if(previous)previous.focus();previous=null;}
+document.querySelectorAll('.cert-card').forEach(card=>card.addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();previous=card;const src=card.getAttribute('href');title.textContent=card.dataset.title||'Certificate';img.alt=title.textContent;img.hidden=false;if(error)error.hidden=true;full.href=src;modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';img.src=src;close?.focus()}));
+img.addEventListener('error',()=>{if(!modal.classList.contains('open'))return;img.hidden=true;if(error)error.hidden=false});
+modal.querySelectorAll('[data-close]').forEach(x=>x.addEventListener('click',closeModal));
+document.addEventListener('keydown',e=>{if(!modal.classList.contains('open'))return;if(e.key==='Escape'){e.preventDefault();closeModal()}if(e.key==='Tab'){const elements=[...modal.querySelectorAll('a[href],button:not([disabled])')];if(!elements.length)return;const first=elements[0],last=elements[elements.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}});
+}
