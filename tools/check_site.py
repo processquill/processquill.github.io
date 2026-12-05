@@ -81,8 +81,19 @@ for name in ("sitemap.xml", "assets/favicon.svg"):
 portfolio = (ROOT / "portfolio.html").read_text(encoding="utf-8")
 if portfolio.count('data-category="') != 12:
     errors.append("Portfolio category count differs from 12")
-if "€60" in (ROOT / "pricing.html").read_text(encoding="utf-8"):
-    errors.append("Public rate unexpectedly present")
+for path in pages:
+    content=path.read_text(encoding="utf-8")
+    if "€60" in content:
+        errors.append(f"{path.name}: public rate unexpectedly present")
+    if "gcdn.picsart.com" in content:
+        errors.append(f"{path.name}: obsolete external image host")
+originals = list((ROOT / "assets" / "media").glob("*.png"))
+thumbs = list((ROOT / "assets" / "media" / "thumbs").glob("*.webp"))
+if len(originals) != 9 or len(thumbs) != 9:
+    errors.append("Expected nine original certificates and nine local thumbnails")
+if not (ROOT / "assets" / "media" / "portrait.jpg").is_file():
+    errors.append("Local portrait missing")
+print(f"Gallery image payload: {sum(p.stat().st_size for p in thumbs):,} bytes; full-size original images retained.")
 print(f"Checked {len(pages)} HTML pages, {refs} local references and {len(pdfs)} PDF/preview pairs.")
 print(f"{len(external)} external URLs identified (availability not tested).")
 for error in errors:

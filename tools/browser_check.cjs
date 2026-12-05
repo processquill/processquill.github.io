@@ -37,6 +37,8 @@ try{
   await page.locator('[data-filter=sterile]').click();
   assert.equal(await page.locator('#sampleGrid .sample-card:visible').count(),4);
   await page.locator('#sampleSearch').fill('PUPSIT');
+  assert.equal(await page.locator('#sampleGrid .sample-card:visible').count(),1);
+  await page.locator('#sampleSearch').fill('not-a-document-title');
   assert.equal(await page.locator('#sampleGrid .sample-card:visible').count(),0);
   await page.locator('#sampleSearch').fill('');
   await page.locator('[data-filter=all]').click();
@@ -56,9 +58,23 @@ try{
   await page.locator('input[name=email]').fill('visitor@example.com');
   await page.locator('textarea[name=message]').fill('Non-confidential test.');
   assert(await page.locator('#contactForm').evaluate(form=>form.checkValidity()));
+  await page.goto(base+'certificates.html');
+  const certImages=await page.locator('.cert-card img').evaluateAll(async imgs=>{await Promise.all(imgs.map(img=>{img.loading='eager';return img.decode().catch(()=>null)}));return imgs.map(img=>({src:img.getAttribute('src'),ok:img.naturalWidth>0}))});
+  assert.equal(certImages.length,9);
+  assert(certImages.every(x=>x.ok&&x.src.startsWith('assets/media/thumbs/')),'Gallery thumbnails failed to decode');
+  const card=page.locator('.cert-card').first();
+  await card.click();
+  await page.locator('#modal').waitFor({state:'visible'});
+  assert.equal(await page.locator('#modal').getAttribute('aria-hidden'),'false');
+  await page.locator('#modalImage').evaluate(img=>img.decode());
+  assert((await page.locator('#fullLink').getAttribute('href')).startsWith('assets/media/'));
+  await page.keyboard.press('Escape');
+  assert.equal(await page.locator('#modal').getAttribute('aria-hidden'),'true');
+  await page.goto(base+'index.html');
+  assert(await page.locator('.portrait-frame img').evaluate(async img=>{await img.decode();return img.naturalWidth>0&&img.getAttribute('src').startsWith('assets/media/')}));
   await ctx.close();
  }
- console.log('Browser checked '+tested+' page/viewport combinations and portfolio, menu, form and preview functionality.');
+ console.log('Browser checked '+tested+' page/viewport combinations and portfolio, menu, form, local portrait, nine certificate thumbnails, certificate viewer and preview functionality.');
  if(failures.length)throw Error(failures.join('\n'));
  console.log('Browser checks passed. External network requests were intentionally blocked.');
 }finally{await browser?.close();server.kill();}
