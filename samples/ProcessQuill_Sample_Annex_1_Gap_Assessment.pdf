@@ -6,157 +6,189 @@ endobj
 << /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
 endobj
 3 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
 endobj
 4 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>
 endobj
 6 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
 endobj
 7 0 obj
-<< /Length 4936 >>
+<< /Length 6871 >>
 stream
-0.980 0.976 0.965 rg 0 0 595 842 re f
-0.141 0.153 0.137 rg 0 715 595 127 re f
-0.659 0.518 0.259 rg 0 713 595 3 re f
-BT /F2 10 Tf 0.843 0.733 0.514 rg 1 0 0 1 54 810 Tm (PROCESSQUILL  /  PHARMACEUTICAL CONSULTING) Tj ET
-BT /F1 9 Tf 1 1 1 rg 1 0 0 1 54 787 Tm (PQ-DEMO-CCS-009  |  REV 01  |  DEMONSTRATION) Tj ET
-BT /F3 28 Tf 1 1 1 rg 1 0 0 1 54 755 Tm (EU GMP Annex 1 Gap Assessment) Tj ET
-BT /F1 10 Tf 0.843 0.733 0.514 rg 1 0 0 1 54 725 Tm (Illustrative sterile manufacturing evidence review) Tj ET
-BT /F2 9 Tf 0.345 0.337 0.298 rg 1 0 0 1 54 691 Tm (FICTIONAL SAMPLE - NOT FOR GMP EXECUTION OR APPROVAL) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 669 Tm (01  Assessment objective and boundary) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 661 m 539 661 l S
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 645 Tm (Fictional sterile liquid filling operation. Review selected contamination control, sterilisation,) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 631 Tm (filtration and aseptic process evidence against applicable EU GMP Annex 1 expectations. This) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 617 Tm (is a limited-scope demonstration, not an inspection, compliance certificate or complete Annex 1) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 603 Tm (audit.) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 574 Tm (02  Evidence and priority method) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 566 m 539 566 l S
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 550 Tm (Assess approved procedures, protocols, reports, monitoring records, risk assessments and) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 536 Tm (deviation history. Example statuses: evidenced, partial, missing or not assessed. Priorities) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 522 Tm (reflect potential quality impact and evidence uncertainty; final decisions require site QA review.) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 493 Tm (03  Example gap register) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 485 m 539 485 l S
-0.141 0.153 0.137 rg 54 456 485 22 re f
-BT /F2 9 Tf 1 1 1 rg 1 0 0 1 61 464 Tm (Topic / assumed evidence) Tj ET
-BT /F2 9 Tf 1 1 1 rg 1 0 0 1 231 464 Tm (Gap and potential impact) Tj ET
-BT /F2 9 Tf 1 1 1 rg 1 0 0 1 466 464 Tm (Priority) Tj ET
-1 1 1 rg 54 420 485 36 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 443 Tm (CCS: draft only) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 231 443 Tm (Control interactions and lifecycle review not) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 231 431 Tm (demonstrated) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 466 443 Tm (High) Tj ET
-0.933 0.906 0.843 rg 54 384 485 36 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 407 Tm (Sterile filtration: procedure only) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 231 407 Tm (Product-specific validation evidence and) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 231 395 Tm (integrity-test strategy incomplete) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 466 407 Tm (High) Tj ET
-1 1 1 rg 54 348 485 36 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 371 Tm (Aseptic processing: APS report) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 231 371 Tm (Worst-case interventions and hold-time) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 231 359 Tm (coverage need review) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 466 371 Tm (High) Tj ET
-0.933 0.906 0.843 rg 54 312 485 36 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 335 Tm (Sterilisation: cycle report) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 231 335 Tm (Load rationale and requalification scope) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 231 323 Tm (require reconciliation) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 466 335 Tm (Medium) Tj ET
-1 1 1 rg 54 276 485 36 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 299 Tm (Monitoring: trend summaries) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 231 299 Tm (Link to excursions and CCS review not) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 231 287 Tm (demonstrated) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 466 299 Tm (Medium) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 252 Tm (04  Immediate escalation) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 244 m 539 244 l S
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 228 Tm (Where a potential sterility assurance gap exists, site QA evaluates product impact, ongoing) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 214 Tm (operations and interim controls promptly. No batch release or continued operation is authorised) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 200 Tm (by this sample.) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 46 m 539 46 l S
-BT /F1 8 Tf 0.345 0.337 0.298 rg 1 0 0 1 54 30 Tm (ProcessQuill | Original fictional portfolio example | processquill.github.io) Tj ET
-BT /F2 9 Tf 0.345 0.337 0.298 rg 1 0 0 1 502 30 Tm (1 / 2) Tj ET
+0.14 0.15 0.14 rg 0 727 595 115 re f
+0.69 0.53 0.30 rg 0 724 595 3 re f
+BT /F2 10 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 814.00 Tm (PROCESSQUILL  /  GMP - VALIDATION - QUALITY) Tj ET
+BT /F1 9 Tf 1 1 1 rg 1 0 0 1 48.00 793.00 Tm (PQ-DEMO-CCS-009  |  REV 02  |  05 DEC 2026) Tj ET
+BT /F3 23 Tf 1 1 1 rg 1 0 0 1 48.00 768.00 Tm (EU GMP Annex 1 Gap Assessment) Tj ET
+BT /F1 9.5 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 735.00 Tm (Limited-scope sterile manufacturing review) Tj ET
+BT /F2 8.6 Tf 0.60 0.43 0.20 rg 1 0 0 1 48.00 705.00 Tm (FICTIONAL PORTFOLIO SAMPLE  |  NO GMP APPROVAL) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 682.00 Tm (1. Purpose and boundary) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 671 m 547 671 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 654.00 Tm (Assess selected contamination control, sterile filtration, aseptic processing, sterilisation and monitoring) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 640.00 Tm (requirements for a fictional sterile liquid filling operation. The evidence descriptions below are) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 626.00 Tm (assumed; the assessment is limited to the specified topics and is not a full compliance audit.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 600.00 Tm (2. Assessment method) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 589 m 547 589 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 572.00 Tm (Compare available procedures, reports, monitoring records and risk assessments with the applicable) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 558.00 Tm (requirements. Classify gaps by potential quality impact and evidence uncertainty. High priority:) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 544.00 Tm (potential sterility assurance impact or critical evidence missing. Medium: incomplete supporting or) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 530.00 Tm (lifecycle evidence requiring review. Site QA determines interim controls and disposition.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 504.00 Tm (3. Gap register) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 493 m 547 493 l S
+0.14 0.15 0.14 rg 48 457 499 24 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 468.00 Tm (ID / Annex 1 basis) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 199.71 468.00 Tm (Assumed evidence and finding) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 424.26 468.00 Tm (Priority) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 457 m 547 457 l S
+0.96 0.94 0.90 rg 48 421 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 444.00 Tm (G01 / 2.3-2.6 CCS) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 444.00 Tm (Draft CCS only; interactions of controls and) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 432.00 Tm (periodic review not established.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 444.00 Tm (High) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 421 m 547 421 l S
+0.99 0.99 0.98 rg 48 385 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 408.00 Tm (G02 / 8.84-8.87 filtration) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 408.00 Tm (Procedure only; retention, compatibility and) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 396.00 Tm (PUPSIT strategy not evidenced.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 408.00 Tm (High) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 385 m 547 385 l S
+0.96 0.94 0.90 rg 48 349 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 372.00 Tm (G03 / 8.18; 9.32-9.49 APS) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 372.00 Tm (APS report assumed; worst-case interventions,) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 360.00 Tm (duration and shift coverage not verified.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 372.00 Tm (High) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 349 m 547 349 l S
+0.99 0.99 0.98 rg 48 313 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 336.00 Tm (G04 / section 8 sterilisation) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 336.00 Tm (Cycle report assumed; load rationale and) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 324.00 Tm (requalification scope incomplete.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 336.00 Tm (Medium) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 313 m 547 313 l S
+0.96 0.94 0.90 rg 48 277 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 300.00 Tm (G05 / section 9 monitoring) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 300.00 Tm (Trend summaries assumed; excursions and CCS) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 288.00 Tm (review linkage not established.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 300.00 Tm (Medium) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 277 m 547 277 l S
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 255.00 Tm (4. Remediation and closure) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 244 m 547 244 l S
+0.14 0.15 0.14 rg 48 208 499 24 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 219.00 Tm (ID / owner) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 199.71 219.00 Tm (Required closure evidence) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 424.26 219.00 Tm (Status) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 208 m 547 208 l S
+0.96 0.94 0.90 rg 48 172 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 195.00 Tm (G01 / QA) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 195.00 Tm (Approved CCS including control interactions,) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 183.00 Tm (review schedule and open risks.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 195.00 Tm (Open) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 172 m 547 172 l S
+0.99 0.99 0.98 rg 48 124 499 48 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 159.00 Tm (G02 / validation) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 159.00 Tm (Approved product-specific filter validation,) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 147.00 Tm (integrity correlation and PUPSIT evidence or) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 135.00 Tm (justified alternative.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 159.00 Tm (Open) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 124 m 547 124 l S
+0.96 0.94 0.90 rg 48 76 499 48 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 111.00 Tm (G03 / production + QA) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 111.00 Tm (Approved coverage review; qualified) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 99.00 Tm (interventions, validated time boundaries and) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 87.00 Tm (additional APS if needed.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 111.00 Tm (Open) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 76 m 547 76 l S
+0.82 0.79 0.73 RG 0.55 w 48 51 m 547 51 l S
+BT /F1 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 48.00 40.00 Tm (ProcessQuill | Illustrative technical sample. Not approved for operational use.) Tj ET
+BT /F2 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 503 40 Tm (1 / 2) Tj ET
 endstream
 endobj
 8 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
 endobj
 9 0 obj
-<< /Length 4672 >>
+<< /Length 4566 >>
 stream
-0.980 0.976 0.965 rg 0 0 595 842 re f
-0.141 0.153 0.137 rg 0 715 595 127 re f
-0.659 0.518 0.259 rg 0 713 595 3 re f
-BT /F2 10 Tf 0.843 0.733 0.514 rg 1 0 0 1 54 810 Tm (PROCESSQUILL  /  PHARMACEUTICAL CONSULTING) Tj ET
-BT /F1 9 Tf 1 1 1 rg 1 0 0 1 54 787 Tm (PQ-DEMO-CCS-009  |  REV 01  |  DEMONSTRATION) Tj ET
-BT /F3 28 Tf 1 1 1 rg 1 0 0 1 54 755 Tm (EU GMP Annex 1 Gap Assessment) Tj ET
-BT /F1 10 Tf 0.843 0.733 0.514 rg 1 0 0 1 54 725 Tm (Illustrative sterile manufacturing evidence review) Tj ET
-BT /F2 9 Tf 0.345 0.337 0.298 rg 1 0 0 1 54 691 Tm (FICTIONAL SAMPLE - NOT FOR GMP EXECUTION OR APPROVAL) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 669 Tm (05  Prioritised remediation tracker) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 661 m 539 661 l S
-0.141 0.153 0.137 rg 54 632 485 22 re f
-BT /F2 9 Tf 1 1 1 rg 1 0 0 1 61 640 Tm (Action / owner \(example\)) Tj ET
-BT /F2 9 Tf 1 1 1 rg 1 0 0 1 246 640 Tm (Required closure evidence) Tj ET
-BT /F2 9 Tf 1 1 1 rg 1 0 0 1 471 640 Tm (Status) Tj ET
-1 1 1 rg 54 608 485 24 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 619 Tm (CCS integration / QA) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 246 619 Tm (Approved CCS, gap rationale, review schedule) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 471 619 Tm (Open) Tj ET
-0.933 0.906 0.843 rg 54 572 485 36 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 595 Tm (Filter evidence / validation) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 246 595 Tm (Approved strategy, supplier evidence review,) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 246 583 Tm (required study results) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 471 595 Tm (Open) Tj ET
-1 1 1 rg 54 536 485 36 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 559 Tm (APS / production + QA) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 246 559 Tm (Risk-based coverage assessment; approved) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 246 547 Tm (execution where needed) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 471 559 Tm (Open) Tj ET
-0.933 0.906 0.843 rg 54 500 485 36 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 523 Tm (Sterilisation / engineering) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 246 523 Tm (Approved load justification and verified) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 246 511 Tm (requalification evidence) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 471 523 Tm (Open) Tj ET
-1 1 1 rg 54 464 485 36 re f
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 61 487 Tm (Monitoring / QC + QA) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 246 487 Tm (Trend review, excursion linkage, documented) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 246 475 Tm (effectiveness) Tj ET
-BT /F1 9.5 Tf 0.141 0.153 0.137 rg 1 0 0 1 471 487 Tm (Open) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 440 Tm (06  Verification of closure) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 432 m 539 432 l S
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 416 Tm (Close actions only after approved evidence is available and reviewed against defined) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 402 Tm (requirements. Verify implementation and effectiveness where applicable. A completed action list) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 388 Tm (alone does not demonstrate compliance. Record remaining gaps, risk decisions and accountability.) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 359 Tm (07  Scope limitations and references) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 351 m 539 351 l S
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 335 Tm (Example topics are deliberately selective; applicability depends on the actual product, process,) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 321 Tm (facility and control strategy. Reference: EU GMP Annex 1, Manufacture of Sterile Medicinal) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 307 Tm (Products \(EudraLex Volume 4\), with Annex 15 and ICH Q9\(R1\) as applicable.) Tj ET
-BT /F2 12.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 278 Tm (08  Example conclusion) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 270 m 539 270 l S
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 254 Tm (No compliance conclusion can be drawn from assumed evidence. The proposed output is a) Tj ET
-BT /F1 10.4 Tf 0.141 0.153 0.137 rg 1 0 0 1 54 240 Tm (prioritised remediation plan for client verification, not an assertion of regulatory compliance.) Tj ET
-0.659 0.518 0.259 RG 0.6 w 54 46 m 539 46 l S
-BT /F1 8 Tf 0.345 0.337 0.298 rg 1 0 0 1 54 30 Tm (ProcessQuill | Original fictional portfolio example | processquill.github.io) Tj ET
-BT /F2 9 Tf 0.345 0.337 0.298 rg 1 0 0 1 502 30 Tm (2 / 2) Tj ET
+0.14 0.15 0.14 rg 0 727 595 115 re f
+0.69 0.53 0.30 rg 0 724 595 3 re f
+BT /F2 10 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 814.00 Tm (PROCESSQUILL  /  GMP - VALIDATION - QUALITY) Tj ET
+BT /F1 9 Tf 1 1 1 rg 1 0 0 1 48.00 793.00 Tm (PQ-DEMO-CCS-009  |  REV 02  |  05 DEC 2026) Tj ET
+BT /F3 23 Tf 1 1 1 rg 1 0 0 1 48.00 768.00 Tm (EU GMP Annex 1 Gap Assessment) Tj ET
+BT /F1 9.5 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 735.00 Tm (Limited-scope sterile manufacturing review) Tj ET
+BT /F2 8.6 Tf 0.60 0.43 0.20 rg 1 0 0 1 48.00 705.00 Tm (FICTIONAL PORTFOLIO SAMPLE  |  NO GMP APPROVAL) Tj ET
+0.14 0.15 0.14 rg 48 663 499 24 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 674.00 Tm (ID / owner) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 199.71 674.00 Tm (Required closure evidence) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 424.26 674.00 Tm (Status) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 663 m 547 663 l S
+0.99 0.99 0.98 rg 48 627 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 650.00 Tm (G04 / engineering) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 650.00 Tm (Approved load justification, qualification evidence) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 638.00 Tm (and risk-based requalification plan.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 650.00 Tm (Open) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 627 m 547 627 l S
+0.96 0.94 0.90 rg 48 591 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 614.00 Tm (G05 / QC + QA) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 614.00 Tm (Trend and excursion assessment; linkage to CCS) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 602.00 Tm (review and effectiveness checks.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 614.00 Tm (Open) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 591 m 547 591 l S
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 569.00 Tm (5. Escalation and verification) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 558 m 547 558 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 541.00 Tm (QA assesses potential impact on ongoing operations and affected batches, establishes interim controls) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 527.00 Tm (and records decisions in the quality system. Close a gap only after the required evidence is approved) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 513.00 Tm (and implementation/effectiveness verified where relevant. Assign named owners and target dates in) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 499.00 Tm (the controlled action register.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 473.00 Tm (6. Conclusion) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 462 m 547 462 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 445.00 Tm (Three high-priority and two medium-priority findings remain open in this example. No compliance) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 431.00 Tm (determination or batch disposition is made. Expand the review to the remaining applicable Annex 1) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 417.00 Tm (requirements before drawing a site-level conclusion.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 391.00 Tm (7. References) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 380 m 547 380 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 363.00 Tm (EU GMP Annex 1, Manufacture of Sterile Medicinal Products \(2022\); Annex 15; ICH Q9\(R1\).) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 337.00 Tm (Revision history) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 326 m 547 326 l S
+0.14 0.15 0.14 rg 48 290 499 24 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 301.00 Tm (Revision) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 199.71 301.00 Tm (Date) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 424.26 301.00 Tm (Change) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 290 m 547 290 l S
+0.96 0.94 0.90 rg 48 230 499 60 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 277.00 Tm (02) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 277.00 Tm (05 Dec 2026) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 277.00 Tm (Technical and editorial) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 265.00 Tm (revision of the portfolio) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 253.00 Tm (sample; supersedes) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 241.00 Tm (revision 01.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 230 m 547 230 l S
+0.82 0.79 0.73 RG 0.55 w 48 51 m 547 51 l S
+BT /F1 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 48.00 40.00 Tm (ProcessQuill | Illustrative technical sample. Not approved for operational use.) Tj ET
+BT /F2 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 503 40 Tm (2 / 2) Tj ET
 endstream
 endobj
+10 0 obj
+<< /Title (EU GMP Annex 1 Gap Assessment) /Author (ProcessQuill) /Subject (Illustrative technical portfolio sample - Revision 02) /CreationDate (D:20261205) /ModDate (D:20261205) >>
+endobj
 xref
-0 10
+0 11
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
 0000000121 00000 n 
-0000000191 00000 n 
-0000000266 00000 n 
-0000000338 00000 n 
-0000000484 00000 n 
-0000005471 00000 n 
-0000005617 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000419 00000 n 
+0000000565 00000 n 
+0000007487 00000 n 
+0000007633 00000 n 
+0000012250 00000 n 
 trailer
-<< /Size 10 /Root 1 0 R >>
+<< /Size 11 /Root 1 0 R /Info 10 0 R >>
 startxref
-10340
+12448
 %%EOF

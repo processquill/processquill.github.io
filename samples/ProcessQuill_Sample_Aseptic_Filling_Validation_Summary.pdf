@@ -1,694 +1,178 @@
 %PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<<
-/F1 2 0 R /F2 3 0 R
->>
+<< /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
->>
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
 endobj
 3 0 obj
-<<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
 endobj
 4 0 obj
-<<
-/Contents 9 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 8 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<<
-/Contents 10 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 8 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>
 endobj
 6 0 obj
-<<
-/PageMode /UseNone /Pages 8 0 R /Type /Catalog
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
 endobj
 7 0 obj
-<<
-/Author (ProcessQuill) /CreationDate (D:20260915085516+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20260915085516+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Aseptic Filling Validation Summary) /Trapped /False
->>
+<< /Length 6595 >>
+stream
+0.14 0.15 0.14 rg 0 727 595 115 re f
+0.69 0.53 0.30 rg 0 724 595 3 re f
+BT /F2 10 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 814.00 Tm (PROCESSQUILL  /  GMP - VALIDATION - QUALITY) Tj ET
+BT /F1 9 Tf 1 1 1 rg 1 0 0 1 48.00 793.00 Tm (PQ-DEMO-ASEP-001  |  REV 02  |  05 DEC 2026) Tj ET
+BT /F3 23 Tf 1 1 1 rg 1 0 0 1 48.00 768.00 Tm (Aseptic Filling Validation Summary) Tj ET
+BT /F1 9.5 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 735.00 Tm (Aseptic process simulation | 10 mL vial) Tj ET
+BT /F2 8.6 Tf 0.60 0.43 0.20 rg 1 0 0 1 48.00 705.00 Tm (FICTIONAL PORTFOLIO SAMPLE  |  NO GMP APPROVAL) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 682.00 Tm (1. Purpose and scope) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 671 m 547 671 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 654.00 Tm (Evaluate illustrative initial aseptic process simulations \(APS\) for the 10 mL vial filling configuration.) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 640.00 Tm (Scope covers sterile bulk transfer, aseptic connection and setup, filling, interventions, closure,) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 626.00 Tm (reconciliation and incubation. APS evaluates aseptic practices and process controls; it does not) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 612.00 Tm (establish product-specific chemical stability or container closure integrity.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 586.00 Tm (2. Prerequisites and coverage) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 575 m 547 575 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 558.00 Tm (Confirm qualification of equipment, rooms and personnel; approved intervention list, environmental) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 544.00 Tm (monitoring programme and sterilisation records; qualified nutrient medium and validated) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 530.00 Tm (incubation/readout. Represent normal and worst-case operating durations, line speeds, interventions,) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 516.00 Tm (stoppages and shifts. Document operator participation and justification of the selected container size) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 502.00 Tm (and fill volume.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 476.00 Tm (3. Acceptance criteria) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 465 m 547 465 l S
+0.14 0.15 0.14 rg 48 429 499 24 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 440.00 Tm (Control) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 199.71 440.00 Tm (Acceptance requirement) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 429 m 547 429 l S
+0.96 0.94 0.90 rg 48 405 499 24 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 416.00 Tm (APS contamination) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 416.00 Tm (No contaminated units. Any contaminated unit constitutes a failed APS.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 405 m 547 405 l S
+0.99 0.99 0.98 rg 48 369 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 392.00 Tm (Unit reconciliation) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 392.00 Tm (All processed units accounted for; justified exclusions documented according to) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 380.00 Tm (routine procedures.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 369 m 547 369 l S
+0.96 0.94 0.90 rg 48 333 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 356.00 Tm (Incubation / growth promotion) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 356.00 Tm (Validated conditions and duration; positive controls with suitable organisms,) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 344.00 Tm (including representative local isolates.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 333 m 547 333 l S
+0.99 0.99 0.98 rg 48 297 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 320.00 Tm (Environmental and personnel) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 308.00 Tm (monitoring) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 320.00 Tm (Review against approved limits, trends and applicable excursion procedures.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 297 m 547 297 l S
+0.96 0.94 0.90 rg 48 261 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 284.00 Tm (Interventions and duration) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 284.00 Tm (Approved worst-case coverage; deviations assessed for impact on) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 272.00 Tm (representativeness.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 261 m 547 261 l S
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 239.00 Tm (4. Example execution summary) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 228 m 547 228 l S
+0.14 0.15 0.14 rg 48 192 499 24 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 203.00 Tm (Run) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 129.85 203.00 Tm (Filled units) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 279.55 203.00 Tm (Challenge represented) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 399.31 203.00 Tm (Contaminated) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 192 m 547 192 l S
+0.96 0.94 0.90 rg 48 156 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 179.00 Tm (APS-01) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 129.85 179.00 Tm (6,120) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 279.55 179.00 Tm (Routine interventions /) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 279.55 167.00 Tm (restart) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 399.31 179.00 Tm (0) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 156 m 547 156 l S
+0.99 0.99 0.98 rg 48 120 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 143.00 Tm (APS-02) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 129.85 143.00 Tm (6,085) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 279.55 143.00 Tm (Extended run /) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 279.55 131.00 Tm (replenishment) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 399.31 143.00 Tm (0) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 120 m 547 120 l S
+0.96 0.94 0.90 rg 48 84 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 107.00 Tm (APS-03) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 129.85 107.00 Tm (6,143) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 279.55 107.00 Tm (Worst-case operators /) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 279.55 95.00 Tm (interventions) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 399.31 107.00 Tm (0) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 84 m 547 84 l S
+0.82 0.79 0.73 RG 0.55 w 48 51 m 547 51 l S
+BT /F1 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 48.00 40.00 Tm (ProcessQuill | Illustrative technical sample. Not approved for operational use.) Tj ET
+BT /F2 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 503 40 Tm (1 / 2) Tj ET
+endstream
 endobj
 8 0 obj
-<<
-/Count 2 /Kids [ 4 0 R 5 0 R ] /Type /Pages
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
 endobj
 9 0 obj
-<< /Length 3242 >>
+<< /Length 4032 >>
 stream
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-.854902 .827451 .772549 RG
-.4 w
-n 51.02362 39.68504 m 544.252 39.68504 l S
-BT /F1 7.2 Tf 8.64 TL ET
-.384314 .372549 .333333 rg
-BT 1 0 0 1 51.02362 24.09449 Tm (ProcessQuill - Fictional demonstration sample - Not for operational use) Tj T* ET
-BT 1 0 0 1 521.4352 24.09449 Tm (Page 1) Tj T* ET
-Q
-q
-1 0 0 1 57.02362 759.3543 cm
-Q
-q
-1 0 0 1 51.02362 727.3543 cm
-q
-.141176 .152941 .137255 rg
-n 0 32 493.2283 -32 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 10 10 cm
-q
-BT 1 0 0 1 0 -4 Tm 12 TL /F2 16 Tf 1 1 1 rg (Process) Tj .843137 .733333 .513725 rg (Quill) Tj T* ET
-Q
-Q
-q
-1 0 0 1 265.1181 10 cm
-q
-.933333 .905882 .843137 rg
-BT 1 0 0 1 0 4 Tm /F2 8 Tf 12 TL 53.66224 0 Td (NON-CONFIDENTIAL PORTFOLIO SAMPLE) Tj T* -53.66224 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 57.02362 687.6693 cm
-Q
-q
-1 0 0 1 57.02362 659.6693 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 24 Tf 28 TL 39.89017 0 Td (Aseptic Filling Validation Summary) Tj T* -39.89017 0 Td ET
-Q
-Q
-q
-1 0 0 1 57.02362 615.6693 cm
-q
-.384314 .372549 .333333 rg
-BT 1 0 0 1 0 21 Tm /F1 11 Tf 16 TL (Illustrative process-validation summary connecting interventions, environmental controls and APS) Tj T* (evidence.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 68.0315 453.6693 cm
-q
-.980392 .976471 .964706 rg
-n 0 144 119.0551 -144 re f*
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 129.5 Tm (Document ID) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 129.5 Tm (PQ-DEMO-ASEP-001) Tj T* ET
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 105.5 Tm (Version) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 105.5 Tm (01) Tj T* ET
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 81.5 Tm (Discipline) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 81.5 Tm (Aseptic process validation) Tj T* ET
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 57.5 Tm (Deliverable type) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 57.5 Tm (Validation summary) Tj T* ET
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 33.5 Tm (Status) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 33.5 Tm (Fictional demonstration sample) Tj T* ET
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 9.5 Tm (Prepared for) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 9.5 Tm (Public ProcessQuill portfolio) Tj T* ET
-q
-1 J
-1 j
-.854902 .827451 .772549 RG
-.45 w
-n 0 144 m 459.2126 144 l S
-n 0 0 m 459.2126 0 l S
-n 0 0 m 0 144 l S
-n 459.2126 0 m 459.2126 144 l S
-n 0 120 m 459.2126 120 l S
-n 0 96 m 459.2126 96 l S
-n 0 72 m 459.2126 72 l S
-n 0 48 m 459.2126 48 l S
-n 0 24 m 459.2126 24 l S
-n 119.0551 0 m 119.0551 144 l S
-Q
-Q
-Q
-q
-1 0 0 1 57.02362 425.3228 cm
-Q
-q
-1 0 0 1 57.02362 384.8228 cm
-q
-.890196 .784314 .368627 RG
-.5 w
-1 .968627 .839216 rg
-n -7 -7 495.2283 48.5 re B*
-Q
-q
-.435294 .321569 0 rg
-BT 1 0 0 1 0 26.3 Tm /F2 8.2 Tf 11.5 TL (This document is intentionally fictional. It demonstrates document architecture, technical reasoning and presentation style) Tj T* (only. It does not contain employer, client or proprietary data and must not be used as an approved GMP instruction,) Tj T* (protocol or validation record.) Tj T* ET
-Q
-Q
- 
-
+0.14 0.15 0.14 rg 0 727 595 115 re f
+0.69 0.53 0.30 rg 0 724 595 3 re f
+BT /F2 10 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 814.00 Tm (PROCESSQUILL  /  GMP - VALIDATION - QUALITY) Tj ET
+BT /F1 9 Tf 1 1 1 rg 1 0 0 1 48.00 793.00 Tm (PQ-DEMO-ASEP-001  |  REV 02  |  05 DEC 2026) Tj ET
+BT /F3 23 Tf 1 1 1 rg 1 0 0 1 48.00 768.00 Tm (Aseptic Filling Validation Summary) Tj ET
+BT /F1 9.5 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 735.00 Tm (Aseptic process simulation | 10 mL vial) Tj ET
+BT /F2 8.6 Tf 0.60 0.43 0.20 rg 1 0 0 1 48.00 705.00 Tm (FICTIONAL PORTFOLIO SAMPLE  |  NO GMP APPROVAL) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 682.00 Tm (5. Assessment and disposition) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 671 m 547 671 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 654.00 Tm (The example counts show zero contaminated units. Incubated-unit reconciliation, growth promotion,) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 640.00 Tm (environmental records, exact durations and shift coverage are not supplied. No final APS approval is) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 626.00 Tm (possible without these records. Assess any unqualified intervention or protocol departure separately) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 612.00 Tm (from the planned challenges.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 586.00 Tm (6. Failure response and routine programme) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 575 m 547 575 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 558.00 Tm (A failed APS requires investigation, product-impact assessment and suitable corrective measures) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 544.00 Tm (before resumption; normally at least three successful consecutive repeat simulations demonstrate) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 530.00 Tm (restored control. For initial validation, confirm at least three consecutive satisfactory simulations) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 516.00 Tm (covering all working shifts. Normally repeat APS approximately every six months for each aseptic) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 502.00 Tm (process, filling line and shift; each operator participates in at least one successful APS annually.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 476.00 Tm (7. References) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 465 m 547 465 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 448.00 Tm (EU GMP Annex 1, sections 8.16-8.19 and 9.32-9.49; Annex 15. Source records: APS protocols and) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 434.00 Tm (reports, reconciliation, incubation, growth promotion, interventions, environmental and personnel) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 420.00 Tm (monitoring, deviations.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 394.00 Tm (Revision history) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 383 m 547 383 l S
+0.14 0.15 0.14 rg 48 347 499 24 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 358.00 Tm (Revision) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 199.71 358.00 Tm (Date) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 424.26 358.00 Tm (Change) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 347 m 547 347 l S
+0.96 0.94 0.90 rg 48 287 499 60 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 334.00 Tm (02) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 334.00 Tm (05 Dec 2026) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 334.00 Tm (Technical and editorial) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 322.00 Tm (revision of the portfolio) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 310.00 Tm (sample; supersedes) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 298.00 Tm (revision 01.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 287 m 547 287 l S
+0.82 0.79 0.73 RG 0.55 w 48 51 m 547 51 l S
+BT /F1 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 48.00 40.00 Tm (ProcessQuill | Illustrative technical sample. Not approved for operational use.) Tj ET
+BT /F2 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 503 40 Tm (2 / 2) Tj ET
 endstream
 endobj
 10 0 obj
-<< /Length 10020 >>
-stream
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-.854902 .827451 .772549 RG
-.4 w
-n 51.02362 39.68504 m 544.252 39.68504 l S
-BT /F1 7.2 Tf 8.64 TL ET
-.384314 .372549 .333333 rg
-BT 1 0 0 1 51.02362 24.09449 Tm (ProcessQuill - Fictional demonstration sample - Not for operational use) Tj T* ET
-BT 1 0 0 1 521.4352 24.09449 Tm (Page 2) Tj T* ET
-Q
-q
-1 0 0 1 57.02362 768.7008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (1. Purpose and scope) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 721.1008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 30.4 Tm /F1 9.2 Tf 13.2 TL (This sample demonstrates how an aseptic-filling validation summary can connect process parameters, interventions,) Tj T* (environmental controls and aseptic process simulation evidence to a final validation decision. It is intentionally high) Tj T* (level and does not replace an approved media-fill protocol.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 692.1008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (2. Process represented) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 670.9008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Sterile bulk transfer to the filling line.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 651.7008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Aseptic connection and line setup under defined environmental conditions.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 632.5008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Filling of a representative container configuration through a controlled fill range.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 613.3008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Routine and qualified interventions challenged within the validation programme.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 594.1008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Container closure, reconciliation and post-run incubation/readout for APS units where applicable.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 565.1008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (3. Critical parameters and controls) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 422.3008 cm
-q
-.188235 .2 .180392 rg
-n 0 134.8 484.7244 -19 re f*
-1 1 1 rg
-n 0 115.8 484.7244 -19.3 re f*
-.980392 .976471 .964706 rg
-n 0 96.5 484.7244 -19.3 re f*
-1 1 1 rg
-n 0 77.2 484.7244 -19.3 re f*
-.980392 .976471 .964706 rg
-n 0 57.9 484.7244 -19.3 re f*
-1 1 1 rg
-n 0 38.6 484.7244 -19.3 re f*
-.980392 .976471 .964706 rg
-n 0 19.3 484.7244 -19.3 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 5 120.8 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Topic) Tj T* ET
-Q
-Q
-q
-1 0 0 1 118.3858 120.8 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Evidence) Tj T* ET
-Q
-Q
-q
-1 0 0 1 328.1496 120.8 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Example control) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 101.5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Filling environment) Tj T* ET
-Q
-Q
-q
-1 0 0 1 118.3858 101.5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Grade / zone state, pressure, airflow, monitoring status) Tj T* ET
-Q
-Q
-q
-1 0 0 1 328.1496 101.5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Area released before start; monitoring active) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 82.2 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Bulk hold / transfer) Tj T* ET
-Q
-Q
-q
-1 0 0 1 118.3858 82.2 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Time and temperature boundaries) Tj T* ET
-Q
-Q
-q
-1 0 0 1 328.1496 82.2 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Within approved process limits) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 62.9 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Fill settings) Tj T* ET
-Q
-Q
-q
-1 0 0 1 118.3858 62.9 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Volume / speed / container format) Tj T* ET
-Q
-Q
-q
-1 0 0 1 328.1496 62.9 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Within qualified operating range) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 43.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Interventions) Tj T* ET
-Q
-Q
-q
-1 0 0 1 118.3858 43.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Routine and non-routine manipulations) Tj T* ET
-Q
-Q
-q
-1 0 0 1 328.1496 43.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Qualified interventions represented) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 24.3 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Personnel) Tj T* ET
-Q
-Q
-q
-1 0 0 1 118.3858 24.3 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Operator qualification and gowning status) Tj T* ET
-Q
-Q
-q
-1 0 0 1 328.1496 24.3 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Current qualification required) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (APS incubation) Tj T* ET
-Q
-Q
-q
-1 0 0 1 118.3858 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Time / temperature / readout) Tj T* ET
-Q
-Q
-q
-1 0 0 1 328.1496 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Approved incubation programme completed) Tj T* ET
-Q
-Q
-q
-1 J
-1 j
-.854902 .827451 .772549 RG
-.35 w
-n 0 134.8 m 484.7244 134.8 l S
-n 0 0 m 484.7244 0 l S
-n 0 0 m 0 134.8 l S
-n 484.7244 0 m 484.7244 134.8 l S
-n 0 115.8 m 484.7244 115.8 l S
-n 0 96.5 m 484.7244 96.5 l S
-n 0 77.2 m 484.7244 77.2 l S
-n 0 57.9 m 484.7244 57.9 l S
-n 0 38.6 m 484.7244 38.6 l S
-n 0 19.3 m 484.7244 19.3 l S
-n 113.3858 0 m 113.3858 134.8 l S
-n 323.1496 0 m 323.1496 134.8 l S
-Q
-Q
-Q
-q
-1 0 0 1 57.02362 393.3008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (4. Example execution summary) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 308.4008 cm
-q
-.188235 .2 .180392 rg
-n 0 76.9 484.7244 -19 re f*
-1 1 1 rg
-n 0 57.9 484.7244 -19.3 re f*
-.980392 .976471 .964706 rg
-n 0 38.6 484.7244 -19.3 re f*
-1 1 1 rg
-n 0 19.3 484.7244 -19.3 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 5 62.9 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Run) Tj T* ET
-Q
-Q
-q
-1 0 0 1 61.69291 62.9 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Format) Tj T* ET
-Q
-Q
-q
-1 0 0 1 141.063 62.9 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Units filled) Tj T* ET
-Q
-Q
-q
-1 0 0 1 220.4331 62.9 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Challenge represented) Tj T* ET
-Q
-Q
-q
-1 0 0 1 404.685 62.9 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Illustrative outcome) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 43.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (APS-01) Tj T* ET
-Q
-Q
-q
-1 0 0 1 61.69291 43.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (10 mL vial) Tj T* ET
-Q
-Q
-q
-1 0 0 1 141.063 43.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (6,120 units) Tj T* ET
-Q
-Q
-q
-1 0 0 1 220.4331 43.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Routine interventions + line restart) Tj T* ET
-Q
-Q
-q
-1 0 0 1 404.685 43.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (No contaminated units) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 24.3 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (APS-02) Tj T* ET
-Q
-Q
-q
-1 0 0 1 61.69291 24.3 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (10 mL vial) Tj T* ET
-Q
-Q
-q
-1 0 0 1 141.063 24.3 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (6,085 units) Tj T* ET
-Q
-Q
-q
-1 0 0 1 220.4331 24.3 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Extended run + component replenishment) Tj T* ET
-Q
-Q
-q
-1 0 0 1 404.685 24.3 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (No contaminated units) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (APS-03) Tj T* ET
-Q
-Q
-q
-1 0 0 1 61.69291 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (10 mL vial) Tj T* ET
-Q
-Q
-q
-1 0 0 1 141.063 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (6,143 units) Tj T* ET
-Q
-Q
-q
-1 0 0 1 220.4331 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Worst-case operator/intervention pattern) Tj T* ET
-Q
-Q
-q
-1 0 0 1 404.685 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (No contaminated units) Tj T* ET
-Q
-Q
-q
-1 J
-1 j
-.854902 .827451 .772549 RG
-.35 w
-n 0 76.9 m 484.7244 76.9 l S
-n 0 0 m 484.7244 0 l S
-n 0 0 m 0 76.9 l S
-n 484.7244 0 m 484.7244 76.9 l S
-n 0 57.9 m 484.7244 57.9 l S
-n 0 38.6 m 484.7244 38.6 l S
-n 0 19.3 m 484.7244 19.3 l S
-n 56.69291 0 m 56.69291 76.9 l S
-n 136.063 0 m 136.063 76.9 l S
-n 215.4331 0 m 215.4331 76.9 l S
-n 399.685 0 m 399.685 76.9 l S
-Q
-Q
-Q
-q
-1 0 0 1 57.02362 279.4008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (5. Deviation assessment) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 231.8008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 30.4 Tm /F1 9.2 Tf 13.2 TL (An aseptic validation report should explicitly distinguish between events that challenge the process and true deviations) Tj T* (from the approved protocol. Each deviation requires an impact assessment against sterility assurance,) Tj T* (representativeness of the run and data validity.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 202.8008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (6. Validation conclusion) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 158.8008 cm
-q
-.658824 .517647 .258824 RG
-.6 w
-.933333 .905882 .843137 rg
-n -7 -7 495.2283 50 re B*
-Q
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 27.6 Tm /F2 8.4 Tf 12 TL (The fictional APS results summarized here support the defined aseptic filling process and intervention set. Routine) Tj T* (operation remains conditional on qualified personnel, maintained cleanroom state, approved operating procedures,) Tj T* (environmental monitoring, equipment qualification and continued periodic APS execution.) Tj T* ET
-Q
-Q
- 
-
-endstream
+<< /Title (Aseptic Filling Validation Summary) /Author (ProcessQuill) /Subject (Illustrative technical portfolio sample - Revision 02) /CreationDate (D:20261205) /ModDate (D:20261205) >>
 endobj
 xref
 0 11
 0000000000 65535 f 
-0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000524 00000 n 
-0000000728 00000 n 
-0000000796 00000 n 
-0000001096 00000 n 
-0000001161 00000 n 
-0000004455 00000 n 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000419 00000 n 
+0000000565 00000 n 
+0000007211 00000 n 
+0000007357 00000 n 
+0000011440 00000 n 
 trailer
-<<
-/ID 
-[<ea4a55e9c33e298a3e92271130af9c7e><ea4a55e9c33e298a3e92271130af9c7e>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 7 0 R
-/Root 6 0 R
-/Size 11
->>
+<< /Size 11 /Root 1 0 R /Info 10 0 R >>
 startxref
-14529
+11643
 %%EOF

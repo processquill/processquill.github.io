@@ -1,760 +1,188 @@
 %PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<<
-/F1 2 0 R /F2 3 0 R
->>
+<< /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
->>
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
 endobj
 3 0 obj
-<<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
 endobj
 4 0 obj
-<<
-/Contents 10 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 9 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<<
-/Contents 11 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 9 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>
 endobj
 6 0 obj
-<<
-/Contents 12 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 9 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
 endobj
 7 0 obj
-<<
-/PageMode /UseNone /Pages 9 0 R /Type /Catalog
->>
+<< /Length 6339 >>
+stream
+0.14 0.15 0.14 rg 0 727 595 115 re f
+0.69 0.53 0.30 rg 0 724 595 3 re f
+BT /F2 10 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 814.00 Tm (PROCESSQUILL  /  GMP - VALIDATION - QUALITY) Tj ET
+BT /F1 9 Tf 1 1 1 rg 1 0 0 1 48.00 793.00 Tm (PQ-DEMO-SOP-001  |  REV 02  |  05 DEC 2026) Tj ET
+BT /F3 23 Tf 1 1 1 rg 1 0 0 1 48.00 768.00 Tm (Equipment Cleaning & Release SOP) Tj ET
+BT /F1 9.5 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 735.00 Tm (Procedure | product-contact mixing vessel) Tj ET
+BT /F2 8.6 Tf 0.60 0.43 0.20 rg 1 0 0 1 48.00 705.00 Tm (FICTIONAL PORTFOLIO SAMPLE  |  NO GMP APPROVAL) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 682.00 Tm (1. Purpose and scope) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 671 m 547 671 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 654.00 Tm (Define the sequence for cleaning, inspection, documentation and equipment status release for a) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 640.00 Tm (product-contact mixing vessel and its removable parts after manufacture. This procedure does not) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 626.00 Tm (establish cleaning parameters or replace cleaning validation. The site-specific cleaning instruction must) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 612.00 Tm (specify the validated parameters before use.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 586.00 Tm (2. Responsibilities) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 575 m 547 575 l S
+0.14 0.15 0.14 rg 48 539 499 24 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 550.00 Tm (Role) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 199.71 550.00 Tm (Responsibility) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 539 m 547 539 l S
+0.96 0.94 0.90 rg 48 503 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 526.00 Tm (Production operator) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 526.00 Tm (Perform cleaning in the specified order; record actual parameters, equipment) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 514.00 Tm (status and any deviation.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 503 m 547 503 l S
+0.99 0.99 0.98 rg 48 467 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 490.00 Tm (Production supervisor) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 490.00 Tm (Verify the cleaning record and equipment condition before release; escalate) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 478.00 Tm (discrepancies.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 467 m 547 467 l S
+0.96 0.94 0.90 rg 48 431 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 454.00 Tm (QA / designated reviewer) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 454.00 Tm (Assess deviations and exceptional disposition according to the approved quality) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 442.00 Tm (system.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 431 m 547 431 l S
+0.99 0.99 0.98 rg 48 395 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 418.00 Tm (Engineering) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 418.00 Tm (Resolve and document equipment defects or maintenance that could affect) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 406.00 Tm (cleanliness.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 395 m 547 395 l S
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 373.00 Tm (3. Preconditions) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 362 m 547 362 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 345.00 Tm (Identify vessel, previous product and batch. Confirm dirty hold time is within the approved limit,) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 331.00 Tm (equipment is safely isolated and the required PPE, approved agent, water quality and cleaning tools) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 317.00 Tm (are available. Confirm that the applicable cleaning instruction is current and specifies detergent) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 303.00 Tm (concentration, volume, temperature, contact time, rinse criteria and clean hold time. Do not start if any) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 289.00 Tm (required parameter is undefined.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 263.00 Tm (4. Cleaning procedure) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 252 m 547 252 l S
+0.14 0.15 0.14 rg 48 216 499 24 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 227.00 Tm (Step) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 199.71 227.00 Tm (Instruction and record) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 216 m 547 216 l S
+0.96 0.94 0.90 rg 48 180 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 203.00 Tm (4.1 Residue removal) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 203.00 Tm (Drain remaining product under the approved disposal or recovery procedure.) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 191.00 Tm (Remove specified detachable parts.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 180 m 547 180 l S
+0.99 0.99 0.98 rg 48 144 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 167.00 Tm (4.2 Pre-rinse) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 167.00 Tm (Rinse all product-contact surfaces with the specified water quality and record) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 155.00 Tm (required parameters.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 144 m 547 144 l S
+0.96 0.94 0.90 rg 48 108 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 131.00 Tm (4.3 Detergent wash) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 131.00 Tm (Prepare the approved cleaning solution; record concentration, temperature and) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 119.00 Tm (contact time. Clean specified surfaces and dismantled parts.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 108 m 547 108 l S
+0.99 0.99 0.98 rg 48 72 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 95.00 Tm (4.4 Final rinse) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 95.00 Tm (Use the specified final-rinse water. Meet the validated rinse endpoint or) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 83.00 Tm (prescribed volume/time; record results.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 72 m 547 72 l S
+0.82 0.79 0.73 RG 0.55 w 48 51 m 547 51 l S
+BT /F1 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 48.00 40.00 Tm (ProcessQuill | Illustrative technical sample. Not approved for operational use.) Tj ET
+BT /F2 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 503 40 Tm (1 / 2) Tj ET
+endstream
 endobj
 8 0 obj
-<<
-/Author (ProcessQuill) /CreationDate (D:20260915085516+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20260915085516+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Equipment Cleaning & Release SOP) /Trapped /False
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
 endobj
 9 0 obj
-<<
-/Count 3 /Kids [ 4 0 R 5 0 R 6 0 R ] /Type /Pages
->>
+<< /Length 5184 >>
+stream
+0.14 0.15 0.14 rg 0 727 595 115 re f
+0.69 0.53 0.30 rg 0 724 595 3 re f
+BT /F2 10 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 814.00 Tm (PROCESSQUILL  /  GMP - VALIDATION - QUALITY) Tj ET
+BT /F1 9 Tf 1 1 1 rg 1 0 0 1 48.00 793.00 Tm (PQ-DEMO-SOP-001  |  REV 02  |  05 DEC 2026) Tj ET
+BT /F3 23 Tf 1 1 1 rg 1 0 0 1 48.00 768.00 Tm (Equipment Cleaning & Release SOP) Tj ET
+BT /F1 9.5 Tf 0.87 0.76 0.57 rg 1 0 0 1 48.00 735.00 Tm (Procedure | product-contact mixing vessel) Tj ET
+BT /F2 8.6 Tf 0.60 0.43 0.20 rg 1 0 0 1 48.00 705.00 Tm (FICTIONAL PORTFOLIO SAMPLE  |  NO GMP APPROVAL) Tj ET
+0.14 0.15 0.14 rg 48 663 499 24 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 674.00 Tm (Step) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 199.71 674.00 Tm (Instruction and record) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 663 m 547 663 l S
+0.96 0.94 0.90 rg 48 627 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 650.00 Tm (4.5 Inspection) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 650.00 Tm (Inspect accessible product-contact surfaces under suitable lighting. No visible) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 638.00 Tm (residue or foreign matter permitted.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 627 m 547 627 l S
+0.99 0.99 0.98 rg 48 591 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 614.00 Tm (4.6 Dry and protect) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 614.00 Tm (Drain or dry as specified, reassemble where required, and protect openings) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 602.00 Tm (against recontamination.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 591 m 547 591 l S
+0.96 0.94 0.90 rg 48 555 499 36 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 578.00 Tm (4.7 Status) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 578.00 Tm (Complete the cleaning record, identify equipment and apply the clean-status) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 566.00 Tm (label with the applicable expiry.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 555 m 547 555 l S
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 533.00 Tm (5. Release criteria) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 522 m 547 522 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 505.00 Tm (The designated reviewer confirms cleaning record completeness, acceptable visual inspection and any) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 491.00 Tm (required analytical or microbiological results. Visual inspection alone does not establish validated) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 477.00 Tm (chemical residue control. Confirm clean hold time, correct status and closure of quality-relevant) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 463.00 Tm (deviations. Equipment remains unavailable if any criterion fails.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 437.00 Tm (6. Deviations and records) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 426 m 547 426 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 409.00 Tm (Stop or hold equipment when an approved parameter is exceeded, a result fails or cleanliness is) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 395.00 Tm (uncertain. Record the event and notify the supervisor/QA. Repeat cleaning only under the approved) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 381.00 Tm (procedure and documented disposition. Retain the cleaning log, detergent record, inspection and) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 367.00 Tm (required sample results, status label and deviation or maintenance record.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 341.00 Tm (7. Related documents) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 330 m 547 330 l S
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 313.00 Tm (Site cleaning instruction and validation report; equipment log; change and deviation procedures;) Tj ET
+BT /F1 10.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 299.00 Tm (applicable safety instructions. References: EU GMP Chapter 4 and Annex 15, section 10.) Tj ET
+BT /F2 12.5 Tf 0.14 0.15 0.14 rg 1 0 0 1 48.00 273.00 Tm (Revision history) Tj ET
+0.60 0.43 0.20 RG 0.55 w 48 262 m 547 262 l S
+0.14 0.15 0.14 rg 48 226 499 24 re f
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 55.00 237.00 Tm (Revision) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 199.71 237.00 Tm (Date) Tj ET
+BT /F2 9.2 Tf 1 1 1 rg 1 0 0 1 424.26 237.00 Tm (Change) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 226 m 547 226 l S
+0.96 0.94 0.90 rg 48 166 499 60 re f
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 55.00 213.00 Tm (02) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 199.71 213.00 Tm (05 Dec 2026) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 213.00 Tm (Technical and editorial) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 201.00 Tm (revision of the portfolio) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 189.00 Tm (sample; supersedes) Tj ET
+BT /F1 9.2 Tf 0.14 0.15 0.14 rg 1 0 0 1 424.26 177.00 Tm (revision 01.) Tj ET
+0.82 0.79 0.73 RG 0.55 w 48 166 m 547 166 l S
+0.82 0.79 0.73 RG 0.55 w 48 51 m 547 51 l S
+BT /F1 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 48.00 40.00 Tm (ProcessQuill | Illustrative technical sample. Not approved for operational use.) Tj ET
+BT /F2 8 Tf 0.36 0.34 0.30 rg 1 0 0 1 503 40 Tm (2 / 2) Tj ET
+endstream
 endobj
 10 0 obj
-<< /Length 3239 >>
-stream
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-.854902 .827451 .772549 RG
-.4 w
-n 51.02362 39.68504 m 544.252 39.68504 l S
-BT /F1 7.2 Tf 8.64 TL ET
-.384314 .372549 .333333 rg
-BT 1 0 0 1 51.02362 24.09449 Tm (ProcessQuill - Fictional demonstration sample - Not for operational use) Tj T* ET
-BT 1 0 0 1 521.4352 24.09449 Tm (Page 1) Tj T* ET
-Q
-q
-1 0 0 1 57.02362 759.3543 cm
-Q
-q
-1 0 0 1 51.02362 727.3543 cm
-q
-.141176 .152941 .137255 rg
-n 0 32 493.2283 -32 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 10 10 cm
-q
-BT 1 0 0 1 0 -4 Tm 12 TL /F2 16 Tf 1 1 1 rg (Process) Tj .843137 .733333 .513725 rg (Quill) Tj T* ET
-Q
-Q
-q
-1 0 0 1 265.1181 10 cm
-q
-.933333 .905882 .843137 rg
-BT 1 0 0 1 0 4 Tm /F2 8 Tf 12 TL 53.66224 0 Td (NON-CONFIDENTIAL PORTFOLIO SAMPLE) Tj T* -53.66224 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 57.02362 687.6693 cm
-Q
-q
-1 0 0 1 57.02362 659.6693 cm
-q
-BT 1 0 0 1 0 4 Tm 35.22217 0 Td 28 TL /F2 24 Tf .141176 .152941 .137255 rg (Equipment Cleaning & Release SOP) Tj T* -35.22217 0 Td ET
-Q
-Q
-q
-1 0 0 1 57.02362 615.6693 cm
-q
-.384314 .372549 .333333 rg
-BT 1 0 0 1 0 21 Tm /F1 11 Tf 16 TL (Illustrative GMP procedure showing responsibilities, controlled cleaning steps, release criteria and) Tj T* (records.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 68.0315 453.6693 cm
-q
-.980392 .976471 .964706 rg
-n 0 144 119.0551 -144 re f*
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 129.5 Tm (Document ID) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 129.5 Tm (PQ-DEMO-SOP-001) Tj T* ET
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 105.5 Tm (Version) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 105.5 Tm (01) Tj T* ET
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 81.5 Tm (Discipline) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 81.5 Tm (GMP procedure) Tj T* ET
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 57.5 Tm (Deliverable type) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 57.5 Tm (Standard operating procedure) Tj T* ET
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 33.5 Tm (Status) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 33.5 Tm (Fictional demonstration sample) Tj T* ET
-.141176 .152941 .137255 rg
-BT /F2 8.5 Tf 12 TL ET
-BT 1 0 0 1 7 9.5 Tm (Prepared for) Tj T* ET
-0 0 0 rg
-BT /F1 8.5 Tf 12 TL ET
-BT 1 0 0 1 126.0551 9.5 Tm (Public ProcessQuill portfolio) Tj T* ET
-q
-1 J
-1 j
-.854902 .827451 .772549 RG
-.45 w
-n 0 144 m 459.2126 144 l S
-n 0 0 m 459.2126 0 l S
-n 0 0 m 0 144 l S
-n 459.2126 0 m 459.2126 144 l S
-n 0 120 m 459.2126 120 l S
-n 0 96 m 459.2126 96 l S
-n 0 72 m 459.2126 72 l S
-n 0 48 m 459.2126 48 l S
-n 0 24 m 459.2126 24 l S
-n 119.0551 0 m 119.0551 144 l S
-Q
-Q
-Q
-q
-1 0 0 1 57.02362 425.3228 cm
-Q
-q
-1 0 0 1 57.02362 384.8228 cm
-q
-.890196 .784314 .368627 RG
-.5 w
-1 .968627 .839216 rg
-n -7 -7 495.2283 48.5 re B*
-Q
-q
-.435294 .321569 0 rg
-BT 1 0 0 1 0 26.3 Tm /F2 8.2 Tf 11.5 TL (This document is intentionally fictional. It demonstrates document architecture, technical reasoning and presentation style) Tj T* (only. It does not contain employer, client or proprietary data and must not be used as an approved GMP instruction,) Tj T* (protocol or validation record.) Tj T* ET
-Q
-Q
- 
-
-endstream
-endobj
-11 0 obj
-<< /Length 9895 >>
-stream
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-.854902 .827451 .772549 RG
-.4 w
-n 51.02362 39.68504 m 544.252 39.68504 l S
-BT /F1 7.2 Tf 8.64 TL ET
-.384314 .372549 .333333 rg
-BT 1 0 0 1 51.02362 24.09449 Tm (ProcessQuill - Fictional demonstration sample - Not for operational use) Tj T* ET
-BT 1 0 0 1 521.4352 24.09449 Tm (Page 2) Tj T* ET
-Q
-q
-1 0 0 1 57.02362 768.7008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (1. Purpose) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 734.3008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 17.2 Tm /F1 9.2 Tf 13.2 TL (To define a clear, controlled method for cleaning and releasing a fictional product-contact mixing vessel after) Tj T* (manufacture. This sample demonstrates SOP structure and wording only; it is not an approved cleaning instruction.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 705.3008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (2. Scope) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 670.9008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 17.2 Tm /F1 9.2 Tf 13.2 TL (Applies to the example vessel, associated removable product-contact parts and the documented release of the) Tj T* (equipment for the next intended use. Cleaning validation requirements are referenced but not replaced by this SOP.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 641.9008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (3. Responsibilities) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 537.7008 cm
-q
-.188235 .2 .180392 rg
-n 0 96.2 484.7244 -19 re f*
-1 1 1 rg
-n 0 77.2 484.7244 -19.3 re f*
-.980392 .976471 .964706 rg
-n 0 57.9 484.7244 -19.3 re f*
-1 1 1 rg
-n 0 38.6 484.7244 -19.3 re f*
-.980392 .976471 .964706 rg
-n 0 19.3 484.7244 -19.3 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 5 82.2 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Role) Tj T* ET
-Q
-Q
-q
-1 0 0 1 132.5591 82.2 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Responsibility) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 62.9 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Production operator) Tj T* ET
-Q
-Q
-q
-1 0 0 1 132.5591 62.9 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Perform cleaning steps, identify equipment status and complete the cleaning record.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 43.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Production supervisor) Tj T* ET
-Q
-Q
-q
-1 0 0 1 132.5591 43.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Verify completion, review documentation and resolve obvious discrepancies.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 24.3 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Quality / authorized reviewer) Tj T* ET
-Q
-Q
-q
-1 0 0 1 132.5591 24.3 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Review deviations where required and approve exceptional release decisions.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Engineering / maintenance) Tj T* ET
-Q
-Q
-q
-1 0 0 1 132.5591 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Support technical defects; ensure maintenance activity is documented before release.) Tj T* ET
-Q
-Q
-q
-1 J
-1 j
-.854902 .827451 .772549 RG
-.35 w
-n 0 96.2 m 484.7244 96.2 l S
-n 0 0 m 484.7244 0 l S
-n 0 0 m 0 96.2 l S
-n 484.7244 0 m 484.7244 96.2 l S
-n 0 77.2 m 484.7244 77.2 l S
-n 0 57.9 m 484.7244 57.9 l S
-n 0 38.6 m 484.7244 38.6 l S
-n 0 19.3 m 484.7244 19.3 l S
-n 127.5591 0 m 127.5591 96.2 l S
-Q
-Q
-Q
-q
-1 0 0 1 57.02362 508.7008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (4. Safety and prerequisites) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 487.5008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Confirm equipment is in a safe state and isolated as required by site procedures.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 468.3008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Wear the defined PPE.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 449.1008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Confirm the previous product / batch is identified in the cleaning record.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 429.9008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Confirm only approved cleaning agent and water quality are available.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 410.7008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Do not begin cleaning if a technical defect could compromise safe execution.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 381.7008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (5. Procedure) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 191.7008 cm
-q
-.188235 .2 .180392 rg
-n 0 182 484.7244 -19 re f*
-1 1 1 rg
-n 0 163 484.7244 -19.3 re f*
-.980392 .976471 .964706 rg
-n 0 143.7 484.7244 -19.3 re f*
-1 1 1 rg
-n 0 124.4 484.7244 -28.6 re f*
-.980392 .976471 .964706 rg
-n 0 95.8 484.7244 -28.6 re f*
-1 1 1 rg
-n 0 67.2 484.7244 -28.6 re f*
-.980392 .976471 .964706 rg
-n 0 38.6 484.7244 -19.3 re f*
-1 1 1 rg
-n 0 19.3 484.7244 -19.3 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 5 168 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Step) Tj T* ET
-Q
-Q
-q
-1 0 0 1 47.51969 168 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Activity) Tj T* ET
-Q
-Q
-q
-1 0 0 1 155.2362 168 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 1.4 Tm /F2 7.6 Tf 9 TL (Instruction) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 148.7 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (5.1) Tj T* ET
-Q
-Q
-q
-1 0 0 1 47.51969 148.7 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Remove gross residue) Tj T* ET
-Q
-Q
-q
-1 0 0 1 155.2362 148.7 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Drain remaining process material according to the approved disposal/recovery instruction.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 129.4 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (5.2) Tj T* ET
-Q
-Q
-q
-1 0 0 1 47.51969 129.4 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Pre-rinse) Tj T* ET
-Q
-Q
-q
-1 0 0 1 155.2362 129.4 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Rinse product-contact surfaces using the defined water quality until visible residue is removed.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 110.1 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (5.3) Tj T* ET
-Q
-Q
-q
-1 0 0 1 47.51969 110.1 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Detergent cleaning) Tj T* ET
-Q
-Q
-q
-1 0 0 1 155.2362 100.8 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL (Prepare approved cleaning solution at the defined concentration and contact time. Clean internal) Tj T* (surfaces and removable parts.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 81.5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (5.4) Tj T* ET
-Q
-Q
-q
-1 0 0 1 47.51969 81.5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Final rinse) Tj T* ET
-Q
-Q
-q
-1 0 0 1 155.2362 72.2 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL -0.069218 Tw (Rinse with the approved final-rinse water quality until cleaning-agent residue is controlled according) Tj T* 0 Tw (to the validated method.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 52.9 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (5.5) Tj T* ET
-Q
-Q
-q
-1 0 0 1 47.51969 52.9 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Visual inspection) Tj T* ET
-Q
-Q
-q
-1 0 0 1 155.2362 43.6 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 11.2 Tm /F1 7.4 Tf 9.3 TL (Inspect accessible product-contact surfaces under adequate lighting. No visible residue or foreign) Tj T* (matter is permitted.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 24.3 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (5.6) Tj T* ET
-Q
-Q
-q
-1 0 0 1 47.51969 24.3 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Dry / protect) Tj T* ET
-Q
-Q
-q
-1 0 0 1 155.2362 24.3 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Dry or drain as defined and protect the equipment from recontamination.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 5 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (5.7) Tj T* ET
-Q
-Q
-q
-1 0 0 1 47.51969 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Document and status) Tj T* ET
-Q
-Q
-q
-1 0 0 1 155.2362 5 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 1.9 Tm /F1 7.4 Tf 9.3 TL (Complete the cleaning record and apply the approved clean-status identification.) Tj T* ET
-Q
-Q
-q
-1 J
-1 j
-.854902 .827451 .772549 RG
-.35 w
-n 0 182 m 484.7244 182 l S
-n 0 0 m 484.7244 0 l S
-n 0 0 m 0 182 l S
-n 484.7244 0 m 484.7244 182 l S
-n 0 163 m 484.7244 163 l S
-n 0 143.7 m 484.7244 143.7 l S
-n 0 124.4 m 484.7244 124.4 l S
-n 0 95.8 m 484.7244 95.8 l S
-n 0 67.2 m 484.7244 67.2 l S
-n 0 38.6 m 484.7244 38.6 l S
-n 0 19.3 m 484.7244 19.3 l S
-n 42.51969 0 m 42.51969 182 l S
-n 150.2362 0 m 150.2362 182 l S
-Q
-Q
-Q
-q
-1 0 0 1 57.02362 162.7008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (6. Release criteria) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 141.5008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Cleaning record complete and legible.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 122.3008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Visual inspection acceptable.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 103.1008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Required analytical / rinse / swab result acceptable where the validated procedure requires testing.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 83.90079 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 No open technical defect affecting product-contact cleanliness.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 64.70079 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Any deviation assessed before release.) Tj T* ET
-Q
-Q
- 
-
-endstream
-endobj
-12 0 obj
-<< /Length 1812 >>
-stream
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-.854902 .827451 .772549 RG
-.4 w
-n 51.02362 39.68504 m 544.252 39.68504 l S
-BT /F1 7.2 Tf 8.64 TL ET
-.384314 .372549 .333333 rg
-BT 1 0 0 1 51.02362 24.09449 Tm (ProcessQuill - Fictional demonstration sample - Not for operational use) Tj T* ET
-BT 1 0 0 1 521.4352 24.09449 Tm (Page 3) Tj T* ET
-Q
-q
-1 0 0 1 57.02362 768.7008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (7. Records) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 747.5008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Equipment cleaning record) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 728.3008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Cleaning-agent preparation record where applicable) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 709.1008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Visual-inspection confirmation) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 689.9008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Analytical / swab / rinse result where applicable) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 670.7008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (\177 Deviation or maintenance record if required) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 641.7008 cm
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (8. Key drafting principle) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 609.7008 cm
-q
-.658824 .517647 .258824 RG
-.6 w
-.933333 .905882 .843137 rg
-n -7 -7 495.2283 38 re B*
-Q
-q
-.141176 .152941 .137255 rg
-BT 1 0 0 1 0 15.6 Tm /F2 8.4 Tf 12 TL (A useful GMP SOP should make responsibilities, sequence, controls, records and exceptions explicit. It should not hide) Tj T* (critical controls inside narrative text or rely on undefined phrases such as \223clean thoroughly.\224) Tj T* ET
-Q
-Q
- 
-
-endstream
+<< /Title (Equipment Cleaning & Release SOP) /Author (ProcessQuill) /Subject (Illustrative technical portfolio sample - Revision 02) /CreationDate (D:20261205) /ModDate (D:20261205) >>
 endobj
 xref
-0 13
+0 11
 0000000000 65535 f 
-0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000525 00000 n 
-0000000729 00000 n 
-0000000933 00000 n 
-0000001001 00000 n 
-0000001299 00000 n 
-0000001370 00000 n 
-0000004662 00000 n 
-0000014610 00000 n 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000419 00000 n 
+0000000565 00000 n 
+0000006955 00000 n 
+0000007101 00000 n 
+0000012336 00000 n 
 trailer
-<<
-/ID 
-[<66109a5f2675040e0e57cd9575823879><66109a5f2675040e0e57cd9575823879>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 8 0 R
-/Root 7 0 R
-/Size 13
->>
+<< /Size 11 /Root 1 0 R /Info 10 0 R >>
 startxref
-16475
+12537
 %%EOF
