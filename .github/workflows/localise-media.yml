@@ -1,0 +1,26 @@
+name: One-time website media migration
+on:
+  push:
+    branches: [processquill-intro-refinement]
+permissions:
+  contents: read
+jobs:
+  migrate:
+    if: github.event.head_commit.message == 'Localise existing public credential images'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch and verify exact existing public image files
+        run: python3 tools/localise_media.py
+      - name: Commit only successfully verified local media and linked pages
+        run: |
+          git add -- index.html certificates.html privacy.html
+          if test -d assets/media; then git add -- assets/media; fi
+          if git diff --cached --quiet; then echo "No media changes to commit."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Host verified existing public profile and credential images locally"
+          git push origin HEAD:refs/heads/processquill-intro-refinement
