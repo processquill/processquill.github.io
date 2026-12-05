@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="595" height="842" viewBox="0 0 595 842" role="img"><title>First-page preview of Revision 02 technical sample</title><rect width="595" height="842" fill="#ffffff"/><rect x="0" y="0" width="595" height="115" fill="#242624"/>
+<rect x="0" y="115" width="595" height="3" fill="#b0874d"/>
+<text x="48.00" y="28" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#dec291" xml:space="preserve">PROCESSQUILL  /  GMP - VALIDATION - QUALITY</text>
+<text x="48.00" y="49" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="normal" fill="#ffffff" xml:space="preserve">PQ-DEMO-HVAC-001  |  REV 02  |  05 DEC 2026</text>
+<text x="48.00" y="74" font-family="Times New Roman, serif" font-size="23" font-weight="normal" fill="#ffffff" xml:space="preserve">Cleanroom &amp; HVAC Qualification Report</text>
+<text x="48.00" y="107" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#dec291" xml:space="preserve">Facility qualification | AHU-02</text>
+<text x="48.00" y="137" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="bold" fill="#996e33" xml:space="preserve">FICTIONAL PORTFOLIO SAMPLE  |  NO GMP APPROVAL</text>
+<text x="48.00" y="160" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#242624" xml:space="preserve">1. Purpose and scope</text>
+<line x1="48" y1="171" x2="547" y2="171" stroke="#996e33" stroke-width="0.55"/>
+<text x="48.00" y="188" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">Assess the Grade C preparation room and adjacent Grade D support room supplied by AHU-02. The</text>
+<text x="48.00" y="202" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">boundary includes the air-handling unit, terminal HEPA filters, supply and return paths, pressure</text>
+<text x="48.00" y="216" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">monitoring and associated controls. Results below are hypothetical and do not establish an actual</text>
+<text x="48.00" y="230" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">classified state.</text>
+<text x="48.00" y="256" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#242624" xml:space="preserve">2. Prerequisites and test conditions</text>
+<line x1="48" y1="267" x2="547" y2="267" stroke="#996e33" stroke-width="0.55"/>
+<text x="48.00" y="284" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">Confirm approved room data sheets, drawings, filter identification, calibration, cleaning status and</text>
+<text x="48.00" y="298" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">occupancy conditions. Qualification includes at-rest and, where required, in-operation classification,</text>
+<text x="48.00" y="312" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">filter integrity, airflow, pressure cascade, recovery, airflow visualisation and microbiological qualification</text>
+<text x="48.00" y="326" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">as applicable to the room use and contamination control strategy (CCS).</text>
+<text x="48.00" y="352" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#242624" xml:space="preserve">3. Results and acceptance</text>
+<line x1="48" y1="363" x2="547" y2="363" stroke="#996e33" stroke-width="0.55"/>
+<rect x="48" y="375" width="499" height="36" fill="#242624"/>
+<text x="55.00" y="388" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#ffffff" xml:space="preserve">Test / location</text>
+<text x="199.71" y="388" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#ffffff" xml:space="preserve">Illustrative result</text>
+<text x="424.26" y="388" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#ffffff" xml:space="preserve">Acceptance /</text>
+<text x="424.26" y="400" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#ffffff" xml:space="preserve">assessment</text>
+<line x1="48" y1="411" x2="547" y2="411" stroke="#d1c9ba" stroke-width="0.55"/>
+<rect x="48" y="411" width="499" height="48" fill="#f5f0e6"/>
+<text x="55.00" y="424" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Terminal HEPA filters</text>
+<text x="199.71" y="424" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Pass (assumed)</text>
+<text x="424.26" y="424" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">No leak above approved</text>
+<text x="424.26" y="436" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">scan limit; detailed test</text>
+<text x="424.26" y="448" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">sheets required.</text>
+<line x1="48" y1="459" x2="547" y2="459" stroke="#d1c9ba" stroke-width="0.55"/>
+<rect x="48" y="459" width="499" height="48" fill="#fcfcfa"/>
+<text x="55.00" y="472" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Supply airflow</text>
+<text x="199.71" y="472" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Not provided</text>
+<text x="424.26" y="472" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Compare measured</text>
+<text x="424.26" y="484" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">volume and air changes</text>
+<text x="424.26" y="496" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">with approved design.</text>
+<line x1="48" y1="507" x2="547" y2="507" stroke="#d1c9ba" stroke-width="0.55"/>
+<rect x="48" y="507" width="499" height="36" fill="#f5f0e6"/>
+<text x="55.00" y="520" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Grade C to Grade D</text>
+<text x="199.71" y="520" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">12-15 Pa</text>
+<text x="424.26" y="520" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Example target 10-20 Pa;</text>
+<text x="424.26" y="532" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">satisfactory.</text>
+<line x1="48" y1="543" x2="547" y2="543" stroke="#d1c9ba" stroke-width="0.55"/>
+<rect x="48" y="543" width="499" height="48" fill="#fcfcfa"/>
+<text x="55.00" y="556" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Grade D to unclassified</text>
+<text x="199.71" y="556" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">7-10 Pa</text>
+<text x="424.26" y="556" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Below 10 Pa guidance at</text>
+<text x="424.26" y="568" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">times; assess design/CCS</text>
+<text x="424.26" y="580" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">justification or correct.</text>
+<line x1="48" y1="591" x2="547" y2="591" stroke="#d1c9ba" stroke-width="0.55"/>
+<rect x="48" y="591" width="499" height="48" fill="#f5f0e6"/>
+<text x="55.00" y="604" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Grade C particle classification</text>
+<text x="199.71" y="604" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">At-rest pass (assumed)</text>
+<text x="424.26" y="604" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Verify raw counts;</text>
+<text x="424.26" y="616" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">in-operation classification</text>
+<text x="424.26" y="628" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">outstanding.</text>
+<line x1="48" y1="639" x2="547" y2="639" stroke="#d1c9ba" stroke-width="0.55"/>
+<rect x="48" y="639" width="499" height="48" fill="#fcfcfa"/>
+<text x="55.00" y="652" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Grade D classification</text>
+<text x="199.71" y="652" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Not provided</text>
+<text x="424.26" y="652" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">At-rest limits applicable;</text>
+<text x="424.26" y="664" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">define operational limits by</text>
+<text x="424.26" y="676" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">risk.</text>
+<line x1="48" y1="687" x2="547" y2="687" stroke="#d1c9ba" stroke-width="0.55"/>
+<rect x="48" y="687" width="499" height="36" fill="#f5f0e6"/>
+<text x="55.00" y="700" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Grade C recovery</text>
+<text x="199.71" y="700" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">11 min</text>
+<text x="424.26" y="700" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Example limit &lt;=15 min;</text>
+<text x="424.26" y="712" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">satisfactory.</text>
+<line x1="48" y1="723" x2="547" y2="723" stroke="#d1c9ba" stroke-width="0.55"/>
+<rect x="48" y="723" width="499" height="48" fill="#fcfcfa"/>
+<text x="55.00" y="736" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Airflow visualisation / microbial</text>
+<text x="55.00" y="748" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">tests</text>
+<text x="199.71" y="736" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Not provided</text>
+<text x="424.26" y="736" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Document applicable</text>
+<text x="424.26" y="748" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">studies and approved</text>
+<text x="424.26" y="760" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">results.</text>
+<line x1="48" y1="771" x2="547" y2="771" stroke="#d1c9ba" stroke-width="0.55"/>
+<line x1="48" y1="791" x2="547" y2="791" stroke="#d1c9ba" stroke-width="0.55"/>
+<text x="48.00" y="802" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="normal" fill="#5c574d" xml:space="preserve">ProcessQuill | Illustrative technical sample. Not approved for operational use.</text>
+<text x="503" y="802" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#5c574d" xml:space="preserve">1 / 2</text></svg>

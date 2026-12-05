@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="595" height="842" viewBox="0 0 595 842" role="img"><title>First-page preview of Revision 02 technical sample</title><rect width="595" height="842" fill="#ffffff"/><rect x="0" y="0" width="595" height="115" fill="#242624"/>
+<rect x="0" y="115" width="595" height="3" fill="#b0874d"/>
+<text x="48.00" y="28" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#dec291" xml:space="preserve">PROCESSQUILL  /  GMP - VALIDATION - QUALITY</text>
+<text x="48.00" y="49" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="normal" fill="#ffffff" xml:space="preserve">PQ-DEMO-AUT-001  |  REV 02  |  05 DEC 2026</text>
+<text x="48.00" y="74" font-family="Times New Roman, serif" font-size="23" font-weight="normal" fill="#ffffff" xml:space="preserve">Steam Steriliser Qualification Report</text>
+<text x="48.00" y="107" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#dec291" xml:space="preserve">Equipment qualification | ST-01</text>
+<text x="48.00" y="137" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="bold" fill="#996e33" xml:space="preserve">FICTIONAL PORTFOLIO SAMPLE  |  NO GMP APPROVAL</text>
+<text x="48.00" y="160" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#242624" xml:space="preserve">1. Purpose and scope</text>
+<line x1="48" y1="171" x2="547" y2="171" stroke="#996e33" stroke-width="0.55"/>
+<text x="48.00" y="188" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">Assessment of installation, operation and performance of a jacketed pre-vacuum steam steriliser</text>
+<text x="48.00" y="202" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">(ST-01) for the maximum porous load. The example cycle and results below are hypothetical. Hard</text>
+<text x="48.00" y="216" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">goods, alternative cycles and other load configurations are outside this assessment.</text>
+<text x="48.00" y="242" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#242624" xml:space="preserve">2. Qualification basis</text>
+<line x1="48" y1="253" x2="547" y2="253" stroke="#996e33" stroke-width="0.55"/>
+<text x="48.00" y="270" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">The URS, load specification, cycle specification and risk assessment define the scope. Verify</text>
+<text x="48.00" y="284" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">installation against approved drawings and utility specifications; confirm instrument calibration, recipe</text>
+<text x="48.00" y="298" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">identification and software configuration. OQ covers alarms, interlocks, vacuum/leak performance, air</text>
+<text x="48.00" y="312" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">removal and empty-chamber temperature distribution. PQ covers loaded heat penetration and</text>
+<text x="48.00" y="326" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#242624" xml:space="preserve">reproducibility.</text>
+<text x="48.00" y="352" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#242624" xml:space="preserve">3. Acceptance criteria</text>
+<line x1="48" y1="363" x2="547" y2="363" stroke="#996e33" stroke-width="0.55"/>
+<rect x="48" y="375" width="499" height="24" fill="#242624"/>
+<text x="55.00" y="388" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#ffffff" xml:space="preserve">Stage / test</text>
+<text x="199.71" y="388" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#ffffff" xml:space="preserve">Acceptance basis</text>
+<text x="424.26" y="388" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#ffffff" xml:space="preserve">Example record status</text>
+<line x1="48" y1="399" x2="547" y2="399" stroke="#d1c9ba" stroke-width="0.55"/>
+<rect x="48" y="399" width="499" height="36" fill="#f5f0e6"/>
+<text x="55.00" y="412" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">IQ / installation</text>
+<text x="199.71" y="412" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Equipment, utilities and instruments match</text>
+<text x="199.71" y="424" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">approved design; calibration current.</text>
+<text x="424.26" y="412" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Assumed satisfactory</text>
+<line x1="48" y1="435" x2="547" y2="435" stroke="#d1c9ba" stroke-width="0.55"/>
+<rect x="48" y="435" width="499" height="36" fill="#fcfcfa"/>
+<text x="55.00" y="448" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">OQ / functional tests</text>
+<text x="199.71" y="448" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">All specified alarm, interlock, air removal and leak</text>
+<text x="199.71" y="460" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">tests meet protocol limits.</text>
+<text x="424.26" y="448" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Assumed satisfactory</text>
+<line x1="48" y1="471" x2="547" y2="471" stroke="#d1c9ba" stroke-width="0.55"/>
+<rect x="48" y="471" width="499" height="36" fill="#f5f0e6"/>
+<text x="55.00" y="484" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">OQ / empty chamber</text>
+<text x="199.71" y="484" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Temperature distribution meets approved cycle</text>
+<text x="199.71" y="496" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">and uniformity criteria.</text>
+<text x="424.26" y="484" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Assumed satisfactory</text>
+<line x1="48" y1="507" x2="547" y2="507" stroke="#d1c9ba" stroke-width="0.55"/>
+<rect x="48" y="507" width="499" height="48" fill="#fcfcfa"/>
+<text x="55.00" y="520" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">PQ / maximum porous load</text>
+<text x="199.71" y="520" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">All load probes at 121.1-124.0 deg C for at least</text>
+<text x="199.71" y="532" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">20 min; F0 &gt;= 20 min at every monitored load</text>
+<text x="199.71" y="544" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">position.</text>
+<text x="424.26" y="520" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">See section 4</text>
+<line x1="48" y1="555" x2="547" y2="555" stroke="#d1c9ba" stroke-width="0.55"/>
+<rect x="48" y="555" width="499" height="48" fill="#f5f0e6"/>
+<text x="55.00" y="568" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">PQ / microbiology</text>
+<text x="199.71" y="568" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Where justified, suitable biological indicators at</text>
+<text x="199.71" y="580" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">worst-case positions show no growth; positive</text>
+<text x="199.71" y="592" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">control grows.</text>
+<text x="424.26" y="568" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">Supporting record absent</text>
+<line x1="48" y1="603" x2="547" y2="603" stroke="#d1c9ba" stroke-width="0.55"/>
+<text x="48.00" y="625" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#242624" xml:space="preserve">4. Performance results</text>
+<line x1="48" y1="636" x2="547" y2="636" stroke="#996e33" stroke-width="0.55"/>
+<rect x="48" y="648" width="499" height="24" fill="#242624"/>
+<text x="55.00" y="661" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#ffffff" xml:space="preserve">Run</text>
+<text x="129.85" y="661" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#ffffff" xml:space="preserve">Exposure range</text>
+<text x="279.55" y="661" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#ffffff" xml:space="preserve">Minimum dwell</text>
+<text x="399.31" y="661" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#ffffff" xml:space="preserve">F0 range (min)</text>
+<line x1="48" y1="672" x2="547" y2="672" stroke="#d1c9ba" stroke-width="0.55"/>
+<rect x="48" y="672" width="499" height="24" fill="#f5f0e6"/>
+<text x="55.00" y="685" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">PQ-01</text>
+<text x="129.85" y="685" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">121.3-122.1 deg C</text>
+<text x="279.55" y="685" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">20 min</text>
+<text x="399.31" y="685" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">21.0-25.2</text>
+<line x1="48" y1="696" x2="547" y2="696" stroke="#d1c9ba" stroke-width="0.55"/>
+<rect x="48" y="696" width="499" height="24" fill="#fcfcfa"/>
+<text x="55.00" y="709" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">PQ-02</text>
+<text x="129.85" y="709" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">121.2-122.0 deg C</text>
+<text x="279.55" y="709" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">20 min</text>
+<text x="399.31" y="709" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">20.6-24.8</text>
+<line x1="48" y1="720" x2="547" y2="720" stroke="#d1c9ba" stroke-width="0.55"/>
+<rect x="48" y="720" width="499" height="24" fill="#f5f0e6"/>
+<text x="55.00" y="733" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">PQ-03</text>
+<text x="129.85" y="733" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">121.4-122.2 deg C</text>
+<text x="279.55" y="733" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">20 min</text>
+<text x="399.31" y="733" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#242624" xml:space="preserve">21.4-25.7</text>
+<line x1="48" y1="744" x2="547" y2="744" stroke="#d1c9ba" stroke-width="0.55"/>
+<line x1="48" y1="791" x2="547" y2="791" stroke="#d1c9ba" stroke-width="0.55"/>
+<text x="48.00" y="802" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="normal" fill="#5c574d" xml:space="preserve">ProcessQuill | Illustrative technical sample. Not approved for operational use.</text>
+<text x="503" y="802" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#5c574d" xml:space="preserve">1 / 2</text></svg>
