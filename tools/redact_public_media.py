@@ -41,7 +41,7 @@ for name,(tw,th,rects) in masks.items():
  thumb.save(root/"thumbs"/(name+".webp"),"WEBP",quality=86,method=6)
  print("REDACTED",name,"regions",len(coords),"source",str(clean.size),"thumbnail",str(thumb.size))
 # Strip portrait metadata without modifying its visible content; intended public portrait.
-for p in [root/"portrait.jpg",Path("assets/ramesh-gupta.jpg")]:
+for p in [root/"portrait.jpg"]:
  if p.exists():
   with Image.open(p) as original:
    im=ImageOps.exif_transpose(original).convert("RGB")
@@ -50,6 +50,11 @@ for p in [root/"portrait.jpg",Path("assets/ramesh-gupta.jpg")]:
   with Image.open(p) as check:
    assert not check.getexif()
   print("PORTRAIT_METADATA_STRIPPED",p.name)
+# The unused legacy portrait is a truncated file; remove it from the current tree.
+legacy=Path("assets/ramesh-gupta.jpg")
+if legacy.exists():
+ legacy.unlink()
+ print("REMOVED_UNUSED_TRUNCATED_LEGACY_PORTRAIT")
 # Inventory unique historical raster/PDF blobs across fetched branches and tags.
 # Never print actual private values, and do not rewrite the history.
 current=set(subprocess.check_output(["git","ls-tree","-r","HEAD"],text=True).splitlines())
