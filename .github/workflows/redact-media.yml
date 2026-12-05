@@ -1,0 +1,29 @@
+name: One-time public certificate privacy review
+on:
+  push:
+    branches: [processquill-final-refinement]
+permissions:
+  contents: read
+jobs:
+  redact:
+    if: github.event.head_commit.message == 'Flatten certificate privacy redactions'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Install local image processing dependency
+        run: python3 -m pip install --target "$RUNNER_TEMP/pq-pillow" Pillow==11.3.0
+      - name: Flatten and verify redactions and inventory reachable media history
+        run: PYTHONPATH="$RUNNER_TEMP/pq-pillow" python3 tools/redact_public_media.py
+      - name: Commit only reviewed public image replacements
+        run: |
+          git add -- assets/media assets/ramesh-gupta.jpg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Replace public certificate images with opaque pixel redactions"
+          git push origin HEAD:refs/heads/processquill-final-refinement
