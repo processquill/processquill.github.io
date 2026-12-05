@@ -13,15 +13,6 @@ if(menu&&nav){
 }
 const email='winchesterrammy@gmail.com';
 function prepare(form,subject,lines){form.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(form);window.location.href='mailto:'+email+'?subject='+encodeURIComponent(subject(d))+'&body='+encodeURIComponent(lines(d).join('\n'));});}
-const cf=document.getElementById('contactForm');
-if(cf){
- cf.hidden=false;
- const subject=d=>'ProcessQuill introduction: '+d.get('service');
- const lines=d=>['Hello,','','Name: '+d.get('name'),'Email: '+d.get('email'),'Organisation: '+(d.get('organisation')||''),'Area of interest: '+d.get('service'),'',d.get('message')];
- prepare(cf,subject,lines);
- const copy=document.getElementById('copyEnquiry'),status=document.getElementById('enquiryStatus');
- if(copy&&status)copy.addEventListener('click',async()=>{if(!cf.reportValidity())return;const d=new FormData(cf),msg='To: '+email+'\nSubject: '+subject(d)+'\n\n'+lines(d).join('\n');try{await navigator.clipboard.writeText(msg);status.textContent='Introduction copied. Paste it into your email application.';}catch{status.textContent='Copy unavailable. Use Prepare email or contact the email address shown.';}});
-}
 const ff=document.getElementById('feedbackForm');if(ff){ff.hidden=false;prepare(ff,()=> 'ProcessQuill client feedback',d=>['Client feedback after completed assignment','Name: '+d.get('name'),'Email: '+d.get('email'),'Organisation: '+(d.get('organisation')||''),'Assignment reference: '+(d.get('reference')||''),'Overall experience: '+d.get('rating')+'/5','Publication preference: '+d.get('permission'),'','Feedback:',d.get('message')]);}
 const grid=document.getElementById('sampleGrid'),search=document.getElementById('sampleSearch'),filters=[...document.querySelectorAll('[data-filter]')];
 if(grid&&search&&filters.length){

@@ -62,6 +62,28 @@ try{
   await page.locator('input[name=email]').fill('visitor@example.com');
   await page.locator('textarea[name=message]').fill('Non-confidential test.');
   assert(await page.locator('#contactForm').evaluate(form=>form.checkValidity()));
+  // Intercept the real destination: no test enquiries leave the runner.
+  const endpoint='https://www.formpost.eu/f/a2bd387d';
+  assert.equal(await page.locator('#contactForm').getAttribute('action'),endpoint);
+  assert.equal((await page.locator('#contactForm').getAttribute('method')).toUpperCase(),'POST');
+  assert.equal(await page.locator('#contactForm input[name=_gotcha]').inputValue(),'');
+  await page.locator('input[name=organisation]').fill('Test organisation');
+  let submitted=null;
+  await page.route(endpoint,async route=>{
+   submitted={method:route.request().method(),body:route.request().postData()};
+   await route.fulfill({status:200,contentType:'text/html',body:'<html><body>Simulated submission confirmation</body></html>'});
+  });
+  await Promise.all([page.waitForURL(endpoint),page.locator('#contactForm button[type=submit]').click()]);
+  assert.equal(submitted?.method,'POST');
+  const fields=new URLSearchParams(submitted.body);
+  assert.equal(fields.get('name'),'Test visitor');
+  assert.equal(fields.get('email'),'visitor@example.com');
+  assert.equal(fields.get('organisation'),'Test organisation');
+  assert.equal(fields.get('message'),'Non-confidential test.');
+  assert(fields.get('service'));
+  assert.equal(fields.get('_gotcha'),'');
+  await page.unroute(endpoint);
+  console.log('Direct contact POST verified at viewport '+viewport.width+' (simulated response, no external email sent).');
   await page.goto(base+'certificates.html');
   assert.match(await page.locator('#iso9001').innerText(),/ISO 9001/);
   const certImages=await page.locator('.cert-card img').evaluateAll(async imgs=>{await Promise.all(imgs.map(img=>{img.loading='eager';return img.decode().catch(()=>null)}));return imgs.map(img=>({src:img.getAttribute('src'),ok:img.naturalWidth>0}))});
