@@ -1,7 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://processquill.github.io/</loc></url>
+  <url><loc>https://processquill.github.io/services.html</loc></url>
+  <url><loc>https://processquill.github.io/service-technical-writing.html</loc></url>
+  <url><loc>https://processquill.github.io/service-technical-review.html</loc></url>
+  <url><loc>https://processquill.github.io/service-risk-assessment.html</loc></url>
+  <url><loc>https://processquill.github.io/service-quality-systems.html</loc></url>
+  <url><loc>https://processquill.github.io/service-equipment-qualification.html</loc></url>
+  <url><loc>https://processquill.github.io/service-process-validation.html</loc></url>
+  <url><loc>https://processquill.github.io/service-sterility-assurance.html</loc></url>
+  <url><loc>https://processquill.github.io/service-technology-transfer.html</loc></url>
+  <url><loc>https://processquill.github.io/service-inspection-readiness.html</loc></url>
+  <url><loc>https://processquill.github.io/partnerships.html</loc></url>
+  <url><loc>https://processquill.github.io/feedback.html</loc></url>
   <url><loc>https://processquill.github.io/certificates.html</loc></url>
+  <url><loc>https://processquill.github.io/privacy.html</loc></url>
   <url><loc>https://processquill.github.io/insights.html</loc></url>
   <url><loc>https://processquill.github.io/insight-iq-oq-pq.html</loc></url>
   <url><loc>https://processquill.github.io/insight-validation-report.html</loc></url>
@@ -12,5 +25,4 @@
   <url><loc>https://processquill.github.io/sample-risk-assessment-fmea.html</loc></url>
   <url><loc>https://processquill.github.io/sample-sterile-filtration.html</loc></url>
   <url><loc>https://processquill.github.io/sample-equipment-cleaning-sop.html</loc></url>
-  <url><loc>https://processquill.github.io/privacy.html</loc></url>
 </urlset>

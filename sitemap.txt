@@ -1,5 +1,18 @@
 https://processquill.github.io/
+https://processquill.github.io/services.html
+https://processquill.github.io/service-technical-writing.html
+https://processquill.github.io/service-technical-review.html
+https://processquill.github.io/service-risk-assessment.html
+https://processquill.github.io/service-quality-systems.html
+https://processquill.github.io/service-equipment-qualification.html
+https://processquill.github.io/service-process-validation.html
+https://processquill.github.io/service-sterility-assurance.html
+https://processquill.github.io/service-technology-transfer.html
+https://processquill.github.io/service-inspection-readiness.html
+https://processquill.github.io/partnerships.html
+https://processquill.github.io/feedback.html
 https://processquill.github.io/certificates.html
+https://processquill.github.io/privacy.html
 https://processquill.github.io/insights.html
 https://processquill.github.io/insight-iq-oq-pq.html
 https://processquill.github.io/insight-validation-report.html
@@ -10,4 +23,3 @@ https://processquill.github.io/sample-aseptic-filling.html
 https://processquill.github.io/sample-risk-assessment-fmea.html
 https://processquill.github.io/sample-sterile-filtration.html
 https://processquill.github.io/sample-equipment-cleaning-sop.html
-https://processquill.github.io/privacy.html
