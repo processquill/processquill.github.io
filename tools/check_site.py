@@ -1,0 +1,90 @@
+"""Dependency-free checks for the ProcessQuill static portfolio.
+Run from the repository root: python3 tools/check_site.py
+Checks local files and anchor IDs, PDF/preview pairs, XML and SVG integrity.
+External URLs and browser layout require separate verification.
+"""
+from pathlib import Path
+from html.parser import HTMLParser
+from urllib.parse import urlsplit, unquote
+from collections import Counter
+import re
+import sys
+import xml.etree.ElementTree as ET
+
+ROOT = Path(__file__).resolve().parents[1]
+class Page(HTMLParser):
+    def __init__(self, path):
+        super().__init__(convert_charrefs=True)
+        self.path, self.ids, self.refs = path, [], []
+        self.feed(path.read_text(encoding="utf-8"))
+    def handle_starttag(self, tag, attrs):
+        for key, value in attrs:
+            if key == "id" and value:
+                self.ids.append(value)
+            if key in ("href", "src") and value:
+                self.refs.append(value)
+    handle_startendtag = handle_starttag
+
+pages = {p: Page(p) for p in ROOT.glob("*.html") if not p.name.startswith("google")}
+errors, external = [], set()
+refs = 0
+for path, page in pages.items():
+    for key, n in Counter(page.ids).items():
+        if n > 1:
+            errors.append(f"{path.name}: duplicate id {key}")
+    for value in page.refs:
+        u = urlsplit(value)
+        if u.scheme or u.netloc:
+            external.add(value)
+            continue
+        if not u.path and not u.fragment:
+            continue
+        refs += 1
+        name = unquote(u.path)
+        dest = ((ROOT / name.lstrip("/")) if name.startswith("/") else (path.parent / name)).resolve() if name else path
+        if dest.is_dir():
+            dest = dest / "index.html"
+        if not dest.is_relative_to(ROOT) or not dest.is_file():
+            errors.append(f"{path.name}: missing {value}")
+        elif u.fragment and dest in pages and unquote(u.fragment) not in pages[dest].ids:
+            errors.append(f"{path.name}: missing anchor {value}")
+pdfs = sorted((ROOT / "samples").glob("ProcessQuill_Sample_*.pdf"))
+if len(pdfs) != 12:
+    errors.append(f"Expected 12 PDFs, found {len(pdfs)}")
+for pdf in pdfs:
+    data = pdf.read_bytes()
+    if not data.startswith(b"%PDF-") or not data.rstrip().endswith(b"%%EOF"):
+        errors.append(f"Invalid PDF envelope: {pdf.name}")
+    match = re.search(rb"startxref\s+(\d+)\s+%%EOF", data)
+    if not match or not data[int(match.group(1)):].startswith(b"xref"):
+        errors.append(f"Invalid PDF xref: {pdf.name}")
+    preview = ROOT / "assets" / "previews" / (pdf.stem.removeprefix("ProcessQuill_Sample_") + ".svg")
+    if not preview.is_file():
+        errors.append(f"Missing preview for {pdf.name}")
+    else:
+        try:
+            root = ET.parse(preview).getroot()
+            if root.tag != "{http://www.w3.org/2000/svg}svg":
+                errors.append(f"Invalid SVG root: {preview.name}")
+        except ET.ParseError as exc:
+            errors.append(f"Invalid SVG {preview.name}: {exc}")
+css = (ROOT / "styles.css").read_text(encoding="utf-8")
+for match in re.finditer(r"url\(\s*['\"]?([^'\")]+)", css):
+    value = match.group(1).strip()
+    if not urlsplit(value).scheme and not (ROOT / value.lstrip("/")).is_file():
+        errors.append(f"CSS: missing {value}")
+for name in ("sitemap.xml", "assets/favicon.svg"):
+    try:
+        ET.parse(ROOT / name)
+    except (OSError, ET.ParseError) as exc:
+        errors.append(f"{name}: {exc}")
+portfolio = (ROOT / "portfolio.html").read_text(encoding="utf-8")
+if portfolio.count('data-category="') != 12:
+    errors.append("Portfolio category count differs from 12")
+if "€60" in (ROOT / "pricing.html").read_text(encoding="utf-8"):
+    errors.append("Public rate unexpectedly present")
+print(f"Checked {len(pages)} HTML pages, {refs} local references and {len(pdfs)} PDF/preview pairs.")
+print(f"{len(external)} external URLs identified (availability not tested).")
+for error in errors:
+    print("ERROR:", error)
+sys.exit(bool(errors))
