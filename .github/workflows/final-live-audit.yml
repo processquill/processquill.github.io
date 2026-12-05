@@ -1,0 +1,16 @@
+name: Final published site audit
+on:
+  push:
+    branches: [processquill-final-audit]
+permissions:
+  contents: read
+jobs:
+  verify-live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify published files and public reference links
+        run: python3 tools/final_live_audit.py
