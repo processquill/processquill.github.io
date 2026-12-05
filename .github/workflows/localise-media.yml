@@ -1,26 +1,27 @@
-name: One-time website media migration
+name: One-time certificate thumbnail optimisation
 on:
   push:
     branches: [processquill-intro-refinement]
 permissions:
   contents: read
 jobs:
-  migrate:
-    if: github.event.head_commit.message == 'Localise existing public credential images'
+  optimise:
+    if: github.event.head_commit.message == 'Optimise local certificate thumbnails'
     runs-on: ubuntu-latest
     timeout-minutes: 3
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@v4
-      - name: Fetch and verify exact existing public image files
-        run: python3 tools/localise_media.py
-      - name: Commit only successfully verified local media and linked pages
+      - name: Install local image processing dependency
+        run: python3 -m pip install --target "$RUNNER_TEMP/pq-pillow" Pillow==11.3.0
+      - name: Create small thumbnails without altering original redacted files
+        run: PYTHONPATH="$RUNNER_TEMP/pq-pillow" python3 tools/optimise_media.py
+      - name: Commit optimised thumbnails
         run: |
-          git add -- index.html certificates.html privacy.html
-          if test -d assets/media; then git add -- assets/media; fi
-          if git diff --cached --quiet; then echo "No media changes to commit."; exit 0; fi
+          git add -- certificates.html assets/media/thumbs
+          if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Host verified existing public profile and credential images locally"
+          git commit -m "Use lightweight gallery thumbnails and retain full-size redacted certificates"
           git push origin HEAD:refs/heads/processquill-intro-refinement
