@@ -23,3 +23,4 @@ https://processquill.github.io/sample-aseptic-filling.html
 https://processquill.github.io/sample-risk-assessment-fmea.html
 https://processquill.github.io/sample-sterile-filtration.html
 https://processquill.github.io/sample-equipment-cleaning-sop.html
+https://processquill.github.io/pricing.html
