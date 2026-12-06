@@ -84,6 +84,13 @@ try{
   assert.equal(fields.get('_gotcha'),'');
   await page.unroute(endpoint);
   console.log('Direct contact POST verified at viewport '+viewport.width+' (simulated response, no external email sent).');
+  await page.goto(base+'partnerships.html');
+  assert.match(await page.locator('#models .section-heading').innerText(),/PRICING & ENGAGEMENT MODELS/);
+  await page.locator('#fees a[href="pricing.html"]').click();
+  assert.equal(page.url(),base+'pricing.html');
+  assert.match(await page.locator('h1').innerText(),/Tailored pricing/);
+  assert.equal(await page.locator('#models article').count(),3);
+  assert.match(await page.locator('#models').innerText(),/Hourly or daily support/);
   await page.goto(base+'certificates.html');
   assert.match(await page.locator('#iso9001').innerText(),/ISO 9001/);
   const certImages=await page.locator('.cert-card img').evaluateAll(async imgs=>{await Promise.all(imgs.map(img=>{img.loading='eager';return img.decode().catch(()=>null)}));return imgs.map(img=>({src:img.getAttribute('src'),ok:img.naturalWidth>0}))});
