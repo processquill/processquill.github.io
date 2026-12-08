@@ -146,13 +146,15 @@ try{
   await ctx.close();
  }
  const nojs=await browser.newContext({javaScriptEnabled:false,viewport:{width:390,height:844}});
+ await nojs.route('**/*',route=>route.request().url().startsWith(base)?route.continue():route.abort());
  const np=await nojs.newPage();
  await np.goto(base+'sample-autoclave-qualification.html');
  assert(await np.locator('#mainNav a[href="training.html"]').isVisible());
  await np.locator('#mainNav a[href="training.html"]').click();
  assert.equal(await np.locator('.training-course').count(),38);
  await np.locator('#training-a > summary').click();
- await np.locator('#a01 .training-objectives > summary').click();
+ await np.locator('#a01 .training-objectives > summary').focus();
+ await np.keyboard.press('Space');
  assert(await np.locator('#a01 .training-objectives li').first().isVisible());
  await nojs.close();
  console.log('Static navigation and native training disclosure controls passed without JavaScript.');
