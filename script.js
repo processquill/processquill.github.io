@@ -24,6 +24,36 @@ document.querySelectorAll('.cert-card img').forEach(img=>{img.referrerPolicy='no
 
 const profile=document.querySelector('.portrait-frame img');if(profile){const unavailable=()=>{profile.hidden=true;profile.nextElementSibling.hidden=false};profile.addEventListener('error',unavailable);if(profile.complete&&!profile.naturalWidth)unavailable()}
 
-// Shared training navigation and enquiry routing; the existing FormPost submission is unchanged.
-document.querySelectorAll('#mainNav, nav[aria-label="Footer"]').forEach(n=>{if(n.querySelector('a[href="training.html"]'))return;const expertise=[...n.querySelectorAll('a')].find(a=>a.textContent.trim()==='Expertise');if(expertise){const a=document.createElement('a');a.href='training.html';a.textContent='Training';expertise.after(a);}});
-const trainingInterest=document.querySelector('#contactForm select[name="service"]');if(trainingInterest&&new URLSearchParams(location.search).get('interest')==='training')trainingInterest.value='Professional training / workshop enquiry';
+
+// Training enquiry prefill; no submission is triggered by this script.
+const trainingParams=new URLSearchParams(location.search);
+const trainingInterest=document.querySelector('#contactForm select[name="service"]');
+if(trainingInterest&&trainingParams.get('interest')==='training'){
+ trainingInterest.value='Professional training / workshop enquiry';
+ const code=trainingParams.get('course')||'',topic=(trainingParams.get('topic')||'').replace(/[\r\n]/g,' ').slice(0,180);
+ const msg=document.querySelector('#contactForm textarea[name="message"]');
+ if(msg&&!msg.value&&/^[A-F]0[1-8]$/.test(code)&&topic)msg.value='Training enquiry: '+code+' — '+topic+'\n\n';
+}
+const catalogueControls=document.getElementById('trainingControls');
+if(catalogueControls){
+ const cats=[...document.querySelectorAll('.training-category')],cards=[...document.querySelectorAll('.training-course')];
+ const field=document.getElementById('trainingSearch'),level=document.getElementById('trainingLevel'),count=document.getElementById('trainingCount');
+ catalogueControls.hidden=false;
+ function filterTraining(){
+  const terms=field.value.trim().toLowerCase().split(/\s+/).filter(Boolean),selected=level.value,filtered=terms.length>0||!!selected;
+  let found=0;
+  cards.forEach(card=>{const meta=card.querySelector('.training-meta').textContent.toLowerCase(),body=card.textContent.toLowerCase();card.hidden=!(terms.every(term=>body.includes(term))&&(!selected||meta.includes(selected)));if(!card.hidden)found++});
+  cats.forEach(cat=>{cat.hidden=![...cat.querySelectorAll('.training-course')].some(card=>!card.hidden);if(filtered&&!cat.hidden)cat.open=true;});
+  count.textContent=found+' of '+cards.length+' modules'+(found?'':' — no matches. Try another keyword or reset.');
+ }
+ field.addEventListener('input',filterTraining);level.addEventListener('change',filterTraining);
+ document.getElementById('trainingExpand').addEventListener('click',()=>cats.forEach(cat=>{if(!cat.hidden)cat.open=true}));
+ document.getElementById('trainingCollapse').addEventListener('click',()=>cats.forEach(cat=>cat.open=false));
+ document.getElementById('trainingReset').addEventListener('click',()=>{field.value='';level.value='';filterTraining();});
+ function revealCourse(){
+  const id=location.hash.slice(1).toLowerCase();if(!/^[a-f]0[1-8]$/.test(id))return;
+  const card=document.getElementById(id);if(!card||!card.classList.contains('training-course'))return;
+  field.value='';level.value='';filterTraining();card.closest('.training-category').open=true;card.focus({preventScroll:true});card.scrollIntoView({block:'start'});
+ }
+ window.addEventListener('hashchange',revealCourse);filterTraining();revealCourse();
+}
