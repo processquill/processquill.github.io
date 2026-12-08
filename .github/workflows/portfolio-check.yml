@@ -1,7 +1,7 @@
 name: Portfolio quality checks
 on:
   push:
-    branches: [main, processquill-intro-refinement, processquill-final-refinement]
+    branches: [main, processquill-intro-refinement, processquill-final-refinement, processquill-training-refinement]
   pull_request:
     branches: [main]
   workflow_dispatch:

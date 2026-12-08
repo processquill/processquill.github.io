@@ -55,5 +55,6 @@ if(catalogueControls){
   const card=document.getElementById(id);if(!card||!card.classList.contains('training-course'))return;
   field.value='';level.value='';filterTraining();card.closest('.training-category').open=true;card.focus({preventScroll:true});card.scrollIntoView({block:'start'});
  }
+ document.querySelectorAll('a[href^="#"]').forEach(a=>{if(/^#[a-f]0[1-8]$/.test(a.getAttribute('href')))a.addEventListener('click',()=>{if(location.hash===a.getAttribute('href'))revealCourse();});});
  window.addEventListener('hashchange',revealCourse);filterTraining();revealCourse();
 }

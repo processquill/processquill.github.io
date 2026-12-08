@@ -87,6 +87,23 @@ for path in pages:
         errors.append(f"{path.name}: public rate unexpectedly present")
     if "gcdn.picsart.com" in content:
         errors.append(f"{path.name}: obsolete external image host")
+    if path.name != "404.html":
+        for tag in ("mainNav", "Footer"):
+            nav = re.search(r'<nav\b[^>]*(?:id|aria-label)="' + tag + r'"[^>]*>(.*?)</nav>', content, re.S)
+            if not nav or nav.group(1).count('href="training.html"') != 1:
+                errors.append(f"{path.name}: missing or duplicate static Training link in {tag}")
+training = (ROOT / "training.html").read_text(encoding="utf-8")
+codes = re.findall(r'<article class="training-course" id="([a-f]\d\d)"', training)
+expected = [letter+f"{i:02d}" for letter, total in zip("abcdef", (6,7,7,8,5,5)) for i in range(1,total+1)]
+if codes != expected:
+    errors.append("Unexpected training code list or order")
+if training.count('class="featured-training-card"') + training.count('class="plain-card featured-training-card"') != 6:
+    errors.append("Expected six featured modules")
+sitemap = ET.parse(ROOT / "sitemap.xml").getroot()
+locations = [e.text for e in sitemap.findall("{http://www.sitemaps.org/schemas/sitemap/0.9}url/{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
+if locations.count("https://processquill.github.io/training.html") != 1:
+    errors.append("Training sitemap entry missing or duplicated")
+print("Checked all static Training navigation links and 38 course codes.")
 originals = list((ROOT / "assets" / "media").glob("*.png"))
 thumbs = list((ROOT / "assets" / "media" / "thumbs").glob("*.webp"))
 if len(originals) != 9 or len(thumbs) != 9:
