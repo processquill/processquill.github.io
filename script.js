@@ -23,3 +23,7 @@ if(grid&&search&&filters.length){
 document.querySelectorAll('.cert-card img').forEach(img=>{img.referrerPolicy='no-referrer';const fail=()=>{img.closest('.cert-preview')?.classList.add('certificate-unavailable')};img.addEventListener('error',fail);if(img.complete&&!img.naturalWidth)fail()});
 
 const profile=document.querySelector('.portrait-frame img');if(profile){const unavailable=()=>{profile.hidden=true;profile.nextElementSibling.hidden=false};profile.addEventListener('error',unavailable);if(profile.complete&&!profile.naturalWidth)unavailable()}
+
+// Shared training navigation and enquiry routing; the existing FormPost submission is unchanged.
+document.querySelectorAll('#mainNav, nav[aria-label="Footer"]').forEach(n=>{if(n.querySelector('a[href="training.html"]'))return;const expertise=[...n.querySelectorAll('a')].find(a=>a.textContent.trim()==='Expertise');if(expertise){const a=document.createElement('a');a.href='training.html';a.textContent='Training';expertise.after(a);}});
+const trainingInterest=document.querySelector('#contactForm select[name="service"]');if(trainingInterest&&new URLSearchParams(location.search).get('interest')==='training')trainingInterest.value='Professional training / workshop enquiry';

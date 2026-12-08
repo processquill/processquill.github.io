@@ -84,6 +84,17 @@ try{
   assert.equal(fields.get('_gotcha'),'');
   await page.unroute(endpoint);
   console.log('Direct contact POST verified at viewport '+viewport.width+' (simulated response, no external email sent).');
+  await page.goto(base+'index.html');
+  if(viewport.width<1021)await page.locator('#menuBtn').click();
+  await page.locator('#mainNav a[href="training.html"]').click();
+  assert.equal(page.url(),base+'training.html');
+  assert.equal(await page.locator('.training-category').count(),6);
+  assert.equal(await page.locator('.training-course').count(),38);
+  await page.locator('.training-category').first().locator('summary').first().click();
+  await page.locator('.training-objectives').first().locator('summary').click();
+  assert(await page.locator('.training-objectives').first().locator('li').first().isVisible());
+  await page.locator('a[href="index.html?interest=training#contact"]').first().click();
+  assert.equal(await page.locator('#contactForm select[name=service]').inputValue(),'Professional training / workshop enquiry');
   await page.goto(base+'partnerships.html');
   assert.match(await page.locator('#models .section-heading').innerText(),/PRICING & ENGAGEMENT MODELS/);
   await page.locator('#fees a[href="pricing.html"]').click();
