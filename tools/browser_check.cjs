@@ -115,10 +115,12 @@ try{
   await page.waitForFunction(()=>document.querySelector('#d01').closest('details').open);
   assert(await page.locator('#d01').isVisible());
   await page.locator('#d01 .training-enquire').click();
+  await page.waitForFunction(()=>document.querySelector('#contactForm select[name=service]')?.value==='Professional training / workshop enquiry');
   assert.equal(await page.locator('#contactForm select[name=service]').inputValue(),'Professional training / workshop enquiry');
   assert.match(await page.locator('#contactForm textarea[name=message]').inputValue(),/D01.*Annex 1/);
   await page.goto(base+'training.html');
   await page.locator('a[href="index.html?interest=training#contact"]').first().click();
+  await page.waitForFunction(()=>document.querySelector('#contactForm select[name=service]')?.value==='Professional training / workshop enquiry');
   assert.equal(await page.locator('#contactForm select[name=service]').inputValue(),'Professional training / workshop enquiry');
   await page.goto(base+'partnerships.html');
   assert.match(await page.locator('#models .section-heading').innerText(),/PRICING & ENGAGEMENT MODELS/);
